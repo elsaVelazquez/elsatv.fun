@@ -505,5 +505,18 @@
   "album_link": null,
   "cover_art": "",
   "checked_status": "submitted"
+ },
+ "29b4936c-7495-4f76-9f44-4789570b7eea": {
+  "title": "Rats In Boats",
+  "youtube_url": "https://music.youtube.com/watch?v=8wbG6HZ5n38&list=OLAK5uy_lXcOPWKG2R4w2S93uHTD-D7Qw6FMOwGqQ",
+  "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lXcOPWKG2R4w2S93uHTD-D7Qw6FMOwGqQ",
+  "cover_art": "https://i.ytimg.com/vi/8wbG6HZ5n38/hqdefault.jpg"
+ },
+ "681da93b-da12-4fc7-a1de-61d3c4af34bd": {
+  "title": "Alternate Happy Endings",
+  "youtube_url": null,
+  "album_link": null,
+  "cover_art": "",
+  "checked_status": "submitted"
  }
 }

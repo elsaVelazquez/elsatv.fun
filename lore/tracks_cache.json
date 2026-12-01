@@ -2668,5 +2668,33 @@
    "youtube_link": "https://music.youtube.com/watch?v=Jqon7y90YyM",
    "ytmusic_video_id": "Jqon7y90YyM"
   }
+ ],
+ "29b4936c-7495-4f76-9f44-4789570b7eea": [
+  {
+   "track_number": 1,
+   "song_name": "Rats In Boats",
+   "duration": "5:04",
+   "youtube_link": "https://music.youtube.com/watch?v=8wbG6HZ5n38"
+  },
+  {
+   "track_number": 2,
+   "song_name": "Syncing Rat",
+   "duration": "4:29",
+   "youtube_link": "https://music.youtube.com/watch?v=eoQ8IDr_KcU"
+  }
+ ],
+ "681da93b-da12-4fc7-a1de-61d3c4af34bd": [
+  {
+   "track_number": 1,
+   "song_name": "Alternate Happy Ending",
+   "duration": "3:11",
+   "youtube_link": "https://music.youtube.com/watch?v=Ng7knmzKFTA"
+  },
+  {
+   "track_number": 2,
+   "song_name": "Hells Bells",
+   "duration": "3:27",
+   "youtube_link": "https://music.youtube.com/watch?v=N0670UDkSfU"
+  }
  ]
 }
