@@ -1,5 +1,23 @@
 [
   {
+    "song_name": "elfalpha::dev",
+    "date_published": "2026-12-03",
+    "date_pattern": "3 · 3 · 0",
+    "album_name": "elfalpha::dev",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "https://once.app/api/files/cover-art/78948911-7507-4307-ad17-1c9b06c984d7/116e49cf-9f3a-43aa-8489-ef42a1744674.png"
+  },
+  {
+    "song_name": "Ghosts’ Drive: Solid State",
+    "date_published": "2026-12-03",
+    "date_pattern": "3 · 3 · 0",
+    "album_name": "Ghosts’ Drive: Solid State",
+    "youtube_link": "https://music.youtube.com/watch?v=SIgCq3jaobw&list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU",
+    "cover_art": "https://i.ytimg.com/vi/SIgCq3jaobw/hqdefault.jpg"
+  },
+  {
     "song_name": "Rats In Boats",
     "date_published": "2026-11-30",
     "date_pattern": "0 · 3 · 0",
@@ -13,9 +31,9 @@
     "date_published": "2026-11-30",
     "date_pattern": "0 · 3 · 0",
     "album_name": "Alternate Happy Endings",
-    "youtube_link": "",
-    "album_link": "",
-    "cover_art": "https://once.app/api/files/cover-art/78948911-7507-4307-ad17-1c9b06c984d7/6f2c09e1-c922-468e-b43f-b47d61f9404c.png"
+    "youtube_link": "https://www.youtube.com/watch?v=Ng7knmzKFTA&list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY",
+    "cover_art": "https://i.ytimg.com/vi/Ng7knmzKFTA/hqdefault.jpg"
   },
   {
     "song_name": "Planet Wobble.exe",
@@ -23,7 +41,7 @@
     "date_pattern": "0 · 6 · 0",
     "album_name": "Planet Wobble.exe",
     "youtube_link": "",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_ksMc2eiYfAgFIlJYNgiDh65EKB5wt5V1g",
+    "album_link": "",
     "cover_art": "https://i.ytimg.com/vi/jaW1lW_na90/hqdefault.jpg"
   },
   {

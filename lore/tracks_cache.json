@@ -2696,5 +2696,33 @@
    "duration": "3:27",
    "youtube_link": "https://music.youtube.com/watch?v=N0670UDkSfU"
   }
+ ],
+ "37c2dcc9-1a51-4a03-8ff4-17e9dc471646": [
+  {
+   "track_number": 1,
+   "song_name": "elfalpha::dev",
+   "duration": "6:54",
+   "youtube_link": ""
+  }
+ ],
+ "f77c1443-770c-46cb-a400-5ad1e6b673ea": [
+  {
+   "track_number": 1,
+   "song_name": "Hymns Loves Thoth",
+   "duration": "3:20",
+   "youtube_link": "https://music.youtube.com/watch?v=SIgCq3jaobw"
+  },
+  {
+   "track_number": 2,
+   "song_name": "Tsuki Tsuki Super Dewkey",
+   "duration": "2:39",
+   "youtube_link": "https://music.youtube.com/watch?v=INE_Gr4nNG8"
+  },
+  {
+   "track_number": 3,
+   "song_name": "Serendipity Machine",
+   "duration": "4:42",
+   "youtube_link": "https://music.youtube.com/watch?v=TNCL7WWUJCU"
+  }
  ]
 }

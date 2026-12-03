@@ -514,9 +514,21 @@
  },
  "681da93b-da12-4fc7-a1de-61d3c4af34bd": {
   "title": "Alternate Happy Endings",
+  "youtube_url": "https://www.youtube.com/watch?v=Ng7knmzKFTA&list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY",
+  "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY",
+  "cover_art": "https://i.ytimg.com/vi/Ng7knmzKFTA/hqdefault.jpg"
+ },
+ "37c2dcc9-1a51-4a03-8ff4-17e9dc471646": {
+  "title": "elfalpha::dev",
   "youtube_url": null,
   "album_link": null,
   "cover_art": "",
   "checked_status": "submitted"
+ },
+ "f77c1443-770c-46cb-a400-5ad1e6b673ea": {
+  "title": "Ghosts’ Drive: Solid State",
+  "youtube_url": "https://music.youtube.com/watch?v=SIgCq3jaobw&list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU",
+  "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU",
+  "cover_art": "https://i.ytimg.com/vi/SIgCq3jaobw/hqdefault.jpg"
  }
 }
