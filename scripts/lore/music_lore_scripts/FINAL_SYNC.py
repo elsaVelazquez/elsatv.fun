@@ -562,7 +562,12 @@ def create_album_data(releases, api_key):
             return False
         if channel_found.get(norm(r.get('title', ''))):
             return False
-        # Already checked and absent — only retry if ONCE status moved on
+        # Already checked and absent — only retry if ONCE status moved on.
+        # Except "submitted": a release ONCE still calls submitted is exactly
+        # the one most likely to appear on YouTube later, so a "not found"
+        # taken in that state is never final — keep re-checking it every run.
+        if entry.get('checked_status') == 'submitted':
+            return True
         return entry.get('checked_status') != r.get('status')
 
     unresolved = [r for r in releases if needs_lookup(r)]
@@ -591,7 +596,10 @@ def create_album_data(releases, api_key):
         youtube_url = known.get('youtube_url')
         playlist_url = known.get('album_link')
         # Resolved on an earlier run — reuse it, do not ask ONCE again.
-        cached = bool(youtube_url or known.get('checked_status'))
+        # A "submitted" negative entry is not a resolution: ONCE may have gained
+        # the link since, so it is looked up again rather than trusted.
+        cached = bool(youtube_url) or (
+            known.get('checked_status') not in (None, 'submitted'))
 
         print(f"[{i+1}/{len(releases)}] {title}", flush=True)
 
