@@ -164,7 +164,7 @@ Seen on a real run that picked up one new post:
 ```sh
 
 ▸ 1/7 fetch posts not already in index.json
-  $ /Volumes/storage2-end-sep2025-to-future/CODE/elsatvfun/elsatv.fun/scripts/lore/yt_posts_lore_scripts/archive_posts.py
+  $ scripts/lore/yt_posts_lore_scripts/archive_posts.py
 → https://www.youtube.com/@elsaTVfun/posts
   posts on first page: 10
   on disk already: 203 post(s)
@@ -182,7 +182,7 @@ new: 1 post(s), 10 image(s)
   + 4 hours ago                      10 img  Nov 15 2026 Vortex(0, 6, 0) in my SIM in these songs, I show
 
 ▸ 2/7 dates for 1 new post(s)
-  $ /Volumes/storage2-end-sep2025-to-future/CODE/elsatvfun/elsatv.fun/scripts/lore/yt_posts_lore_scripts/post_dates.py --limit 1
+  $ scripts/lore/yt_posts_lore_scripts/post_dates.py --limit 1
 → resolving 1 post date(s)
   [1/1] 2026-11-15  Nov 15, 2026 3:39 PM
 
@@ -204,7 +204,7 @@ venv/bin/python scripts/lore/yt_posts_lore_scripts/ocr_llm_openai.py --max-cost 
 venv/bin/python scripts/lore/yt_posts_lore_scripts/build_posts_html.py
 ```
 
-
+DO NOT change the process for this as of Dec 3, 2026, it is working perfectly
 use these commands to update https://elsatv.fun/posts.html:
 
 ```sh
@@ -212,11 +212,12 @@ venv/bin/python scripts/lore/yt_posts_lore_scripts/sync_posts.py
 git add posts.html
 git commit -m "Posts: sync"
 git push origin main
+open "https://elsatv.fun/posts.html"
 ```
 
 use this to update the  https://elsatv.fun/kissingface.html
 
-
+DO NOT change the process for this as of Dec 3, 2026, it is working perfectly
 ```sh
 venv/bin/python scripts/lore/music_lore_scripts/sync_music.py --skip-links
 git add kissingface.html lore/songs.json lore/albums.json lore/tracks_cache.json lore/yt_link_cache.json lore/releases_cache.json lore/release_dates.json

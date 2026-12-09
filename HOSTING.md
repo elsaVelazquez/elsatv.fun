@@ -26,8 +26,7 @@ You already have two of the three. The drive copy is on disk. Nothing else
 needs an account except R2.
 
 ```bash
-cd /Volumes/storage2-end-sep2025-to-future/CODE/elsatvfun/elsatv.fun
-venv/bin/python -c "import boto3" || TMPDIR=/Volumes/storage2-end-sep2025-to-future/tmp venv/bin/pip install boto3
+cd /path/to/elsatv.fun   # your local clonevenv/bin/python -c "import boto3" || TMPDIR=$TMPDIR venv/bin/pip install boto3
 ```
 
 `boto3` is the S3 client that talks to R2. Already installed here.
@@ -69,8 +68,7 @@ values **in quotes** — the Account ID and the secret can contain characters th
 shell would otherwise eat:
 
 ```bash
-cd /Volumes/storage2-end-sep2025-to-future/CODE/elsatvfun/elsatv.fun
-venv/bin/python scripts/lore/yt_posts_lore_scripts/sync_r2.py --set-keys \
+cd /path/to/elsatv.fun   # your local clonevenv/bin/python scripts/lore/yt_posts_lore_scripts/sync_r2.py --set-keys \
   "paste-account-id" \
   "paste-access-key-id" \
   "paste-secret" \
@@ -119,8 +117,7 @@ Cloudflare; use B otherwise.**
 ## Step 4 — Upload the images
 
 ```bash
-cd /Volumes/storage2-end-sep2025-to-future/CODE/elsatvfun/elsatv.fun
-
+cd /path/to/elsatv.fun   # your local clone
 # look first, no uploading
 venv/bin/python scripts/lore/yt_posts_lore_scripts/sync_r2.py --dry-run
 
@@ -156,8 +153,7 @@ FALLBACK_BASE = 'https://img.elsatv.fun'            # now
 Then rebuild and publish:
 
 ```bash
-cd /Volumes/storage2-end-sep2025-to-future/CODE/elsatvfun/elsatv.fun
-venv/bin/python scripts/lore/yt_posts_lore_scripts/build_posts_html.py
+cd /path/to/elsatv.fun   # your local clonevenv/bin/python scripts/lore/yt_posts_lore_scripts/build_posts_html.py
 
 # the builder writes BOTH copies: lore/YTelsaTVposts/posts.html and the root
 # posts.html that Pages serves. No cp needed.
@@ -210,8 +206,7 @@ working, because it is the slowest step and the one least likely to be urgent.
 One command, and re-run it whenever you add a batch:
 
 ```bash
-cd /Volumes/storage2-end-sep2025-to-future/CODE/elsatvfun/elsatv.fun
-venv/bin/python scripts/lore/yt_posts_lore_scripts/archive_wayback.py --dry-run
+cd /path/to/elsatv.fun   # your local clonevenv/bin/python scripts/lore/yt_posts_lore_scripts/archive_wayback.py --dry-run
 venv/bin/python scripts/lore/yt_posts_lore_scripts/archive_wayback.py
 ```
 

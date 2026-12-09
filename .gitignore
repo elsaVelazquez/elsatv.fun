@@ -49,6 +49,15 @@ rclone.conf
 # cron, so removing it from the repo breaks that job.
 # collect_music_links.py
 
+# Local cron pieces (lock file and sync log).
+.daily_sync.lock
+daily_sync.lock
+cron.log
 
-grep -qxF '.daily_sync.lock/' .gitignore || echo '.daily_sync.lock/' >> .gitignore
-grep -qxF 'cron.log' .gitignore || echo 'cron.log' >> .gitignore.daily_sync.lock
+# Machine-specific cron/launcher scripts. These live in ~/.local/bin and hold
+# absolute local paths (repo location, $HOME log dirs); never publish them.
+elsatv-music-sync.sh
+elsatv-posts-sync.sh
+sys_scripts/
+local_sync.sh
+local_queries.sh
