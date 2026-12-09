@@ -1,5 +1,23 @@
 [
   {
+    "song_name": "Backdraft Can Neither Confirm nor Deny",
+    "date_published": "2026-12-09",
+    "date_pattern": "3 · 9 · 0",
+    "album_name": "Backdraft Can Neither Confirm nor Deny",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "https://once.app/api/files/cover-art/78948911-7507-4307-ad17-1c9b06c984d7/97b0cab6-5ac2-48b9-afc5-570006bb9719.png"
+  },
+  {
+    "song_name": "Autonomous sIATANs Butterfly",
+    "date_published": "2026-12-09",
+    "date_pattern": "3 · 9 · 0",
+    "album_name": "Autonomous sIATANs Butterfly",
+    "youtube_link": "https://music.youtube.com/watch?v=U5t0Qkmb-vA&list=OLAK5uy_kiaUDWzj7DTGPl8Qrn3UQzx4g-w_RT8-A",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kiaUDWzj7DTGPl8Qrn3UQzx4g-w_RT8-A",
+    "cover_art": "https://i.ytimg.com/vi/U5t0Qkmb-vA/hqdefault.jpg"
+  },
+  {
     "song_name": "elfalpha::dev",
     "date_published": "2026-12-03",
     "date_pattern": "3 · 3 · 0",
