@@ -487,24 +487,21 @@
  },
  "0cfa54de-9a8e-46ad-a252-42ba8b369164": {
   "title": "Resurrect My Pet Yet?",
-  "youtube_url": null,
-  "album_link": null,
-  "cover_art": "",
-  "checked_status": "submitted"
+  "youtube_url": "https://music.youtube.com/watch?v=5T1WWyhv8HE",
+  "album_link": "",
+  "cover_art": "https://i.ytimg.com/vi/5T1WWyhv8HE/hqdefault.jpg"
  },
  "d09be846-7853-4bcb-b5b4-86fd4e20112b": {
   "title": "sIA-TANs Interrogate Gate 8",
-  "youtube_url": null,
-  "album_link": null,
-  "cover_art": "",
-  "checked_status": "submitted"
+  "youtube_url": "https://music.youtube.com/watch?v=61wzsDv-n5I",
+  "album_link": "",
+  "cover_art": "https://i.ytimg.com/vi/61wzsDv-n5I/hqdefault.jpg"
  },
  "616ffa19-df2b-4742-a875-74e98e0fdc71": {
   "title": "Planet Wobble.exe",
-  "youtube_url": null,
-  "album_link": null,
-  "cover_art": "",
-  "checked_status": "submitted"
+  "youtube_url": "https://music.youtube.com/watch?v=jaW1lW_na90",
+  "album_link": "",
+  "cover_art": "https://i.ytimg.com/vi/jaW1lW_na90/hqdefault.jpg"
  },
  "29b4936c-7495-4f76-9f44-4789570b7eea": {
   "title": "Rats In Boats",
@@ -520,10 +517,9 @@
  },
  "37c2dcc9-1a51-4a03-8ff4-17e9dc471646": {
   "title": "elfalpha::dev",
-  "youtube_url": null,
-  "album_link": null,
-  "cover_art": "",
-  "checked_status": "submitted"
+  "youtube_url": "https://music.youtube.com/watch?v=GfkLConOT4k&list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA",
+  "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA",
+  "cover_art": "https://i.ytimg.com/vi/GfkLConOT4k/hqdefault.jpg"
  },
  "f77c1443-770c-46cb-a400-5ad1e6b673ea": {
   "title": "Ghosts’ Drive: Solid State",

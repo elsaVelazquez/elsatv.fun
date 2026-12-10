@@ -41,6 +41,10 @@ TRACKS_FILE = Path('lore/tracks_cache.json')
 # Shown on any card that has no track/album art yet.
 PENDING_LOGO = 'elfalpha_logo.png'
 RELEASES_URL = 'https://www.youtube.com/@elsavelaz/releases'
+# Distributed releases are auto-uploaded to the "DJ Elsa - Topic" channel, not
+# to the main channel's releases shelf. Reading both is what lets an album
+# resolve even when ONCE never listed a YouTube Music store for it.
+TOPIC_RELEASES_URL = 'https://www.youtube.com/channel/UC8p2YZheQLKVxMmhENGmDdQ/releases'
 UA = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/120.0 Safari/537.36')
 
@@ -171,11 +175,15 @@ def tracks_from_once(release_id, pat, retries=3):
     song titles current.
 
     Cached in lore/tracks_cache.json in the exact shape build_albums.py uses,
-    so a tracklist is fetched once and either script reuses it.
+    so a tracklist is fetched once and either script reuses it. A cached entry
+    is reused only when it is complete: a tracklist saved before ONCE knew a
+    track's video id has youtube_link empty for that track, and reusing it as
+    final is what kept a live song showing as dead text. An incomplete entry
+    is re-fetched, and the richer result replaces it.
     """
     cache = _load_tracks()
     cached = cache.get(release_id)
-    if cached:
+    if cached and all(t.get('youtube_link') for t in cached):
         return cached
 
     headers = {'Authorization': f'Bearer {pat}', 'Content-Type': 'application/json'}
@@ -348,11 +356,25 @@ def yt_link_from_once(release_id, pat, retries=4):
     """
     Ask ONCE where the release is live on YouTube Music.
 
-    The release detail endpoint lists every store with a `urlInStore` once the
-    track is "Confirmed live" — that is the authoritative link, no YouTube API
-    quota involved.
+    Two endpoints are read, in order, because they do not always agree:
+
+      /v1/releases/{id}/status  the per-store roll-up. Usually carries
+                                "YouTube Music" with a urlInStore.
+      /v1/releases/{id}         the release detail. For some releases the
+                                status roll-up omits YouTube Music entirely
+                                while the detail still lists it as "On store"
+                                with the watch URL. Reading only /status is
+                                what made a live album look unlinkable.
+
+    Returns the watch URL, or None when neither endpoint has one.
     """
     headers = {'Authorization': f'Bearer {pat}', 'Content-Type': 'application/json'}
+
+    def yt_from(stores):
+        for store in stores or []:
+            if store.get('storeName') == 'YouTube Music' and store.get('urlInStore'):
+                return store['urlInStore']
+        return None
 
     for attempt in range(retries):
         try:
@@ -368,9 +390,25 @@ def yt_link_from_once(release_id, pat, retries=4):
             response.raise_for_status()
             data = response.json()
 
-            for store in data.get('storeStatuses', []):
-                if store.get('storeName') == 'YouTube Music' and store.get('urlInStore'):
-                    return store['urlInStore']
+            link = yt_from(data.get('storeStatuses'))
+            if link:
+                return link
+
+            # /status had no YouTube Music row — the detail usually still does,
+            # under revelator_store_statuses (the raw distributor roll-up).
+            detail = requests.get(
+                f'https://once.app/v1/releases/{release_id}',
+                headers=headers, timeout=30
+            )
+            if detail.ok:
+                body = detail.json()
+                release = body.get('release', body)
+                link = yt_from(release.get('revelator_store_statuses'))
+                if link:
+                    return link
+                link = yt_from(release.get('storeStatuses'))
+                if link:
+                    return link
             return None
 
         except Exception as e:
@@ -389,19 +427,34 @@ def norm(s):
 
 def scrape_channel_releases():
     """
-    Scrape https://www.youtube.com/@elsavelaz/releases.
+    Scrape the public release shelves, main channel and Topic channel both.
 
     Each album card in the HTML contains:
         title="<album name>" href="/watch?v=<videoId>&amp;list=OLAK5uy_..."
 
     Returns {"<normalised title>": {"title", "youtube_url", "video_id"}}.
     No API key, no quota — this is what the public page itself renders.
+
+    Two pages are read on purpose: a release the owner uploaded themselves sits
+    on @elsavelaz/releases, but a distributed one is auto-uploaded to
+    "DJ Elsa - Topic" and never appears on the main shelf. Reading only the
+    main page meant such an album could be live and still read "Coming soon".
     """
+    found = {}
+    for label, url in (('main', RELEASES_URL), ('topic', TOPIC_RELEASES_URL)):
+        found.update(_scrape_releases_html(url, label))
+
+    print(f"  📄 releases page: {len(found)} albums", flush=True)
+    return found
+
+
+def _scrape_releases_html(url, label):
+    """Parse one releases shelf. Returns the normalised-title map, or {}."""
     try:
-        response = requests.get(RELEASES_URL, headers={'User-Agent': UA}, timeout=60)
+        response = requests.get(url, headers={'User-Agent': UA}, timeout=60)
         response.raise_for_status()
     except Exception as e:
-        print(f"  ⚠️  could not scrape releases page: {e}")
+        print(f"  ⚠️  could not scrape {label} releases page: {e}")
         return {}
 
     html = response.text
@@ -446,8 +499,54 @@ def scrape_channel_releases():
             if pid and name:
                 _add(name.group(1), vid.group(1) if vid else None, pid.group(1))
 
-    print(f"  📄 releases page: {len(found)} albums", flush=True)
+    print(f"  📄 {label} releases page: {len(found)} albums", flush=True)
     return found
+
+
+def search_youtube_title(title):
+    """
+    Last resort: find a release's video by searching YouTube for its title.
+
+    Some distributed releases exist and play, yet sit on no browsable shelf:
+    not on @elsavelaz/releases, not on the "DJ Elsa - Topic" releases tab, and
+    not on ONCE's store list (ONCE only ever records the stores it was told
+    about). Search is the one place such a video is reachable, so it is used
+    only after every cheaper source has come back empty.
+
+    Returns {'video_id', 'youtube_url', 'playlist_url'} or None. The first
+    result whose title matches after normalisation wins — never a lookalike.
+    """
+    try:
+        r = requests.get(
+            'https://www.youtube.com/results',
+            params={'search_query': f'{title} DJ Elsa'},
+            headers={'User-Agent': UA}, timeout=60,
+        )
+        r.raise_for_status()
+    except Exception as e:
+        print(f"  ⚠️  YouTube search failed: {e}", flush=True)
+        return None
+
+    html = r.text
+    want = norm(title)
+    # Each videoRenderer holds the title and (sometimes) the album playlist.
+    for chunk in html.split('"videoRenderer":{')[1:]:
+        name = re.search(r'"title":\{"runs":\[\{"text":"([^"]+)"', chunk)
+        vid = re.search(r'"videoId":"([A-Za-z0-9_-]{11})"', chunk)
+        if not (name and vid) or norm(name.group(1)) != want:
+            continue
+        playlist = re.search(r'OLAK5uy_[A-Za-z0-9_-]+', chunk)
+        if playlist:
+            return {
+                'video_id': vid.group(1),
+                'youtube_url': f'https://music.youtube.com/watch?v={vid.group(1)}'
+                               f'&list={playlist.group(0)}',
+                'playlist_url': f'https://music.youtube.com/playlist?list={playlist.group(0)}',
+            }
+        return {'video_id': vid.group(1),
+                'youtube_url': f'https://music.youtube.com/watch?v={vid.group(1)}'}
+
+    return None
 
 
 def search_youtube_video(title, api_key):
@@ -631,6 +730,19 @@ def create_album_data(releases, api_key):
             playlist_url = playlist_url or hit.get('playlist_url')
             # the scraped watch?v=&list= URL is what the live page already had
             hit_link = hit.get('youtube_url') or ''
+
+        # 3) last resort: find it by title in YouTube search. Reached only when
+        # ONCE has no store link and neither release shelf lists the album —
+        # the case where a distributed release is live and playable but sits on
+        # no browsable page. Cached below like any other found link, so this
+        # search happens once per release, not on every run.
+        if not youtube_url and rid in scrape_ids:
+            searched = search_youtube_title(title)
+            if searched:
+                youtube_url = searched['youtube_url']
+                playlist_url = playlist_url or searched.get('playlist_url')
+                hit_link = youtube_url
+                print(f"  ✅ search: {youtube_url}", flush=True)
 
         # A playlist the owner typed into manual_links.json is "preferred": it
         # replaces whatever link the card had, so the button opens the album.

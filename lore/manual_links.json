@@ -4,6 +4,10 @@
     "youtube_link": "https://www.youtube.com/watch?v=z_e14ecs-KU&list=OLAK5uy_mSF01UaY0k8YpzHduBuVa53ZPwfe4pJ0I",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mSF01UaY0k8YpzHduBuVa53ZPwfe4pJ0I"
   },
+  "elfalpha::dev": {
+    "youtube_link": "https://music.youtube.com/watch?v=GfkLConOT4k&list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA"
+  },
   "The Divine Spiral: Hybrid Birth": {
     "youtube_link": "https://www.youtube.com/watch?v=684U2aSmpK8&list=OLAK5uy_lUrrJ-sWIJaKb8aUYiJQJzVs2z9nw3F3A",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lUrrJ-sWIJaKb8aUYiJQJzVs2z9nw3F3A"
@@ -27,5 +31,9 @@
   "Real Dream Is Real": {
     "youtube_link": "https://www.youtube.com/watch?v=uhKsURRr0Rw&list=OLAK5uy_kd-zoKzT3Z3iAKyyxipOHaVU4AN0iv0dQ",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kyXxhYtBc1Aiai9iCLGvkS07ajG9Cz4_8"
+  },
+  "Alternate Happy Endings": {
+    "youtube_link": "https://www.youtube.com/watch?v=Ng7knmzKFTA&list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY"
   }
 }
