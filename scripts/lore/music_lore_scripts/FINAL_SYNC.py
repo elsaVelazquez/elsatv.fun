@@ -41,6 +41,12 @@ TRACKS_FILE = Path('lore/tracks_cache.json')
 # Shown on any card that has no track/album art yet.
 PENDING_LOGO = 'elfalpha_logo.png'
 RELEASES_URL = 'https://www.youtube.com/@elsavelaz/releases'
+# Host for every generated song/album link. YouTube Music is the canonical
+# source (ONCE publishes these URLs and the "Listen on YouTube Music" button is
+# unchanged), and each card also gets a plain www.youtube.com twin beside it so
+# listeners without YT Music get a normal watch page. Set this to
+# 'www.youtube.com' only if the YT Music links should ever be replaced outright.
+YT_HOST = 'music.youtube.com'
 # Distributed releases are auto-uploaded to the "DJ Elsa - Topic" channel, not
 # to the main channel's releases shelf. Reading both is what lets an album
 # resolve even when ONCE never listed a YouTube Music store for it.
@@ -206,7 +212,7 @@ def tracks_from_once(release_id, pat, retries=3):
                     'song_name': name,
                     'duration': _duration(t.get('duration')),
                     # direct link to this song, when ONCE knows its video id
-                    'youtube_link': (f'https://music.youtube.com/watch?v={vid}'
+                    'youtube_link': (f'https://{YT_HOST}/watch?v={vid}'
                                      if vid else ''),
                 })
             tracks.sort(key=lambda t: t['track_number'])
@@ -471,10 +477,10 @@ def _scrape_releases_html(url, label):
         found[norm(title)] = {
             'title': title,
             'video_id': video_id,
-            'youtube_url': (f'https://music.youtube.com/watch?v={video_id}&list={playlist}'
+            'youtube_url': (f'https://{YT_HOST}/watch?v={video_id}&list={playlist}'
                             if video_id else
-                            f'https://music.youtube.com/playlist?list={playlist}'),
-            'playlist_url': f'https://music.youtube.com/playlist?list={playlist}',
+                            f'https://{YT_HOST}/playlist?list={playlist}'),
+            'playlist_url': f'https://{YT_HOST}/playlist?list={playlist}',
         }
 
     # Shape A — rendered DOM:
@@ -539,12 +545,12 @@ def search_youtube_title(title):
         if playlist:
             return {
                 'video_id': vid.group(1),
-                'youtube_url': f'https://music.youtube.com/watch?v={vid.group(1)}'
+                'youtube_url': f'https://{YT_HOST}/watch?v={vid.group(1)}'
                                f'&list={playlist.group(0)}',
-                'playlist_url': f'https://music.youtube.com/playlist?list={playlist.group(0)}',
+                'playlist_url': f'https://{YT_HOST}/playlist?list={playlist.group(0)}',
             }
         return {'video_id': vid.group(1),
-                'youtube_url': f'https://music.youtube.com/watch?v={vid.group(1)}'}
+                'youtube_url': f'https://{YT_HOST}/watch?v={vid.group(1)}'}
 
     return None
 
@@ -582,7 +588,7 @@ def search_youtube_video(title, api_key):
                 return {
                     'video_id': video_id,
                     'thumbnail': f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg",
-                    'url': f"https://music.youtube.com/watch?v={video_id}"
+                    'url': f"https://{YT_HOST}/watch?v={video_id}"
                 }
             return None
 
@@ -824,6 +830,9 @@ def create_album_data(releases, api_key):
             'cover_art': cover,
             'youtube_url': youtube_url or '',
             'album_link': playlist_url or '',
+            # the album's own video id, when known — used to build the plain
+            # YouTube twin as watch?v=…&list=… rather than a bare playlist
+            'video_id': video_id or '',
             # albums.json first (already resolved, no request), then ONCE for a
             # release submitted since that snapshot was taken.
             'songs': _with_song_links(
@@ -856,6 +865,56 @@ def _with_song_links(songs, qa_songs):
         if link:
             s['youtube_link'] = link
     return songs
+
+
+def _plain_youtube_url(href, album):
+    """
+    The www.youtube.com twin of an album's YouTube Music link.
+
+    Prefers watch?v=<video>&list=<album>: it opens on a watch page and plays,
+    with the whole album queued. A bare /playlist?list=… URL is kept only when
+    no video id is known, because that page lists tracks but plays nothing.
+
+    Returns '' when there is nothing sensible to build (e.g. no YouTube link at
+    all), so the caller can simply skip the second button.
+    """
+    if not href:
+        return ''
+    playlist = ''
+    m = re.search(r'[?&]list=(OLAK5uy_[A-Za-z0-9_-]+)', href)
+    if m:
+        playlist = m.group(1)
+
+    video = ''
+    m = re.search(r'[?&]v=([A-Za-z0-9_-]{11})', href)
+    if m:
+        video = m.group(1)
+    elif album.get('youtube_url'):
+        m = re.search(r'[?&]v=([A-Za-z0-9_-]{11})', album['youtube_url'])
+        if m:
+            video = m.group(1)
+    if not video:
+        video = album.get('video_id') or ''
+    if not video:
+        for s in (album.get('songs') or []):
+            m = re.search(r'[?&]v=([A-Za-z0-9_-]{11})', s.get('youtube_link') or '')
+            if m:
+                video = m.group(1)
+                break
+
+    if video and playlist:
+        # &index=1 opens the queue at the first track, the same landing the
+        # full music set gets. Without it YouTube sometimes shows a bare video
+        # page and the album queue is easy to miss.
+        return (f'https://www.youtube.com/watch?v={video}'
+                f'&list={playlist}&index=1')
+    if video:
+        return f'https://www.youtube.com/watch?v={video}'
+    if playlist:
+        return f'https://www.youtube.com/playlist?list={playlist}'
+    if 'youtube.com' in href:
+        return href.replace('music.youtube.com', 'www.youtube.com', 1)
+    return ''
 
 
 def _song_title(song):
@@ -978,6 +1037,10 @@ def create_html(albums):
     .album-link { display: inline-block; background: #b8ff43; color: #131a0c; padding: 8px 16px; text-decoration: none; border-radius: 5px; font-weight: bold; }
     .album-link:hover { filter: brightness(1.1); }
     .album-link.pending { background: #303a2d; color: #aeb8a7; }
+    /* plain-YouTube twin: same video, quieter so the YT Music button stays
+       the primary action but both are obvious */
+    .album-link.alt { background: transparent; color: #b8ff43; border: 1px solid #b8ff43; margin-left: 8px; }
+    .album-link.alt:hover { background: rgba(184,255,67,.12); filter: none; }
     /* logo sits whole inside the frame instead of being cropped to fill */
     .album img.pending-cover { object-fit: contain; background: #0e120c; padding: 18px; box-sizing: border-box; }
     /* the release a homepage cover linked to: it sits first in the grid and
@@ -1039,8 +1102,22 @@ def create_html(albums):
     for i, album in enumerate(albums):
         # ONCE cover-art URLs are account-private (404 for a browser), so only
         # use a cover we know is publicly loadable. Anything without one gets
-        # the ElfAlpha logo.
+        # the album's own YouTube thumbnail — free, always public, and the real
+        # artwork — before falling back to the ElfAlpha logo.
         cover = album['cover_art'] if 'ytimg' in album['cover_art'] else ''
+        if not cover:
+            vid = album.get('video_id') or ''
+            if not vid:
+                m = re.search(r'[?&]v=([A-Za-z0-9_-]{11})', album.get('youtube_url') or '')
+                vid = m.group(1) if m else ''
+            if not vid:
+                for s in (album.get('songs') or []):
+                    m = re.search(r'[?&]v=([A-Za-z0-9_-]{11})', s.get('youtube_link') or '')
+                    if m:
+                        vid = m.group(1)
+                        break
+            if vid:
+                cover = f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg'
         img_class = ''
         if not cover:
             cover = PENDING_LOGO
@@ -1059,8 +1136,16 @@ def create_html(albums):
             href = next((s.get('youtube_link') for s in album['songs']
                          if s.get('youtube_link')), '')
         if href:
+            # Two ways in, same audio. The YouTube Music button is unchanged —
+            # it works and some listeners prefer it. The plain YouTube button
+            # is added beside it for everyone else: same album queue, but a
+            # normal watch page with no YT Music sign-up wall.
+            yt_href = _plain_youtube_url(href, album)
             link = (f'<a href="{href}" target="_blank" rel="noopener" '
                     f'class="album-link">Listen on YouTube Music</a>')
+            if yt_href and yt_href != href:
+                link += (f'<a href="{yt_href}" target="_blank" rel="noopener" '
+                         f'class="album-link alt">YouTube</a>')
         else:
             link = '<span class="album-link pending">Coming soon</span>'
 

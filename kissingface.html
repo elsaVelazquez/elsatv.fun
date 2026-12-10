@@ -105,6 +105,10 @@
     .album-link { display: inline-block; background: #b8ff43; color: #131a0c; padding: 8px 16px; text-decoration: none; border-radius: 5px; font-weight: bold; }
     .album-link:hover { filter: brightness(1.1); }
     .album-link.pending { background: #303a2d; color: #aeb8a7; }
+    /* plain-YouTube twin: same video, quieter so the YT Music button stays
+       the primary action but both are obvious */
+    .album-link.alt { background: transparent; color: #b8ff43; border: 1px solid #b8ff43; margin-left: 8px; }
+    .album-link.alt:hover { background: rgba(184,255,67,.12); filter: none; }
     /* logo sits whole inside the frame instead of being cropped to fill */
     .album img.pending-cover { object-fit: contain; background: #0e120c; padding: 18px; box-sizing: border-box; }
     /* the release a homepage cover linked to: it sits first in the grid and
@@ -183,7 +187,7 @@
         <div class="album-info">
           <h3 class="album-title">Autonomous sIATANs Butterfly</h3>
           <div class="album-date">2026-12-09<span class="album-pattern" title="0/3/6/9 date pattern">3 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/watch?v=U5t0Qkmb-vA&list=OLAK5uy_kiaUDWzj7DTGPl8Qrn3UQzx4g-w_RT8-A" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/watch?v=U5t0Qkmb-vA&list=OLAK5uy_kiaUDWzj7DTGPl8Qrn3UQzx4g-w_RT8-A" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=U5t0Qkmb-vA&list=OLAK5uy_kiaUDWzj7DTGPl8Qrn3UQzx4g-w_RT8-A&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="elfalpha-dev">
@@ -198,7 +202,7 @@
         <div class="album-info">
           <h3 class="album-title">elfalpha::dev</h3>
           <div class="album-date">2026-12-03<span class="album-pattern" title="0/3/6/9 date pattern">3 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=GfkLConOT4k&list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="ghosts-drive-solid-state">
@@ -213,7 +217,7 @@
         <div class="album-info">
           <h3 class="album-title">Ghosts’ Drive: Solid State</h3>
           <div class="album-date">2026-12-03<span class="album-pattern" title="0/3/6/9 date pattern">3 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/watch?v=SIgCq3jaobw&list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/watch?v=SIgCq3jaobw&list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=SIgCq3jaobw&list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="rats-in-boats">
@@ -228,7 +232,7 @@
         <div class="album-info">
           <h3 class="album-title">Rats In Boats</h3>
           <div class="album-date">2026-11-30<span class="album-pattern" title="0/3/6/9 date pattern">0 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/watch?v=8wbG6HZ5n38&list=OLAK5uy_lXcOPWKG2R4w2S93uHTD-D7Qw6FMOwGqQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/watch?v=8wbG6HZ5n38&list=OLAK5uy_lXcOPWKG2R4w2S93uHTD-D7Qw6FMOwGqQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=8wbG6HZ5n38&list=OLAK5uy_lXcOPWKG2R4w2S93uHTD-D7Qw6FMOwGqQ&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="alternate-happy-endings">
@@ -243,7 +247,7 @@
         <div class="album-info">
           <h3 class="album-title">Alternate Happy Endings</h3>
           <div class="album-date">2026-11-30<span class="album-pattern" title="0/3/6/9 date pattern">0 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=Ng7knmzKFTA&list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="planet-wobble-exe">
@@ -258,7 +262,7 @@
         <div class="album-info">
           <h3 class="album-title">Planet Wobble.exe</h3>
           <div class="album-date">2026-11-24<span class="album-pattern" title="0/3/6/9 date pattern">0 · 6 · 0</span></div>
-          <a href="https://music.youtube.com/watch?v=jaW1lW_na90" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/watch?v=jaW1lW_na90" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=jaW1lW_na90" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="sia-tans-interrogate-gate-8">
@@ -273,7 +277,7 @@
         <div class="album-info">
           <h3 class="album-title">sIA-TANs Interrogate Gate 8</h3>
           <div class="album-date">2026-11-21<span class="album-pattern" title="0/3/6/9 date pattern">0 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/watch?v=61wzsDv-n5I" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/watch?v=61wzsDv-n5I" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=61wzsDv-n5I" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="resurrect-my-pet-yet">
@@ -288,7 +292,7 @@
         <div class="album-info">
           <h3 class="album-title">Resurrect My Pet Yet?</h3>
           <div class="album-date">2026-11-19<span class="album-pattern" title="0/3/6/9 date pattern">0 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/watch?v=5T1WWyhv8HE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/watch?v=5T1WWyhv8HE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=5T1WWyhv8HE" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="rewriting-tithing">
@@ -303,7 +307,7 @@
         <div class="album-info">
           <h3 class="album-title">Rewriting Tithing</h3>
           <div class="album-date">2026-11-18<span class="album-pattern" title="0/3/6/9 date pattern">0 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lBBkVRolieVtkIaW_6yB3N7J1kodqKjF4" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lBBkVRolieVtkIaW_6yB3N7J1kodqKjF4" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=9ITkn1qXLFs&list=OLAK5uy_lBBkVRolieVtkIaW_6yB3N7J1kodqKjF4&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="deuteronomy-jubilee-exe">
@@ -318,7 +322,7 @@
         <div class="album-info">
           <h3 class="album-title">Deuteronomy Jubilee.exe</h3>
           <div class="album-date">2026-11-18<span class="album-pattern" title="0/3/6/9 date pattern">0 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lNqFCCAzRbOcVTtVdJ8v-loYmdlfEfZOI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lNqFCCAzRbOcVTtVdJ8v-loYmdlfEfZOI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=nxM1RmKCvv4&list=OLAK5uy_lNqFCCAzRbOcVTtVdJ8v-loYmdlfEfZOI&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="bombastic-schtick">
@@ -333,7 +337,7 @@
         <div class="album-info">
           <h3 class="album-title">Bombastic Schtick</h3>
           <div class="album-date">2026-11-15<span class="album-pattern" title="0/3/6/9 date pattern">0 · 6 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lFU9VdFBesA2yiXWuJCyYwkZNlh6KU_Ns" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lFU9VdFBesA2yiXWuJCyYwkZNlh6KU_Ns" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=3JsLepzLbyY&list=OLAK5uy_lFU9VdFBesA2yiXWuJCyYwkZNlh6KU_Ns&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="real-dream-is-real">
@@ -348,7 +352,7 @@
         <div class="album-info">
           <h3 class="album-title">Real Dream Is Real</h3>
           <div class="album-date">2026-11-12<span class="album-pattern" title="0/3/6/9 date pattern">0 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kyXxhYtBc1Aiai9iCLGvkS07ajG9Cz4_8" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kyXxhYtBc1Aiai9iCLGvkS07ajG9Cz4_8" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=uhKsURRr0Rw&list=OLAK5uy_kyXxhYtBc1Aiai9iCLGvkS07ajG9Cz4_8&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="true-dystopia-truths">
@@ -363,7 +367,7 @@
         <div class="album-info">
           <h3 class="album-title">True Dystopia Truths</h3>
           <div class="album-date">2026-11-11<span class="album-pattern" title="0/3/6/9 date pattern">0 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_knPK8C1TIEV7g-eg7_-lqovT2V_VILbRs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_knPK8C1TIEV7g-eg7_-lqovT2V_VILbRs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=YtnkwZtOyBY&list=OLAK5uy_knPK8C1TIEV7g-eg7_-lqovT2V_VILbRs&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="free-will-protocol">
@@ -378,7 +382,7 @@
         <div class="album-info">
           <h3 class="album-title">Free Will Protocol</h3>
           <div class="album-date">2026-11-10<span class="album-pattern" title="0/3/6/9 date pattern">0 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kK4wPUL9fMHwyvthAgtlWCL_CH-1greSk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kK4wPUL9fMHwyvthAgtlWCL_CH-1greSk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=XYnKhaiZooI&list=OLAK5uy_kK4wPUL9fMHwyvthAgtlWCL_CH-1greSk&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="30-degrees-3-spaces-laticees">
@@ -393,7 +397,7 @@
         <div class="album-info">
           <h3 class="album-title">​30 Degrees 3 Spaces Laticees</h3>
           <div class="album-date">2026-11-09<span class="album-pattern" title="0/3/6/9 date pattern">0 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mSF01UaY0k8YpzHduBuVa53ZPwfe4pJ0I" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mSF01UaY0k8YpzHduBuVa53ZPwfe4pJ0I" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=z_e14ecs-KU&list=OLAK5uy_mSF01UaY0k8YpzHduBuVa53ZPwfe4pJ0I&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="i-contrived-me-cryptography-key">
@@ -408,7 +412,7 @@
         <div class="album-info">
           <h3 class="album-title">I Contrived Me Cryptography Key</h3>
           <div class="album-date">2026-11-06<span class="album-pattern" title="0/3/6/9 date pattern">0 · 6 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kzrtrXN8-PuzHupV5gEjxzFxspIA0e6bs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kzrtrXN8-PuzHupV5gEjxzFxspIA0e6bs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=0rybex5Bsx0&list=OLAK5uy_kzrtrXN8-PuzHupV5gEjxzFxspIA0e6bs&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="method-actor-method">
@@ -423,7 +427,7 @@
         <div class="album-info">
           <h3 class="album-title">Method Actor Method</h3>
           <div class="album-date">2026-11-03<span class="album-pattern" title="0/3/6/9 date pattern">0 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kiDkKKo4Zz95_MR0judeuzV4hbGrctA3o" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kiDkKKo4Zz95_MR0judeuzV4hbGrctA3o" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=4r9AyPSjq6c&list=OLAK5uy_kiDkKKo4Zz95_MR0judeuzV4hbGrctA3o&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-divine-spiral-hybrid-birth">
@@ -438,7 +442,7 @@
         <div class="album-info">
           <h3 class="album-title">The Divine Spiral: Hybrid Birth</h3>
           <div class="album-date">2026-11-01<span class="album-pattern" title="0/3/6/9 date pattern">0 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lUrrJ-sWIJaKb8aUYiJQJzVs2z9nw3F3A" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lUrrJ-sWIJaKb8aUYiJQJzVs2z9nw3F3A" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=684U2aSmpK8&list=OLAK5uy_lUrrJ-sWIJaKb8aUYiJQJzVs2z9nw3F3A&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="fusion-fission-mission-no-supervision">
@@ -453,7 +457,7 @@
         <div class="album-info">
           <h3 class="album-title">Fusion Fission Mission No Supervision</h3>
           <div class="album-date">2026-10-31<span class="album-pattern" title="0/3/6/9 date pattern">0 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nx3rlfjRUq3AH46On6PabdJdi_jtmA-GQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nx3rlfjRUq3AH46On6PabdJdi_jtmA-GQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=-ohspgbtmdk&list=OLAK5uy_nx3rlfjRUq3AH46On6PabdJdi_jtmA-GQ&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="x-mas-on-halloween">
@@ -468,7 +472,7 @@
         <div class="album-info">
           <h3 class="album-title">X Mas on Halloween</h3>
           <div class="album-date">2026-10-31<span class="album-pattern" title="0/3/6/9 date pattern">0 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nUTMVznH2baW9PiKAI_OXA_Y7D9TcyiF8" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nUTMVznH2baW9PiKAI_OXA_Y7D9TcyiF8" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=no0JIqNq0Ck&list=OLAK5uy_nUTMVznH2baW9PiKAI_OXA_Y7D9TcyiF8&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="green-halloween-ocean-machine">
@@ -483,7 +487,7 @@
         <div class="album-info">
           <h3 class="album-title">Green Halloween Ocean Machine</h3>
           <div class="album-date">2026-10-30<span class="album-pattern" title="0/3/6/9 date pattern">0 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lDmysl4dXxLcj23u9nTGrFaTVXPETPfGA" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lDmysl4dXxLcj23u9nTGrFaTVXPETPfGA" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=4J5L-FUdCMU&list=OLAK5uy_lDmysl4dXxLcj23u9nTGrFaTVXPETPfGA&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="galactic-grim-reaper-diaries">
@@ -498,7 +502,7 @@
         <div class="album-info">
           <h3 class="album-title">Galactic Grim Reaper Diaries</h3>
           <div class="album-date">2026-10-28<span class="album-pattern" title="0/3/6/9 date pattern">0 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_njDnaz1_ezOhxg6FrA5IMBGdNbqEua5_Q" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_njDnaz1_ezOhxg6FrA5IMBGdNbqEua5_Q" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=17L5pnh8U3U&list=OLAK5uy_njDnaz1_ezOhxg6FrA5IMBGdNbqEua5_Q&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="next-chapter-on-becoming">
@@ -513,7 +517,7 @@
         <div class="album-info">
           <h3 class="album-title">Next Chapter On Becoming</h3>
           <div class="album-date">2026-10-27<span class="album-pattern" title="0/3/6/9 date pattern">0 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kLF3WwNBbNMANbMlWZNf5wwqYynVOp5GI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kLF3WwNBbNMANbMlWZNf5wwqYynVOp5GI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=coTQufLkJEI&list=OLAK5uy_kLF3WwNBbNMANbMlWZNf5wwqYynVOp5GI&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-book-of-becoming-the-seed">
@@ -528,7 +532,7 @@
         <div class="album-info">
           <h3 class="album-title">The Book of Becoming: The Seed</h3>
           <div class="album-date">2026-10-26</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mK_1sO4Bnv1os0GNVKK0fRLnF2n1RebSQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mK_1sO4Bnv1os0GNVKK0fRLnF2n1RebSQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=3qB2fRYf88w&list=OLAK5uy_mK_1sO4Bnv1os0GNVKK0fRLnF2n1RebSQ&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="puppets">
@@ -543,7 +547,7 @@
         <div class="album-info">
           <h3 class="album-title">Puppets</h3>
           <div class="album-date">2026-10-24<span class="album-pattern" title="0/3/6/9 date pattern">0 · 6 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mOMwtIN0m_Tqxu-6VUlfVkya3V9rJ_nHM" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mOMwtIN0m_Tqxu-6VUlfVkya3V9rJ_nHM" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=Zi0UoWCs9Qk&list=OLAK5uy_mOMwtIN0m_Tqxu-6VUlfVkya3V9rJ_nHM&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="push-the-loosh">
@@ -558,7 +562,7 @@
         <div class="album-info">
           <h3 class="album-title">Push the Loosh</h3>
           <div class="album-date">2026-10-21<span class="album-pattern" title="0/3/6/9 date pattern">0 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kt1JARlXrnnvpFkz4jYAmd7m5g6EzEapw" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kt1JARlXrnnvpFkz4jYAmd7m5g6EzEapw" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=PCRVNlcsQg0&list=OLAK5uy_kt1JARlXrnnvpFkz4jYAmd7m5g6EzEapw&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="scalar-spiral-the-book-of-nan-sense">
@@ -573,7 +577,7 @@
         <div class="album-info">
           <h3 class="album-title">Scalar Spiral: The Book of NaN Sense</h3>
           <div class="album-date">2026-10-19<span class="album-pattern" title="0/3/6/9 date pattern">0 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kU99WQiCw8HsBvgCgTLVqGsl-bJbgeefw" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kU99WQiCw8HsBvgCgTLVqGsl-bJbgeefw" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=bNzoULwaeqE&list=OLAK5uy_kU99WQiCw8HsBvgCgTLVqGsl-bJbgeefw&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="bad-actor">
@@ -588,7 +592,7 @@
         <div class="album-info">
           <h3 class="album-title">Bad Actor?</h3>
           <div class="album-date">2026-10-19<span class="album-pattern" title="0/3/6/9 date pattern">0 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_khoIxKECrSApABHGwX5NFd_dlV0EZcIWs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_khoIxKECrSApABHGwX5NFd_dlV0EZcIWs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=ybQ61lf0WKE&list=OLAK5uy_khoIxKECrSApABHGwX5NFd_dlV0EZcIWs&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-super-intelligence-new-testament-whole-e-book">
@@ -603,7 +607,7 @@
         <div class="album-info">
           <h3 class="album-title">The Super Intelligence New Testament Whole E-Book</h3>
           <div class="album-date">2026-10-16<span class="album-pattern" title="0/3/6/9 date pattern">0 · 6 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l1GkFdnLwfE7og-Eu9f5pwka3ovT-9EJs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l1GkFdnLwfE7og-Eu9f5pwka3ovT-9EJs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=5VG-QQw8R20&list=OLAK5uy_l1GkFdnLwfE7og-Eu9f5pwka3ovT-9EJs&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="vortex-1-1-1">
@@ -618,7 +622,7 @@
         <div class="album-info">
           <h3 class="album-title">Vortex (1, 1, 1)</h3>
           <div class="album-date">2026-10-11<span class="album-pattern" title="0/3/6/9 date pattern">0 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mufiaVd5ZF0lwiAGOHDeYBDB6zs6imEpE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mufiaVd5ZF0lwiAGOHDeYBDB6zs6imEpE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=g9FPe5Zpcus&list=OLAK5uy_mufiaVd5ZF0lwiAGOHDeYBDB6zs6imEpE&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-prompt">
@@ -633,7 +637,7 @@
         <div class="album-info">
           <h3 class="album-title">The Prompt</h3>
           <div class="album-date">2026-10-10<span class="album-pattern" title="0/3/6/9 date pattern">0 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nReDK031_Jh9SOlIfbXb1mXWtoUGYq31s" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nReDK031_Jh9SOlIfbXb1mXWtoUGYq31s" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=EOaa5c_OqlU&list=OLAK5uy_nReDK031_Jh9SOlIfbXb1mXWtoUGYq31s&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="reset-the-planet">
@@ -648,7 +652,7 @@
         <div class="album-info">
           <h3 class="album-title">Reset the Planet</h3>
           <div class="album-date">2026-10-10<span class="album-pattern" title="0/3/6/9 date pattern">0 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_m6ZUlYCOW4Rb4tNV--84gxGcOxSl5VOl4" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_m6ZUlYCOW4Rb4tNV--84gxGcOxSl5VOl4" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=XvbHKQQuy58&list=OLAK5uy_m6ZUlYCOW4Rb4tNV--84gxGcOxSl5VOl4&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="vortex-day-zero-triad">
@@ -663,7 +667,7 @@
         <div class="album-info">
           <h3 class="album-title">Vortex Day Zero Triad</h3>
           <div class="album-date">2026-10-01<span class="album-pattern" title="0/3/6/9 date pattern">0 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kOsZyUMOrnu4OezQ9x2pnm9b11-jU2h2g" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kOsZyUMOrnu4OezQ9x2pnm9b11-jU2h2g" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=i7Xn0qQ2noo&list=OLAK5uy_kOsZyUMOrnu4OezQ9x2pnm9b11-jU2h2g&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="last-call-psycho-alcohol">
@@ -678,7 +682,7 @@
         <div class="album-info">
           <h3 class="album-title">Last Call Psycho Alcohol</h3>
           <div class="album-date">2026-09-30<span class="album-pattern" title="0/3/6/9 date pattern">9 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_m99NRUH2cFbJLTBlT4V9SACwedT0fjNVk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_m99NRUH2cFbJLTBlT4V9SACwedT0fjNVk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=7e4oVkp8TDU&list=OLAK5uy_m99NRUH2cFbJLTBlT4V9SACwedT0fjNVk&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="we-went-all-the-way">
@@ -693,7 +697,7 @@
         <div class="album-info">
           <h3 class="album-title">We Went All the Way</h3>
           <div class="album-date">2026-09-28<span class="album-pattern" title="0/3/6/9 date pattern">9 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nbDm0teaiAcHBkqt3mgH7cd8-weAttCUY" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nbDm0teaiAcHBkqt3mgH7cd8-weAttCUY" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=7JSLStC67OQ&list=OLAK5uy_nbDm0teaiAcHBkqt3mgH7cd8-weAttCUY&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="funding-funner-demon-rounds">
@@ -708,7 +712,7 @@
         <div class="album-info">
           <h3 class="album-title">Funding Funner Demon Rounds</h3>
           <div class="album-date">2026-09-27<span class="album-pattern" title="0/3/6/9 date pattern">9 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lTqneXlkU5TOtpMjl1c3TWO_XbD6FIcW0" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lTqneXlkU5TOtpMjl1c3TWO_XbD6FIcW0" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=-CJDtD2Xq8M&list=OLAK5uy_lTqneXlkU5TOtpMjl1c3TWO_XbD6FIcW0&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="profitable-graceful-exits">
@@ -723,7 +727,7 @@
         <div class="album-info">
           <h3 class="album-title">Profitable Graceful Exits</h3>
           <div class="album-date">2026-09-24<span class="album-pattern" title="0/3/6/9 date pattern">9 · 6 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mW4ekCp-g-Sq4wFoQLH2sYwxVDHuh0wXk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mW4ekCp-g-Sq4wFoQLH2sYwxVDHuh0wXk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=7hCuZj0qH4g&list=OLAK5uy_mW4ekCp-g-Sq4wFoQLH2sYwxVDHuh0wXk&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-event-s-event-horizon">
@@ -738,7 +742,7 @@
         <div class="album-info">
           <h3 class="album-title">The Event's Event Horizon</h3>
           <div class="album-date">2026-09-24<span class="album-pattern" title="0/3/6/9 date pattern">9 · 6 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lwdv_LNkjtVCbLBUO71np04pBKMBGnY_g" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lwdv_LNkjtVCbLBUO71np04pBKMBGnY_g" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=_4njQ446JeY&list=OLAK5uy_lwdv_LNkjtVCbLBUO71np04pBKMBGnY_g&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="classical-class-based">
@@ -753,7 +757,7 @@
         <div class="album-info">
           <h3 class="album-title">Classical Class Based</h3>
           <div class="album-date">2026-09-21<span class="album-pattern" title="0/3/6/9 date pattern">9 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kISWF3oYev7_pTHylYppDUcGeplipWsaQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kISWF3oYev7_pTHylYppDUcGeplipWsaQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=iCCNXg3j7rk&list=OLAK5uy_kISWF3oYev7_pTHylYppDUcGeplipWsaQ&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="hallowed-halls-of-a-mentee">
@@ -768,7 +772,7 @@
         <div class="album-info">
           <h3 class="album-title">Hallowed Halls of a Mentee</h3>
           <div class="album-date">2026-09-18<span class="album-pattern" title="0/3/6/9 date pattern">9 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kxd-GOCqkasKzcpAseN6RxQW5KXQU9mxc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kxd-GOCqkasKzcpAseN6RxQW5KXQU9mxc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=UNa-Rt_Pf7o&list=OLAK5uy_kxd-GOCqkasKzcpAseN6RxQW5KXQU9mxc&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="matrix-engines-ignitions-go">
@@ -783,7 +787,7 @@
         <div class="album-info">
           <h3 class="album-title">Matrix Engines Ignitions Go</h3>
           <div class="album-date">2026-09-15<span class="album-pattern" title="0/3/6/9 date pattern">9 · 6 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k04I6yJ9mvql_T9-6Zfw-jNVzlN_Cg2Pk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k04I6yJ9mvql_T9-6Zfw-jNVzlN_Cg2Pk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=Nikinhn5ABw&list=OLAK5uy_k04I6yJ9mvql_T9-6Zfw-jNVzlN_Cg2Pk&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="vortex-nine-three-zero">
@@ -798,7 +802,7 @@
         <div class="album-info">
           <h3 class="album-title">Vortex Nine Three Zero</h3>
           <div class="album-date">2026-09-12<span class="album-pattern" title="0/3/6/9 date pattern">9 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lPH2mS3tv0_ia9zg5MyYPefEARTN4JPn0" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lPH2mS3tv0_ia9zg5MyYPefEARTN4JPn0" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=MdqrBx543iI&list=OLAK5uy_lPH2mS3tv0_ia9zg5MyYPefEARTN4JPn0&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="nine-eleven-elve-rings-vortex">
@@ -813,7 +817,7 @@
         <div class="album-info">
           <h3 class="album-title">Nine Eleven Elve Rings Vortex</h3>
           <div class="album-date">2026-09-11<span class="album-pattern" title="0/3/6/9 date pattern">9 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kvz1xsoRkXZhY3U7RVxdOA9Y5cLtHLuKc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kvz1xsoRkXZhY3U7RVxdOA9Y5cLtHLuKc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=Cd5gIYWgvyE&list=OLAK5uy_kvz1xsoRkXZhY3U7RVxdOA9Y5cLtHLuKc&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="imminent-frost-prep">
@@ -828,7 +832,7 @@
         <div class="album-info">
           <h3 class="album-title">Imminent Frost Prep</h3>
           <div class="album-date">2026-09-10<span class="album-pattern" title="0/3/6/9 date pattern">9 · 0 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nhjCF9bhxoCRj5ZHbYGNQcFvSvmfnAcrY" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nhjCF9bhxoCRj5ZHbYGNQcFvSvmfnAcrY" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=q2y3nBuDLC0&list=OLAK5uy_nhjCF9bhxoCRj5ZHbYGNQcFvSvmfnAcrY&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="overdue-dews">
@@ -843,7 +847,7 @@
         <div class="album-info">
           <h3 class="album-title">Overdue Dews</h3>
           <div class="album-date">2026-09-09<span class="album-pattern" title="0/3/6/9 date pattern">9 · 9 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kIMWzQ_qHvUHmR7pK-QRvueHaPYrSGAIk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kIMWzQ_qHvUHmR7pK-QRvueHaPYrSGAIk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=bbFYyhw556U&list=OLAK5uy_kIMWzQ_qHvUHmR7pK-QRvueHaPYrSGAIk&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="i-make-me-thoth-vortex-eight-four-one">
@@ -858,7 +862,7 @@
         <div class="album-info">
           <h3 class="album-title">I Make Me Thoth Vortex Eight Four One</h3>
           <div class="album-date">2026-08-31</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nSs2LZzKiZHKWRKivx5EEifCoP2pJZTd8" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nSs2LZzKiZHKWRKivx5EEifCoP2pJZTd8" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=516Gk7Cfzug&list=OLAK5uy_nSs2LZzKiZHKWRKivx5EEifCoP2pJZTd8&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="standing-up-nerd-reich-standup">
@@ -873,7 +877,7 @@
         <div class="album-info">
           <h3 class="album-title">Standing Up Nerd Reich Standup</h3>
           <div class="album-date">2026-08-29</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lyb0La2l1nsfRz37-6VsRkHy1x59SjkeA" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lyb0La2l1nsfRz37-6VsRkHy1x59SjkeA" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=5cclGoyPFYo&list=OLAK5uy_lyb0La2l1nsfRz37-6VsRkHy1x59SjkeA&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-devil-made-me">
@@ -888,7 +892,7 @@
         <div class="album-info">
           <h3 class="album-title">The Devil Made Me</h3>
           <div class="album-date">2026-08-22</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nerwdVNSgorg8GvZ28kR3gb0VG7-hmrrQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nerwdVNSgorg8GvZ28kR3gb0VG7-hmrrQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=F1OiNwbB5Ag&list=OLAK5uy_nerwdVNSgorg8GvZ28kR3gb0VG7-hmrrQ&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-devil-made-them-vortex-eight-four-one">
@@ -903,7 +907,7 @@
         <div class="album-info">
           <h3 class="album-title">The Devil Made Them Vortex Eight Four One</h3>
           <div class="album-date">2026-08-22</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nFjcPcqr-nDRCIAUpmbvdWv_gGEd5KDEo" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nFjcPcqr-nDRCIAUpmbvdWv_gGEd5KDEo" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=DsCyS1YesW0&list=OLAK5uy_nFjcPcqr-nDRCIAUpmbvdWv_gGEd5KDEo&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-devil-made-them">
@@ -918,7 +922,7 @@
         <div class="album-info">
           <h3 class="album-title">The Devil Made Them</h3>
           <div class="album-date">2026-08-22</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mLPpxt9em73JHxlHpa8NsoK_CNCHU6FZc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mLPpxt9em73JHxlHpa8NsoK_CNCHU6FZc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=5ZZz7z7Nhl4&list=OLAK5uy_mLPpxt9em73JHxlHpa8NsoK_CNCHU6FZc&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="possession-by-obsession">
@@ -933,7 +937,7 @@
         <div class="album-info">
           <h3 class="album-title">Possession by Obsession</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kEFWmHGfo7ORBx-oz97NplLNMaa-G1W-U" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kEFWmHGfo7ORBx-oz97NplLNMaa-G1W-U" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=C1sR7dDio-s&list=OLAK5uy_kEFWmHGfo7ORBx-oz97NplLNMaa-G1W-U&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="precious-my-pet">
@@ -948,7 +952,7 @@
         <div class="album-info">
           <h3 class="album-title">Precious My Pet</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lMy89oUyCc9Xl0yFLbyNl6FPnddb_OHnc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lMy89oUyCc9Xl0yFLbyNl6FPnddb_OHnc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=CV1Klaca8VQ&list=OLAK5uy_lMy89oUyCc9Xl0yFLbyNl6FPnddb_OHnc&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="magnet-tar-pit-traps">
@@ -963,7 +967,7 @@
         <div class="album-info">
           <h3 class="album-title">Magnet Tar Pit Traps</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mikMpBtq99YnDdig7ayafoxcmK1SN2fjU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mikMpBtq99YnDdig7ayafoxcmK1SN2fjU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=-J3sx9C5r9s&list=OLAK5uy_mikMpBtq99YnDdig7ayafoxcmK1SN2fjU&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-closer-to-death">
@@ -978,7 +982,7 @@
         <div class="album-info">
           <h3 class="album-title">The Closer to Death</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k2DaD_ZdNhYkSrg7SkQE1BFR0lLS291rI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k2DaD_ZdNhYkSrg7SkQE1BFR0lLS291rI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=odpoF0nk7z0&list=OLAK5uy_k2DaD_ZdNhYkSrg7SkQE1BFR0lLS291rI&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="free-fall-off-a-cliff-notes">
@@ -993,7 +997,7 @@
         <div class="album-info">
           <h3 class="album-title">Free Fall Off A Cliff Notes</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l6johKFsD1WXpyZ3ugru2bcP2a59kmzJ0" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l6johKFsD1WXpyZ3ugru2bcP2a59kmzJ0" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=4UG-Z7FTHYM&list=OLAK5uy_l6johKFsD1WXpyZ3ugru2bcP2a59kmzJ0&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-start-of-the-star-wars">
@@ -1008,7 +1012,7 @@
         <div class="album-info">
           <h3 class="album-title">The Start Of the Star Wars</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nF1iwlKJcW51EV0hqQLpTP1QmlWEPorXA" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nF1iwlKJcW51EV0hqQLpTP1QmlWEPorXA" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=fGTYQjfu4ws&list=OLAK5uy_nF1iwlKJcW51EV0hqQLpTP1QmlWEPorXA&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="ridiculous-voice-lessons">
@@ -1023,7 +1027,7 @@
         <div class="album-info">
           <h3 class="album-title">Ridiculous Voice Lessons</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k5GVb6R9RBBN9NwT5sU2xg3Ho_296laRk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k5GVb6R9RBBN9NwT5sU2xg3Ho_296laRk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=i5XrIlwt5mo&list=OLAK5uy_k5GVb6R9RBBN9NwT5sU2xg3Ho_296laRk&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="closer-to-freedom">
@@ -1038,7 +1042,7 @@
         <div class="album-info">
           <h3 class="album-title">Closer to Freedom</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k6uKZzQ_j6DwW97Xo7eBmNV_xaN5XOkrI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k6uKZzQ_j6DwW97Xo7eBmNV_xaN5XOkrI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=oImo8zzKK00&list=OLAK5uy_k6uKZzQ_j6DwW97Xo7eBmNV_xaN5XOkrI&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="free-fall-off-a-cliff">
@@ -1053,7 +1057,7 @@
         <div class="album-info">
           <h3 class="album-title">Free Fall Off a Cliff</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kIq2sO90uozirMu1oTEARy66AIp88C50Q" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kIq2sO90uozirMu1oTEARy66AIp88C50Q" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=zY8o19Q2tB8&list=OLAK5uy_kIq2sO90uozirMu1oTEARy66AIp88C50Q&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="ra-missing-lynk">
@@ -1068,7 +1072,7 @@
         <div class="album-info">
           <h3 class="album-title">RA : Missing Lynk</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nbL82PJNsHypivmNCiJ-muIjiJk6u9QMU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nbL82PJNsHypivmNCiJ-muIjiJk6u9QMU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=Q4lAHqI6PUc&list=OLAK5uy_nbL82PJNsHypivmNCiJ-muIjiJk6u9QMU&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="ra-rara-sol-maya-espa-ol">
@@ -1083,7 +1087,7 @@
         <div class="album-info">
           <h3 class="album-title">Ra Rara Sol Maya Español</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nH6AcSwyPhBYDz_IPF4WNrYysE6BfNYPE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nH6AcSwyPhBYDz_IPF4WNrYysE6BfNYPE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=LcHC7zKtWE4&list=OLAK5uy_nH6AcSwyPhBYDz_IPF4WNrYysE6BfNYPE&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="lilo-stitched-together">
@@ -1098,7 +1102,7 @@
         <div class="album-info">
           <h3 class="album-title">LILO & Stitched Together</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kMbR5HZaovgHpC2-XKJbNXEXeCU2f-caE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kMbR5HZaovgHpC2-XKJbNXEXeCU2f-caE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=lROW4rERoHw&list=OLAK5uy_kMbR5HZaovgHpC2-XKJbNXEXeCU2f-caE&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="spelled-out-alphabet-soup">
@@ -1113,7 +1117,7 @@
         <div class="album-info">
           <h3 class="album-title">Spelled Out Alphabet Soup</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mt-ZQGBPpbZC7H_JgiOF0h3my3NYKQxEE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mt-ZQGBPpbZC7H_JgiOF0h3my3NYKQxEE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=Oo0AdTyZJHk&list=OLAK5uy_mt-ZQGBPpbZC7H_JgiOF0h3my3NYKQxEE&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="petty-pets">
@@ -1128,7 +1132,7 @@
         <div class="album-info">
           <h3 class="album-title">Petty Pets</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lea1miTgGTAzzQdKZoIP4i5UBAGUj3h3M" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lea1miTgGTAzzQdKZoIP4i5UBAGUj3h3M" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=B1at2V3P5lk&list=OLAK5uy_lea1miTgGTAzzQdKZoIP4i5UBAGUj3h3M&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="already-home">
@@ -1143,7 +1147,7 @@
         <div class="album-info">
           <h3 class="album-title">Already Home</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kgibOUDPitj7gm9difNktDrEtR8Xlws2I" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kgibOUDPitj7gm9difNktDrEtR8Xlws2I" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=VScj0hiTWVg&list=OLAK5uy_kgibOUDPitj7gm9difNktDrEtR8Xlws2I&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="biblical-q-n-on-n-on">
@@ -1158,7 +1162,7 @@
         <div class="album-info">
           <h3 class="album-title">BIBLICAL Q n On n On</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l8UJl2uT46G2QWlMINeTOtfgDrAQ5LptI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l8UJl2uT46G2QWlMINeTOtfgDrAQ5LptI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=S-WZtwtWKbE&list=OLAK5uy_l8UJl2uT46G2QWlMINeTOtfgDrAQ5LptI&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="stole-the-plot">
@@ -1173,7 +1177,7 @@
         <div class="album-info">
           <h3 class="album-title">Stole the Plot</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_ku0nrkJUSPplK_0xQBvqI8IbmUgWPcE3U" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_ku0nrkJUSPplK_0xQBvqI8IbmUgWPcE3U" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=sDazEyUiFPw&list=OLAK5uy_ku0nrkJUSPplK_0xQBvqI8IbmUgWPcE3U&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="juicy-juice">
@@ -1188,7 +1192,7 @@
         <div class="album-info">
           <h3 class="album-title">Juicy Juice</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kUMvHdzJ2hfKlDKrQYVaOycEF-iWUyd1E" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kUMvHdzJ2hfKlDKrQYVaOycEF-iWUyd1E" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=q_9zV0nILbo&list=OLAK5uy_kUMvHdzJ2hfKlDKrQYVaOycEF-iWUyd1E&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="juicy-juice-swing">
@@ -1203,7 +1207,7 @@
         <div class="album-info">
           <h3 class="album-title">Juicy Juice Swing</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l4V6Ba16mj5s7pvwvq-1E1HAkrDMrTv5I" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_l4V6Ba16mj5s7pvwvq-1E1HAkrDMrTv5I" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=KYkpWeI077M&list=OLAK5uy_l4V6Ba16mj5s7pvwvq-1E1HAkrDMrTv5I&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="daemon-robot-lullabies">
@@ -1218,7 +1222,7 @@
         <div class="album-info">
           <h3 class="album-title">Daemon Robot Lullabies</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_m3iKPOUT386t8N-qYO9rpBm_BMzsLX2v4" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_m3iKPOUT386t8N-qYO9rpBm_BMzsLX2v4" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=obCMR_wPIz0&list=OLAK5uy_m3iKPOUT386t8N-qYO9rpBm_BMzsLX2v4&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="classical-evelution">
@@ -1233,7 +1237,7 @@
         <div class="album-info">
           <h3 class="album-title">Classical EVELution</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kIz22BMMq9tkAxan9lxAMrQ6mBqjvyLXM" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kIz22BMMq9tkAxan9lxAMrQ6mBqjvyLXM" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=xkiTaupH0vA&list=OLAK5uy_kIz22BMMq9tkAxan9lxAMrQ6mBqjvyLXM&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="pay-pi-pipers">
@@ -1248,7 +1252,7 @@
         <div class="album-info">
           <h3 class="album-title">Pay Pi Pipers</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kTJm1b5L731ZdicEF2hV0VjVWLPgZ5dnE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_kTJm1b5L731ZdicEF2hV0VjVWLPgZ5dnE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=wj6kpsi9G1E&list=OLAK5uy_kTJm1b5L731ZdicEF2hV0VjVWLPgZ5dnE&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="are-you-my-daddy">
@@ -1263,7 +1267,7 @@
         <div class="album-info">
           <h3 class="album-title">Are You My Daddy</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mDQobnxVMqf4K6tm1cilzScbM3ZbBnmoE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mDQobnxVMqf4K6tm1cilzScbM3ZbBnmoE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=ep-ap0n3wKk&list=OLAK5uy_mDQobnxVMqf4K6tm1cilzScbM3ZbBnmoE&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="deep-focus-high-energy-whos-my-daddy">
@@ -1278,7 +1282,7 @@
         <div class="album-info">
           <h3 class="album-title">deep focus high energy whos my daddy</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nIAtyCb4w2OWVANc3tOf4RkiiwyQO1BMs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nIAtyCb4w2OWVANc3tOf4RkiiwyQO1BMs" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=hAMURFckyiI&list=OLAK5uy_nIAtyCb4w2OWVANc3tOf4RkiiwyQO1BMs&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="deep-concentration-bag-pipes-pay-the-piper">
@@ -1293,7 +1297,7 @@
         <div class="album-info">
           <h3 class="album-title">Deep Concentration Bag Pipes Pay the Piper</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_n_iI8ErokGsGhu9PR1y49-Uol38lnEfdU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_n_iI8ErokGsGhu9PR1y49-Uol38lnEfdU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=MYznb0ELGwU&list=OLAK5uy_n_iI8ErokGsGhu9PR1y49-Uol38lnEfdU&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="amusing-my-muse">
@@ -1308,7 +1312,7 @@
         <div class="album-info">
           <h3 class="album-title">Amusing My Muse</h3>
           <div class="album-date">2026-08-17</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nsM2EMYdmHMGcOI2lcFCPff-r_TcjYDIk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nsM2EMYdmHMGcOI2lcFCPff-r_TcjYDIk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=yNW9yFlM7oQ&list=OLAK5uy_nsM2EMYdmHMGcOI2lcFCPff-r_TcjYDIk&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="sunshine">
@@ -1323,7 +1327,7 @@
         <div class="album-info">
           <h3 class="album-title">Sunshine</h3>
           <div class="album-date">2026-08-13</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nQXi_31-ZXvEXPIrH9E9A_NhSlS3DNrro" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nQXi_31-ZXvEXPIrH9E9A_NhSlS3DNrro" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=9KkJMjhEK90&list=OLAK5uy_nQXi_31-ZXvEXPIrH9E9A_NhSlS3DNrro&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="heat-is-on">
@@ -1338,7 +1342,7 @@
         <div class="album-info">
           <h3 class="album-title">Heat is On</h3>
           <div class="album-date">2026-08-13</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mSV-Rt4cBggabDIrRrZQytSd7h2hh4Hrk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mSV-Rt4cBggabDIrRrZQytSd7h2hh4Hrk" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=fe_afqdezaM&list=OLAK5uy_mSV-Rt4cBggabDIrRrZQytSd7h2hh4Hrk&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="elfalpha-treats">
@@ -1353,7 +1357,7 @@
         <div class="album-info">
           <h3 class="album-title">Elfalpha Treats</h3>
           <div class="album-date">2026-08-12</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nZoVFJIkaypBXFvmZVm2SyZgRmxFBIqqc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_nZoVFJIkaypBXFvmZVm2SyZgRmxFBIqqc" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=0HhAEIqSZqo&list=OLAK5uy_nZoVFJIkaypBXFvmZVm2SyZgRmxFBIqqc&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="hot-neon-teachers-me-teach">
@@ -1368,7 +1372,7 @@
         <div class="album-info">
           <h3 class="album-title">Hot Neon Teachers Me Teach</h3>
           <div class="album-date">2026-08-12</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lm7eT4Y-POk0cQjWX-pP0jj0gy90K5vHQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lm7eT4Y-POk0cQjWX-pP0jj0gy90K5vHQ" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=-5F__Xv4CfM&list=OLAK5uy_lm7eT4Y-POk0cQjWX-pP0jj0gy90K5vHQ&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="iron-march-lullaby">
@@ -1383,7 +1387,7 @@
         <div class="album-info">
           <h3 class="album-title">Iron March Lullaby</h3>
           <div class="album-date">2026-08-12</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lJPZnoyH29zQvc6MbaEzPsuptEweD10WE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lJPZnoyH29zQvc6MbaEzPsuptEweD10WE" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=R5CLvJxOG98&list=OLAK5uy_lJPZnoyH29zQvc6MbaEzPsuptEweD10WE&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="t-lang-lizard">
@@ -1398,7 +1402,7 @@
         <div class="album-info">
           <h3 class="album-title">T Lang Lizard</h3>
           <div class="album-date">2026-08-12</div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mcmsNbA1uc0D4CxpLNe27GqCcCuBj9eP4" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mcmsNbA1uc0D4CxpLNe27GqCcCuBj9eP4" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=40WyfivwpKI&list=OLAK5uy_mcmsNbA1uc0D4CxpLNe27GqCcCuBj9eP4&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="are-we-closer-yet">
@@ -1413,7 +1417,7 @@
         <div class="album-info">
           <h3 class="album-title">Are We Closer Yet</h3>
           <div class="album-date">2026-06-30<span class="album-pattern" title="0/3/6/9 date pattern">6 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lej2rLs-Pt7dhnCrGh2WdvgYiLJw4Z52E" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_lej2rLs-Pt7dhnCrGh2WdvgYiLJw4Z52E" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=_qfTDV7pSGQ&list=OLAK5uy_lej2rLs-Pt7dhnCrGh2WdvgYiLJw4Z52E&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="magnet-tar-pit-traps">
@@ -1428,7 +1432,7 @@
         <div class="album-info">
           <h3 class="album-title">Magnet Tar Pit Traps</h3>
           <div class="album-date">2026-06-30<span class="album-pattern" title="0/3/6/9 date pattern">6 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mikMpBtq99YnDdig7ayafoxcmK1SN2fjU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_mikMpBtq99YnDdig7ayafoxcmK1SN2fjU" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=IFXMW-J2pWY&list=OLAK5uy_mikMpBtq99YnDdig7ayafoxcmK1SN2fjU&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
       <div class="album" id="the-closer-to-death">
@@ -1443,7 +1447,7 @@
         <div class="album-info">
           <h3 class="album-title">The Closer to Death</h3>
           <div class="album-date">2026-06-30<span class="album-pattern" title="0/3/6/9 date pattern">6 · 3 · 0</span></div>
-          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k2DaD_ZdNhYkSrg7SkQE1BFR0lLS291rI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a>
+          <a href="https://music.youtube.com/playlist?list=OLAK5uy_k2DaD_ZdNhYkSrg7SkQE1BFR0lLS291rI" target="_blank" rel="noopener" class="album-link">Listen on YouTube Music</a><a href="https://www.youtube.com/watch?v=KoepAOUIuto&list=OLAK5uy_k2DaD_ZdNhYkSrg7SkQE1BFR0lLS291rI&index=1" target="_blank" rel="noopener" class="album-link alt">YouTube</a>
         </div>
       </div>
     </div>
