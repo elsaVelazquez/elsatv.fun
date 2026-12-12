@@ -1,12 +1,21 @@
 [
   {
+    "song_name": "Telsa Seed::super Dewkey",
+    "date_published": "2026-12-12",
+    "date_pattern": "3 · 3 · 0",
+    "album_name": "Telsa Seed::super Dewkey",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "https://once.app/api/files/cover-art/78948911-7507-4307-ad17-1c9b06c984d7/6a1651be-6dec-41a0-ab85-93db525d636a.png"
+  },
+  {
     "song_name": "Backdraft Can Neither Confirm nor Deny",
     "date_published": "2026-12-09",
     "date_pattern": "3 · 9 · 0",
     "album_name": "Backdraft Can Neither Confirm nor Deny",
-    "youtube_link": "",
+    "youtube_link": "https://music.youtube.com/watch?v=UwKk8YOqXHA",
     "album_link": "",
-    "cover_art": "https://once.app/api/files/cover-art/78948911-7507-4307-ad17-1c9b06c984d7/97b0cab6-5ac2-48b9-afc5-570006bb9719.png"
+    "cover_art": "https://i.ytimg.com/vi/UwKk8YOqXHA/hqdefault.jpg"
   },
   {
     "song_name": "Autonomous sIATANs Butterfly",
