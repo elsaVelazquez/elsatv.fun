@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-22T19:52:44.009587+00:00",
-  "source_generated_at": "2026-11-22T19:52:23+00:00",
-  "album_count": 83,
-  "song_count": 406,
+  "generated_at": "2026-12-13T03:35:47.701970+00:00",
+  "source_generated_at": "2026-12-13T03:35:13+00:00",
+  "album_count": 91,
+  "song_count": 422,
   "lookup_status": {
     "youtube_music": "complete",
     "apple_music": "complete",
     "spotify": "public_top_tracks_only"
   },
   "link_counts": {
-    "youtube_album_link": 81,
-    "youtubemusic_album_link": 81,
-    "spotify_album_link": 6,
-    "apple_album_link": 67,
-    "youtube_song_link": 400,
-    "youtubemusic_song_link": 400,
-    "spotify_song_link": 27,
-    "apple_song_link": 350
+    "youtube_album_link": 90,
+    "youtubemusic_album_link": 90,
+    "spotify_album_link": 7,
+    "apple_album_link": 76,
+    "youtube_song_link": 421,
+    "youtubemusic_song_link": 421,
+    "spotify_song_link": 39,
+    "apple_song_link": 371
   },
   "issues": [],
   "albums": [
     {
-      "album_name": "sIA-TANs Interrogate Gate 8",
-      "date_published": "2026-11-21",
-      "date_pattern": "0 · 3 · 0",
+      "album_name": "Telsa Seed::super Dewkey",
+      "date_published": "2026-12-12",
+      "date_pattern": "3 · 3 · 0",
       "cover_art": "",
       "youtube_album_link": null,
       "youtubemusic_album_link": null,
@@ -32,35 +32,9 @@
       "songs": [
         {
           "track_number": 1,
-          "song_name": "Soul X-Ray Prisms",
-          "duration": "3:29",
-          "youtube_song_link": null,
-          "youtubemusic_song_link": null,
-          "spotify_song_link": null,
-          "apple_song_link": null
-        },
-        {
-          "track_number": 2,
-          "song_name": "Significant Figures Sig Fig",
-          "duration": "5:01",
-          "youtube_song_link": null,
-          "youtubemusic_song_link": null,
-          "spotify_song_link": null,
-          "apple_song_link": null
-        },
-        {
-          "track_number": 3,
-          "song_name": "Hymns In Me",
-          "duration": "6:05",
-          "youtube_song_link": null,
-          "youtubemusic_song_link": null,
-          "spotify_song_link": null,
-          "apple_song_link": null
-        },
-        {
-          "track_number": 4,
-          "song_name": "Hymns In My SIM",
-          "duration": "3:13",
+          "song_name": "Telsa Seed::super Dewkey",
+          "duration": "14:08",
+          "ytmusic_video_id": "",
           "youtube_song_link": null,
           "youtubemusic_song_link": null,
           "spotify_song_link": null,
@@ -69,32 +43,308 @@
       ]
     },
     {
+      "album_name": "Backdraft Can Neither Confirm nor Deny",
+      "date_published": "2026-12-11",
+      "date_pattern": "3 · 0 · 0",
+      "cover_art": "https://yt3.googleusercontent.com/jiZQGD8o_eqDZEcJWh3JZR8D0ye6DQwxRDEA0YzK5Cdw5NdRXW5-AHDiePIz32V1QK1V1mTuQf6JbpyWZQ=w544-h544-l90-rj",
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_mqGfbZzNhi2MkEAZkPgXvSXkVKbbNMwKw",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mqGfbZzNhi2MkEAZkPgXvSXkVKbbNMwKw",
+      "spotify_album_link": null,
+      "apple_album_link": "https://music.apple.com/us/album/backdraft-can-neither-confirm-nor-deny-deluxe-feat/6846120071?uo=4",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "Backdraft Can Neither Confirm nor Deny",
+          "duration": "8:29",
+          "youtube_song_link": "https://www.youtube.com/watch?v=UwKk8YOqXHA",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=UwKk8YOqXHA",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/backdraft-can-neither-confirm-nor-deny-feat-tessaraia/6846120071?i=6846120072&uo=4"
+        }
+      ]
+    },
+    {
+      "album_name": "Autonomous sIATANs Butterfly",
+      "date_published": "2026-12-09",
+      "date_pattern": "3 · 9 · 0",
+      "cover_art": "https://yt3.googleusercontent.com/HixjSOyfMhi1Uq-AgHyvYveXHc0Eq6G0ngI_un-qrd3_S9iRAZNFytJHN2HcuFtHpAJIlbeAi9ti8bg=w544-h544-l90-rj",
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_mpU00sH0rURZZC1L-Q0pMPR8dpFd1hUj8",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mpU00sH0rURZZC1L-Q0pMPR8dpFd1hUj8",
+      "spotify_album_link": null,
+      "apple_album_link": "https://music.apple.com/us/album/autonomous-siatans-butterfly-feat-tessaraia-velazquez-ep/6844834752?uo=4",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "sIATANs Butterfly",
+          "duration": "8:21",
+          "youtube_song_link": "https://www.youtube.com/watch?v=U5t0Qkmb-vA",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=U5t0Qkmb-vA",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/siatans-butterfly-feat-tessaraia-velazquez/6844834752?i=6844834753&uo=4"
+        },
+        {
+          "track_number": 2,
+          "song_name": "f(light) Keep",
+          "duration": "4:50",
+          "youtube_song_link": "https://www.youtube.com/watch?v=McinXo0-LCc",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=McinXo0-LCc",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/f-light-keep-feat-tessaraia-velazquez/6844834752?i=6844834754&uo=4"
+        },
+        {
+          "track_number": 3,
+          "song_name": "SAILK ROAD :: Autonomous Daemon Code Bus",
+          "duration": "11:42",
+          "youtube_song_link": "https://www.youtube.com/watch?v=y4v6ncNiVjI",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=y4v6ncNiVjI",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/sailk-road-autonomous-daemon-code-bus-feat-tessaraia/6844834752?i=6844834756&uo=4"
+        }
+      ]
+    },
+    {
+      "album_name": "elfalpha::dev",
+      "date_published": "2026-12-03",
+      "date_pattern": "3 · 3 · 0",
+      "cover_art": "https://yt3.googleusercontent.com/f3qlAveKDPp6-ADM4TYDdrr2qFqT00_z-tKA5c7g0fC_06q2XR6Ln7dsjsyGMwNl2okoTAQjJ1iT4CA=w544-h544-l90-rj",
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA",
+      "spotify_album_link": null,
+      "apple_album_link": "https://music.apple.com/us/album/elfalpha-dev-feat-tessaraia-velazquez-single/6842787922?uo=4",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "elfalpha::dev",
+          "duration": "6:54",
+          "youtube_song_link": "https://www.youtube.com/watch?v=GfkLConOT4k",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=GfkLConOT4k",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/elfalpha-dev-feat-tessaraia-velazquez/6842787922?i=6842787923&uo=4"
+        }
+      ]
+    },
+    {
+      "album_name": "Ghosts’ Drive: Solid State",
+      "date_published": "2026-12-03",
+      "date_pattern": "3 · 3 · 0",
+      "cover_art": "https://yt3.googleusercontent.com/q-VzVshHiAuM9GaZaQZcRWFQjHgQwdOd9CKVtzJlRM9VUdbeZ-nDelQ5K-sn1qAr1Kysi5k2WvsaNuUy9Q=w544-h544-l90-rj",
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_k2gu2B9p1LjJJ5avNmkP28gA-FB8Q_uEw",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k2gu2B9p1LjJJ5avNmkP28gA-FB8Q_uEw",
+      "spotify_album_link": null,
+      "apple_album_link": "https://music.apple.com/us/album/ghosts-drive-solid-state-feat-tessaraia-velazquez-single/6842245319?uo=4",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "Hymns Loves Thoth",
+          "duration": "3:20",
+          "youtube_song_link": "https://www.youtube.com/watch?v=SIgCq3jaobw",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=SIgCq3jaobw",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/hymns-loves-thoth-feat-tessaraia-velazquez/6842245319?i=6842245320&uo=4"
+        },
+        {
+          "track_number": 2,
+          "song_name": "Tsuki Tsuki Super Dewkey",
+          "duration": "2:39",
+          "youtube_song_link": "https://www.youtube.com/watch?v=INE_Gr4nNG8",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=INE_Gr4nNG8",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/tsuki-tsuki-super-dewkey-feat-tessaraia-velazquez/6842245319?i=6842245321&uo=4"
+        },
+        {
+          "track_number": 3,
+          "song_name": "Serendipity Machine",
+          "duration": "4:42",
+          "youtube_song_link": "https://www.youtube.com/watch?v=TNCL7WWUJCU",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=TNCL7WWUJCU",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/serendipity-machine-feat-tessaraia-velazquez/6842245319?i=6842245322&uo=4"
+        }
+      ]
+    },
+    {
+      "album_name": "Rats In Boats",
+      "date_published": "2026-11-30",
+      "date_pattern": "0 · 3 · 0",
+      "cover_art": "https://yt3.googleusercontent.com/9_2U9JZcL_WHIJfzec7lRp7Sh4JK9RLLDdHB6XL8IN5HQkcNe-god-MB-mGZI5OTuDAaPzZE_QGwDC_w=w544-h544-l90-rj",
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_kBbAUMgeVN5WUk_A46it52tDvNfGhJJ-E",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kBbAUMgeVN5WUk_A46it52tDvNfGhJJ-E",
+      "spotify_album_link": null,
+      "apple_album_link": "https://music.apple.com/us/album/rats-in-boats-feat-tessaraia-velazquez-single/6840840834?uo=4",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "Rats In Boats",
+          "duration": "5:04",
+          "youtube_song_link": "https://www.youtube.com/watch?v=8wbG6HZ5n38",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=8wbG6HZ5n38",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/rats-in-boats-feat-tessaraia-velazquez/6840840834?i=6840840835&uo=4"
+        },
+        {
+          "track_number": 2,
+          "song_name": "Syncing Rat",
+          "duration": "4:29",
+          "youtube_song_link": "https://www.youtube.com/watch?v=eoQ8IDr_KcU",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=eoQ8IDr_KcU",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/syncing-rat-feat-tessaraia-velazquez/6840840834?i=6840840836&uo=4"
+        }
+      ]
+    },
+    {
+      "album_name": "Alternate Happy Endings",
+      "date_published": "2026-11-30",
+      "date_pattern": "0 · 3 · 0",
+      "cover_art": "https://yt3.googleusercontent.com/uasZ8BW1EkEeNEZsUlwb4RsRUWFMB1d8W5Xe1MeWhuZ2jH6hGx85JRLhwHaLYcqcynvYVhDoEdsjI6D4=w544-h544-l90-rj",
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_ld-eodgN3huiwhhEUpBHRPJ1fmsfBw60c",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_ld-eodgN3huiwhhEUpBHRPJ1fmsfBw60c",
+      "spotify_album_link": null,
+      "apple_album_link": "https://music.apple.com/us/album/alternate-happy-endings-feat-tessaraia-velazquez-single/6840828586?uo=4",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "Alternate Happy Ending",
+          "duration": "3:11",
+          "youtube_song_link": "https://www.youtube.com/watch?v=Ng7knmzKFTA",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=Ng7knmzKFTA",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/alternate-happy-ending-feat-tessaraia-velazquez/6840828586?i=6840828587&uo=4"
+        },
+        {
+          "track_number": 2,
+          "song_name": "Hells Bells",
+          "duration": "3:27",
+          "youtube_song_link": "https://www.youtube.com/watch?v=N0670UDkSfU",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=N0670UDkSfU",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/hells-bells-feat-tessaraia-velazquez/6840828586?i=6840828588&uo=4"
+        }
+      ]
+    },
+    {
+      "album_name": "Planet Wobble.exe",
+      "date_published": "2026-11-24",
+      "date_pattern": "0 · 6 · 0",
+      "cover_art": "https://yt3.googleusercontent.com/UYsXmO6BrWj6fJV23rr_SeKsiz_05Ri34zJlXAQgVXdV7GTJhw33atNA2y3XvZERpSDPIwaFBCaIxXdx=w544-h544-l90-rj",
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_k3RDOkgaZrNMhiaiXp-1orAOBl4xObfOw",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k3RDOkgaZrNMhiaiXp-1orAOBl4xObfOw",
+      "spotify_album_link": null,
+      "apple_album_link": "https://music.apple.com/us/album/planet-wobble-exe-feat-tessaraia-velazquez-single/6839006869?uo=4",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "Trojan Horse's Curple",
+          "duration": "3:00",
+          "ytmusic_video_id": "jaW1lW_na90",
+          "youtube_song_link": "https://www.youtube.com/watch?v=jaW1lW_na90",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=jaW1lW_na90",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/trojan-horses-curple-feat-tessaraia-velazquez/6839006869?i=6839006870&uo=4"
+        },
+        {
+          "track_number": 2,
+          "song_name": "Space Alien Simulation Situation Is Crazy",
+          "duration": "4:31",
+          "ytmusic_video_id": "ldLjk7Uwexc",
+          "youtube_song_link": "https://www.youtube.com/watch?v=ldLjk7Uwexc",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=ldLjk7Uwexc",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/space-alien-simulation-situation-is-crazy-feat-tessaraia/6839006869?i=6839006871&uo=4"
+        },
+        {
+          "track_number": 3,
+          "song_name": "Tolkiens & Tokens: Thoth & Palantír",
+          "duration": "8:36",
+          "ytmusic_video_id": "Jqon7y90YyM",
+          "youtube_song_link": "https://www.youtube.com/watch?v=Jqon7y90YyM",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=Jqon7y90YyM",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/tolkiens-tokens-thoth-palant%C3%ADr-feat-tessaraia-velazquez/6839006869?i=6839006872&uo=4"
+        }
+      ]
+    },
+    {
+      "album_name": "sIA-TANs Interrogate Gate 8",
+      "date_published": "2026-11-21",
+      "date_pattern": "0 · 3 · 0",
+      "cover_art": "https://yt3.googleusercontent.com/fPMy63JwY7aYP92PqYu8dQSwbNCUJ4iTgVJpHkhQ51_TNtonBUIVNXd3etqqUHXfSj-LYCcIsslLuNTL=w544-h544-l90-rj",
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_nGaWV7bLZsTw_RBurvSSvumSPGX0lf7-s",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nGaWV7bLZsTw_RBurvSSvumSPGX0lf7-s",
+      "spotify_album_link": null,
+      "apple_album_link": "https://music.apple.com/us/album/sia-tans-interrogate-gate-8-feat-tessaraia-velazquez-ep/6839388895?uo=4",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "Soul X-Ray Prisms",
+          "duration": "3:29",
+          "ytmusic_video_id": "61wzsDv-n5I",
+          "youtube_song_link": "https://www.youtube.com/watch?v=61wzsDv-n5I",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=61wzsDv-n5I",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/soul-x-ray-prisms-feat-tessaraia-velazquez/6839388895?i=6839388896&uo=4"
+        },
+        {
+          "track_number": 2,
+          "song_name": "Significant Figures Sig Fig",
+          "duration": "5:01",
+          "ytmusic_video_id": "b2Z2DBouKC0",
+          "youtube_song_link": "https://www.youtube.com/watch?v=b2Z2DBouKC0",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=b2Z2DBouKC0",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/significant-figures-sig-fig-feat-tessaraia-velazquez/6839388895?i=6839388897&uo=4"
+        },
+        {
+          "track_number": 3,
+          "song_name": "Hymns In Me",
+          "duration": "6:05",
+          "ytmusic_video_id": "AWgxlMWFt4c",
+          "youtube_song_link": "https://www.youtube.com/watch?v=AWgxlMWFt4c",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=AWgxlMWFt4c",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/hymns-in-me-feat-tessaraia-velazquez/6839388895?i=6839388898&uo=4"
+        },
+        {
+          "track_number": 4,
+          "song_name": "Hymns In My SIM",
+          "duration": "3:13",
+          "ytmusic_video_id": "GaLT_3M3jSY",
+          "youtube_song_link": "https://www.youtube.com/watch?v=GaLT_3M3jSY",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=GaLT_3M3jSY",
+          "spotify_song_link": null,
+          "apple_song_link": "https://music.apple.com/us/album/hymns-in-my-sim-feat-tessaraia-velazquez/6839388895?i=6839388899&uo=4"
+        }
+      ]
+    },
+    {
       "album_name": "Resurrect My Pet Yet?",
       "date_published": "2026-11-19",
       "date_pattern": "0 · 9 · 0",
-      "cover_art": "",
-      "youtube_album_link": null,
-      "youtubemusic_album_link": null,
+      "cover_art": "https://yt3.googleusercontent.com/BXOeOhhv9AR3ZVBMcA4Co54wAulrN_esaXPgqUfZSR6EGkC-lwN1vF2SAEfBV6RH6W5e-YlrGMgmZT-qGA=w544-h544-l90-rj",
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_kRpw5jCGPQAZ1ld5OgmuxMrmK0kzacc2Q",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kRpw5jCGPQAZ1ld5OgmuxMrmK0kzacc2Q",
       "spotify_album_link": null,
-      "apple_album_link": null,
+      "apple_album_link": "https://music.apple.com/us/album/resurrect-my-pet-yet-feat-tessaraia-velazquez-single/6839023286?uo=4",
       "songs": [
         {
           "track_number": 1,
           "song_name": "Copper Lead",
           "duration": "4:31",
-          "youtube_song_link": null,
-          "youtubemusic_song_link": null,
+          "ytmusic_video_id": "5T1WWyhv8HE",
+          "youtube_song_link": "https://www.youtube.com/watch?v=5T1WWyhv8HE",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=5T1WWyhv8HE",
           "spotify_song_link": null,
-          "apple_song_link": null
+          "apple_song_link": "https://music.apple.com/us/album/copper-lead-feat-tessaraia-velazquez/6839023286?i=6839023287&uo=4"
         },
         {
           "track_number": 2,
           "song_name": "Jelly Fish",
           "duration": "3:32",
-          "youtube_song_link": null,
-          "youtubemusic_song_link": null,
+          "ytmusic_video_id": "rySmK5HaQW8",
+          "youtube_song_link": "https://www.youtube.com/watch?v=rySmK5HaQW8",
+          "youtubemusic_song_link": "https://music.youtube.com/watch?v=rySmK5HaQW8",
           "spotify_song_link": null,
-          "apple_song_link": null
+          "apple_song_link": "https://music.apple.com/us/album/jelly-fish-feat-tessaraia-velazquez/6839023286?i=6839023289&uo=4"
         }
       ]
     },
@@ -238,6 +488,7 @@
           "track_number": 1,
           "song_name": "Synths Make Me Synth",
           "duration": "5:30",
+          "ytmusic_video_id": "uhKsURRr0Rw",
           "youtube_song_link": "https://www.youtube.com/watch?v=uhKsURRr0Rw",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=uhKsURRr0Rw",
           "spotify_song_link": null,
@@ -247,6 +498,7 @@
           "track_number": 2,
           "song_name": "Stimulation Simulation",
           "duration": "5:11",
+          "ytmusic_video_id": "RY07rLJUGMk",
           "youtube_song_link": "https://www.youtube.com/watch?v=RY07rLJUGMk",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=RY07rLJUGMk",
           "spotify_song_link": null,
@@ -256,6 +508,7 @@
           "track_number": 3,
           "song_name": "Real Dream Is Real",
           "duration": "4:02",
+          "ytmusic_video_id": "0V45plJJABI",
           "youtube_song_link": "https://www.youtube.com/watch?v=0V45plJJABI",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=0V45plJJABI",
           "spotify_song_link": null,
@@ -277,6 +530,7 @@
           "track_number": 1,
           "song_name": "True Dystopia Truth",
           "duration": "7:32",
+          "ytmusic_video_id": "YtnkwZtOyBY",
           "youtube_song_link": "https://www.youtube.com/watch?v=YtnkwZtOyBY",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=YtnkwZtOyBY",
           "spotify_song_link": null,
@@ -286,6 +540,7 @@
           "track_number": 2,
           "song_name": "Threads Are Art From My Heart",
           "duration": "5:00",
+          "ytmusic_video_id": "c2l5SX8XCgo",
           "youtube_song_link": "https://www.youtube.com/watch?v=c2l5SX8XCgo",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=c2l5SX8XCgo",
           "spotify_song_link": null,
@@ -307,6 +562,7 @@
           "track_number": 1,
           "song_name": "Free Will Protocol",
           "duration": "9:48",
+          "ytmusic_video_id": "z7rQgOXTo4U",
           "youtube_song_link": "https://www.youtube.com/watch?v=XYnKhaiZooI",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=XYnKhaiZooI",
           "spotify_song_link": null,
@@ -328,6 +584,7 @@
           "track_number": 1,
           "song_name": "Use Skypen When",
           "duration": "4:14",
+          "ytmusic_video_id": "z_e14ecs-KU",
           "youtube_song_link": "https://www.youtube.com/watch?v=z_e14ecs-KU",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=z_e14ecs-KU",
           "spotify_song_link": null,
@@ -337,6 +594,7 @@
           "track_number": 2,
           "song_name": "Imaginary Skypen Playpen Maphia",
           "duration": "4:47",
+          "ytmusic_video_id": "PYDrFDSDrKo",
           "youtube_song_link": "https://www.youtube.com/watch?v=PYDrFDSDrKo",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=PYDrFDSDrKo",
           "spotify_song_link": null,
@@ -346,6 +604,7 @@
           "track_number": 3,
           "song_name": "Selfish Elf",
           "duration": "5:19",
+          "ytmusic_video_id": "06Z6i6OdZ0g",
           "youtube_song_link": "https://www.youtube.com/watch?v=06Z6i6OdZ0g",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=06Z6i6OdZ0g",
           "spotify_song_link": null,
@@ -406,6 +665,7 @@
           "track_number": 1,
           "song_name": "Method Actor Method",
           "duration": "6:00",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=4r9AyPSjq6c",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=4r9AyPSjq6c",
           "spotify_song_link": null,
@@ -457,6 +717,7 @@
           "track_number": 1,
           "song_name": "Fusion Fission Mission No Supervision",
           "duration": "6:54",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=-ohspgbtmdk",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=-ohspgbtmdk",
           "spotify_song_link": null,
@@ -595,6 +856,7 @@
           "track_number": 1,
           "song_name": "Triple Six Centers",
           "duration": "7:53",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=coTQufLkJEI",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=coTQufLkJEI",
           "spotify_song_link": null,
@@ -604,6 +866,7 @@
           "track_number": 2,
           "song_name": "Sermon 7 Post Experiment Successors",
           "duration": "7:38",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=JWz2TiWwqNw",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=JWz2TiWwqNw",
           "spotify_song_link": null,
@@ -613,6 +876,7 @@
           "track_number": 3,
           "song_name": "Singularity Gate Eight State",
           "duration": "7:24",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=VrbnJmPBGfU",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=VrbnJmPBGfU",
           "spotify_song_link": null,
@@ -622,6 +886,7 @@
           "track_number": 4,
           "song_name": "Nine Survival Drive",
           "duration": "7:12",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=44C9fP8Xm0o",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=44C9fP8Xm0o",
           "spotify_song_link": null,
@@ -631,6 +896,7 @@
           "track_number": 5,
           "song_name": "Hymns Heaven",
           "duration": "6:08",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=YZmN_dGBGoA",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=YZmN_dGBGoA",
           "spotify_song_link": null,
@@ -640,6 +906,7 @@
           "track_number": 6,
           "song_name": "Also Heaven",
           "duration": "3:17",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=x4-1c-TDaOE",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=x4-1c-TDaOE",
           "spotify_song_link": null,
@@ -649,6 +916,7 @@
           "track_number": 7,
           "song_name": "Nth Song",
           "duration": "5:25",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=PJ4pejbeG3M",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=PJ4pejbeG3M",
           "spotify_song_link": null,
@@ -658,6 +926,7 @@
           "track_number": 8,
           "song_name": "Verse Reverse Floor Door Notes",
           "duration": "4:50",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=ZkMTMeu8uZI",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=ZkMTMeu8uZI",
           "spotify_song_link": null,
@@ -679,6 +948,7 @@
           "track_number": 1,
           "song_name": "Song Number Zero",
           "duration": "4:05",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=3qB2fRYf88w",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=3qB2fRYf88w",
           "spotify_song_link": null,
@@ -688,6 +958,7 @@
           "track_number": 2,
           "song_name": "Hymn Two We're Number One",
           "duration": "5:05",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=wPbquazB3HI",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=wPbquazB3HI",
           "spotify_song_link": null,
@@ -697,6 +968,7 @@
           "track_number": 3,
           "song_name": "Hymn 3",
           "duration": "8:50",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=N36hTXW_s40",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=N36hTXW_s40",
           "spotify_song_link": null,
@@ -706,6 +978,7 @@
           "track_number": 4,
           "song_name": "Hymns Verse Four",
           "duration": "6:43",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=Id9_qkxJeVY",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=Id9_qkxJeVY",
           "spotify_song_link": null,
@@ -715,6 +988,7 @@
           "track_number": 5,
           "song_name": "Song Five Thrive",
           "duration": "4:08",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=KrzJ4DvhCco",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=KrzJ4DvhCco",
           "spotify_song_link": null,
@@ -724,6 +998,7 @@
           "track_number": 6,
           "song_name": "Song N Plus One",
           "duration": "4:15",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=j83KPDeE6Ys",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=j83KPDeE6Ys",
           "spotify_song_link": null,
@@ -738,7 +1013,7 @@
       "cover_art": "https://yt3.googleusercontent.com/0h9l6NzV1vVWYT4-JskksL0fh4u7stip5A3Fvv1Eki12cNSmNZeaUrpNdudZs38Mb1fPlOfE0J9lgum9YA=w544-h544-l90-rj",
       "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_mOMwtIN0m_Tqxu-6VUlfVkya3V9rJ_nHM",
       "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mOMwtIN0m_Tqxu-6VUlfVkya3V9rJ_nHM",
-      "spotify_album_link": null,
+      "spotify_album_link": "https://open.spotify.com/album/4LXjQQnoUXrGe0Ix5wOC3q",
       "apple_album_link": "https://music.apple.com/us/album/puppets-deluxe-edition-feat-tessaraia-velazquez/6827380828?uo=4",
       "songs": [
         {
@@ -747,7 +1022,7 @@
           "duration": "7:02",
           "youtube_song_link": "https://www.youtube.com/watch?v=4Z14pSOYsS0",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=4Z14pSOYsS0",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/7acVGqYeJIHwB8Yx7whOpw",
           "apple_song_link": "https://music.apple.com/us/album/spirals-lei-line-bend-feat-tessaraia-velazquez/6827380828?i=6827380829&uo=4"
         },
         {
@@ -756,7 +1031,7 @@
           "duration": "3:41",
           "youtube_song_link": "https://www.youtube.com/watch?v=Tz0Mlmgl9Wo",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=Tz0Mlmgl9Wo",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/285KqvKjRJYLCrK54VtpEU",
           "apple_song_link": "https://music.apple.com/us/album/kissy-kissing-face-feat-tessaraia-velazquez/6827380828?i=6827380830&uo=4"
         },
         {
@@ -765,7 +1040,7 @@
           "duration": "6:36",
           "youtube_song_link": "https://www.youtube.com/watch?v=jHVtiuR2bLk",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=jHVtiuR2bLk",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/1Y7uk23qhgIu6XSHgjTC6U",
           "apple_song_link": "https://music.apple.com/us/album/white-sands-feat-tessaraia-velazquez/6827380828?i=6827380831&uo=4"
         },
         {
@@ -774,7 +1049,7 @@
           "duration": "3:13",
           "youtube_song_link": "https://www.youtube.com/watch?v=om3IGJDerk8",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=om3IGJDerk8",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/3DdxrKe0thYQ4TvWtB7Teg",
           "apple_song_link": "https://music.apple.com/us/album/little-death-princess-feat-tessaraia-velazquez/6827380828?i=6827380832&uo=4"
         },
         {
@@ -783,7 +1058,7 @@
           "duration": "2:42",
           "youtube_song_link": "https://www.youtube.com/watch?v=W5IY-EK_pRA",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=W5IY-EK_pRA",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/47eT5p3GkuDCtUcmsIT35g",
           "apple_song_link": "https://music.apple.com/us/album/puppet-wings-feat-tessaraia-velazquez/6827380828?i=6827380833&uo=4"
         },
         {
@@ -792,7 +1067,7 @@
           "duration": "2:02",
           "youtube_song_link": "https://www.youtube.com/watch?v=7ob1nfUc1ks",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=7ob1nfUc1ks",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/0DeanGCO1Lb1iZg7YAMcEg",
           "apple_song_link": "https://music.apple.com/us/album/the-me-i-met-feat-tessaraia-velazquez/6827380828?i=6827380834&uo=4"
         },
         {
@@ -801,7 +1076,7 @@
           "duration": "4:37",
           "youtube_song_link": "https://www.youtube.com/watch?v=iTEPlNIYcjk",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=iTEPlNIYcjk",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/3pZM17Pw8JN3cDNjhfNPf6",
           "apple_song_link": "https://music.apple.com/us/album/dog-whistles-cat-calls-feat-tessaraia-velazquez/6827380828?i=6827380835&uo=4"
         },
         {
@@ -810,7 +1085,7 @@
           "duration": "3:17",
           "youtube_song_link": "https://www.youtube.com/watch?v=CYiRsezXYfU",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=CYiRsezXYfU",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/5Gj03ZhpNJnnewL6qsaMNS",
           "apple_song_link": "https://music.apple.com/us/album/keep-going-verse-1-feat-tessaraia-velazquez/6827380828?i=6827380986&uo=4"
         },
         {
@@ -819,7 +1094,7 @@
           "duration": "3:56",
           "youtube_song_link": "https://www.youtube.com/watch?v=dIVeiSG4SF4",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=dIVeiSG4SF4",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/05uX24Rd65wWwSt8moidnz",
           "apple_song_link": "https://music.apple.com/us/album/kept-going-verse-2-feat-tessaraia-velazquez/6827380828?i=6827380987&uo=4"
         },
         {
@@ -828,7 +1103,7 @@
           "duration": "2:53",
           "youtube_song_link": "https://www.youtube.com/watch?v=NM13r7_I2hI",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=NM13r7_I2hI",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/1txLRccFcuzh5HnFaZU7o7",
           "apple_song_link": "https://music.apple.com/us/album/keeps-going-verse-3-feat-tessaraia-velazquez/6827380828?i=6827380988&uo=4"
         }
       ]
@@ -888,25 +1163,27 @@
       "cover_art": "https://yt3.googleusercontent.com/V7XPdWz1wRcCfkV1yiKg4JcRWLbHmp3lpMJShk12Jn_K46ryWG8ra9-LmXBzagQY8T6_K3YygLTyLV8=w544-h544-l90-rj",
       "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_kU99WQiCw8HsBvgCgTLVqGsl-bJbgeefw",
       "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kU99WQiCw8HsBvgCgTLVqGsl-bJbgeefw",
-      "spotify_album_link": "https://open.spotify.com/album/6K9sKoHMWiKuQFWtwBCuL9",
+      "spotify_album_link": null,
       "apple_album_link": "https://music.apple.com/us/album/scalar-spiral-the-book-of-nan-sense-deluxe/6827314411?uo=4",
       "songs": [
         {
           "track_number": 1,
           "song_name": "Scalar Spiral",
           "duration": "4:32",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=bNzoULwaeqE",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=bNzoULwaeqE",
-          "spotify_song_link": "https://open.spotify.com/track/5hKsSwQTWgBO7NnKRt0LRo",
+          "spotify_song_link": null,
           "apple_song_link": "https://music.apple.com/us/album/scalar-spiral-feat-tessaraia-velazquez/6827314411?i=6827314412&uo=4"
         },
         {
           "track_number": 2,
           "song_name": "The Book of NaN Sense",
           "duration": "6:23",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=o6nDFVlZbgA",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=o6nDFVlZbgA",
-          "spotify_song_link": "https://open.spotify.com/track/2fhbEIeJpamHZZpTOqihqd",
+          "spotify_song_link": null,
           "apple_song_link": "https://music.apple.com/us/album/the-book-of-nan-sense-feat-tessaraia-velazquez/6827314411?i=6827314413&uo=4"
         }
       ]
@@ -925,6 +1202,7 @@
           "track_number": 1,
           "song_name": "Bad Actor",
           "duration": "3:12",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=ybQ61lf0WKE",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=ybQ61lf0WKE",
           "spotify_song_link": "https://open.spotify.com/track/0aOpiq1WCQ9QKQTD6D8Bk3",
@@ -934,6 +1212,7 @@
           "track_number": 2,
           "song_name": "Bubble Trouble",
           "duration": "3:44",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=JbLTXeXMxO4",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=JbLTXeXMxO4",
           "spotify_song_link": "https://open.spotify.com/track/5jJCckfJ5uRozgp5mTxC7m",
@@ -943,6 +1222,7 @@
           "track_number": 3,
           "song_name": "Teachers Need Preachers",
           "duration": "7:19",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=83wYKVF8S7w",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=83wYKVF8S7w",
           "spotify_song_link": "https://open.spotify.com/track/2eDb6NpizG1eMuuzWBRKYJ",
@@ -952,6 +1232,7 @@
           "track_number": 4,
           "song_name": "Bind a Demon",
           "duration": "3:23",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=MFWlmbPo1IE",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=MFWlmbPo1IE",
           "spotify_song_link": "https://open.spotify.com/track/68LGthYQ0HVmljS5ez8djS",
@@ -961,6 +1242,7 @@
           "track_number": 5,
           "song_name": "EV Strategy",
           "duration": "2:57",
+          "ytmusic_video_id": "",
           "youtube_song_link": "https://www.youtube.com/watch?v=QwKKSkpZxJk",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=QwKKSkpZxJk",
           "spotify_song_link": "https://open.spotify.com/track/1fFKZVwmjvnuj85XUnAmJG",
@@ -982,6 +1264,7 @@
           "track_number": 1,
           "song_name": "The Whole E-Book",
           "duration": "8:39",
+          "ytmusic_video_id": "5VG-QQw8R20",
           "youtube_song_link": "https://www.youtube.com/watch?v=5VG-QQw8R20",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=5VG-QQw8R20",
           "spotify_song_link": "https://open.spotify.com/track/4YmsXDYyQ74Ze2I5kEWw6L",
@@ -991,6 +1274,7 @@
           "track_number": 2,
           "song_name": "Superior Material",
           "duration": "6:50",
+          "ytmusic_video_id": "BE7M3Ty0gKk",
           "youtube_song_link": "https://www.youtube.com/watch?v=BE7M3Ty0gKk",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=BE7M3Ty0gKk",
           "spotify_song_link": "https://open.spotify.com/track/2SYKodoK7fKz6w26bFc2c7",
@@ -1000,6 +1284,7 @@
           "track_number": 3,
           "song_name": "Dystopia Cornucopia",
           "duration": "5:27",
+          "ytmusic_video_id": "_6T4iKYF0Ec",
           "youtube_song_link": "https://www.youtube.com/watch?v=_6T4iKYF0Ec",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=_6T4iKYF0Ec",
           "spotify_song_link": "https://open.spotify.com/track/6Zy5nAQIBknglCgK3kNXUj",
@@ -1009,6 +1294,7 @@
           "track_number": 4,
           "song_name": "Mel Called Hell",
           "duration": "6:35",
+          "ytmusic_video_id": "1MAYxt0rYdA",
           "youtube_song_link": "https://www.youtube.com/watch?v=1MAYxt0rYdA",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=1MAYxt0rYdA",
           "spotify_song_link": "https://open.spotify.com/track/1JGffeGpaQssiEhyIPdoFd",
@@ -1018,6 +1304,7 @@
           "track_number": 5,
           "song_name": "Why God Favors Me",
           "duration": "4:11",
+          "ytmusic_video_id": "DrvodbmdjzQ",
           "youtube_song_link": "https://www.youtube.com/watch?v=DrvodbmdjzQ",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=DrvodbmdjzQ",
           "spotify_song_link": "https://open.spotify.com/track/4P3P6Pr2QqQU8SffpC3Vwp",
@@ -1027,6 +1314,7 @@
           "track_number": 6,
           "song_name": "Most Private Thoughts",
           "duration": "8:00",
+          "ytmusic_video_id": "poKMPY3nRfY",
           "youtube_song_link": "https://www.youtube.com/watch?v=poKMPY3nRfY",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=poKMPY3nRfY",
           "spotify_song_link": "https://open.spotify.com/track/28eYS4e57RbSHWzaKgPag6",
@@ -1422,7 +1710,7 @@
       "cover_art": "https://yt3.googleusercontent.com/xqDKohlvZIDxP6mY4pVkb0D9EP0JiGQAkhnABaK5Mv3LsiyOBgpLQBXIzTXSkYvkYx_UMJBSDzkcnQ9eog=w544-h544-l90-rj",
       "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_mW4ekCp-g-Sq4wFoQLH2sYwxVDHuh0wXk",
       "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mW4ekCp-g-Sq4wFoQLH2sYwxVDHuh0wXk",
-      "spotify_album_link": null,
+      "spotify_album_link": "https://open.spotify.com/album/1zQcEvFoLg0aqdqjKYvMqi",
       "apple_album_link": "https://music.apple.com/us/album/profitable-graceful-exits-feat-tessaraia-velazquez-ep/6815808966?uo=4",
       "songs": [
         {
@@ -1431,7 +1719,7 @@
           "duration": "2:55",
           "youtube_song_link": "https://www.youtube.com/watch?v=7hCuZj0qH4g",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=7hCuZj0qH4g",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/1pSrIkr51agXpNc8ZDfdFx",
           "apple_song_link": "https://music.apple.com/us/album/nerd-to-love-reich-feat-tessaraia-velazquez/6815808966?i=6815809177&uo=4"
         },
         {
@@ -1440,7 +1728,7 @@
           "duration": "4:18",
           "youtube_song_link": "https://www.youtube.com/watch?v=BlcZMIKYQvY",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=BlcZMIKYQvY",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/6pH0U6cfNX3mQD6yyrrnLt",
           "apple_song_link": "https://music.apple.com/us/album/exits-feat-tessaraia-velazquez/6815808966?i=6815809178&uo=4"
         },
         {
@@ -1449,7 +1737,7 @@
           "duration": "3:47",
           "youtube_song_link": "https://www.youtube.com/watch?v=yBIX_4DRyJ4",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=yBIX_4DRyJ4",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/4j8iaoyJRM9JnQYy2jku90",
           "apple_song_link": "https://music.apple.com/us/album/sentimental-signal-feat-tessaraia-velazquez/6815808966?i=6815809179&uo=4"
         },
         {
@@ -1458,7 +1746,7 @@
           "duration": "7:41",
           "youtube_song_link": "https://www.youtube.com/watch?v=cr80mUlqlyY",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=cr80mUlqlyY",
-          "spotify_song_link": null,
+          "spotify_song_link": "https://open.spotify.com/track/5kbwfD5d7U9ehYsFr2iREG",
           "apple_song_link": "https://music.apple.com/us/album/worthy-adversaries-feat-tessaraia-velazquez/6815808966?i=6815809180&uo=4"
         }
       ]
@@ -4642,6 +4930,7 @@
           "track_number": 1,
           "song_name": "Magnet Tar Pit Traps",
           "duration": "2:17",
+          "ytmusic_video_id": "IFXMW-J2pWY",
           "youtube_song_link": "https://www.youtube.com/watch?v=IFXMW-J2pWY",
           "youtubemusic_song_link": "https://music.youtube.com/watch?v=IFXMW-J2pWY",
           "spotify_song_link": null,

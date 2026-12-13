@@ -1,8 +1,113 @@
 {
-  "generated_at": "2026-12-02T04:34:47+00:00",
-  "album_count": 86,
-  "song_count": 413,
+  "generated_at": "2026-12-13T03:35:13+00:00",
+  "album_count": 91,
+  "song_count": 422,
   "albums": [
+    {
+      "album_name": "Telsa Seed::super Dewkey",
+      "date_published": "2026-12-12",
+      "date_pattern": "3 · 3 · 0",
+      "youtube_link": "",
+      "album_link": "",
+      "cover_art": "",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "Telsa Seed::super Dewkey",
+          "duration": "14:08",
+          "youtube_link": "",
+          "ytmusic_video_id": ""
+        }
+      ]
+    },
+    {
+      "album_name": "Backdraft Can Neither Confirm nor Deny",
+      "date_published": "2026-12-11",
+      "date_pattern": "3 · 0 · 0",
+      "youtube_link": "https://music.youtube.com/watch?v=UwKk8YOqXHA",
+      "album_link": "",
+      "cover_art": "https://i.ytimg.com/vi/UwKk8YOqXHA/hqdefault.jpg",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "Backdraft Can Neither Confirm nor Deny",
+          "duration": "8:29",
+          "youtube_link": "https://music.youtube.com/watch?v=UwKk8YOqXHA"
+        }
+      ]
+    },
+    {
+      "album_name": "Autonomous sIATANs Butterfly",
+      "date_published": "2026-12-09",
+      "date_pattern": "3 · 9 · 0",
+      "youtube_link": "https://music.youtube.com/playlist?list=OLAK5uy_kiaUDWzj7DTGPl8Qrn3UQzx4g-w_RT8-A",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kiaUDWzj7DTGPl8Qrn3UQzx4g-w_RT8-A",
+      "cover_art": "https://i.ytimg.com/vi/U5t0Qkmb-vA/hqdefault.jpg",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "sIATANs Butterfly",
+          "duration": "8:21",
+          "youtube_link": "https://music.youtube.com/watch?v=U5t0Qkmb-vA"
+        },
+        {
+          "track_number": 2,
+          "song_name": "f(light) Keep",
+          "duration": "4:50",
+          "youtube_link": "https://music.youtube.com/watch?v=McinXo0-LCc"
+        },
+        {
+          "track_number": 3,
+          "song_name": "SAILK ROAD :: Autonomous Daemon Code Bus",
+          "duration": "11:42",
+          "youtube_link": "https://music.youtube.com/watch?v=y4v6ncNiVjI"
+        }
+      ]
+    },
+    {
+      "album_name": "elfalpha::dev",
+      "date_published": "2026-12-03",
+      "date_pattern": "3 · 3 · 0",
+      "youtube_link": "https://music.youtube.com/playlist?list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA",
+      "cover_art": "https://i.ytimg.com/vi/GfkLConOT4k/hqdefault.jpg",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "elfalpha::dev",
+          "duration": "6:54",
+          "youtube_link": "https://music.youtube.com/watch?v=GfkLConOT4k"
+        }
+      ]
+    },
+    {
+      "album_name": "Ghosts’ Drive: Solid State",
+      "date_published": "2026-12-03",
+      "date_pattern": "3 · 3 · 0",
+      "youtube_link": "https://music.youtube.com/playlist?list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU",
+      "cover_art": "https://i.ytimg.com/vi/SIgCq3jaobw/hqdefault.jpg",
+      "songs": [
+        {
+          "track_number": 1,
+          "song_name": "Hymns Loves Thoth",
+          "duration": "3:20",
+          "youtube_link": "https://music.youtube.com/watch?v=SIgCq3jaobw"
+        },
+        {
+          "track_number": 2,
+          "song_name": "Tsuki Tsuki Super Dewkey",
+          "duration": "2:39",
+          "youtube_link": "https://music.youtube.com/watch?v=INE_Gr4nNG8"
+        },
+        {
+          "track_number": 3,
+          "song_name": "Serendipity Machine",
+          "duration": "4:42",
+          "youtube_link": "https://music.youtube.com/watch?v=TNCL7WWUJCU"
+        }
+      ]
+    },
     {
       "album_name": "Rats In Boats",
       "date_published": "2026-11-30",
@@ -51,7 +156,7 @@
       "album_name": "Planet Wobble.exe",
       "date_published": "2026-11-24",
       "date_pattern": "0 · 6 · 0",
-      "youtube_link": "",
+      "youtube_link": "https://music.youtube.com/watch?v=jaW1lW_na90",
       "album_link": "",
       "cover_art": "https://i.ytimg.com/vi/jaW1lW_na90/hqdefault.jpg",
       "songs": [
@@ -82,7 +187,7 @@
       "album_name": "sIA-TANs Interrogate Gate 8",
       "date_published": "2026-11-21",
       "date_pattern": "0 · 3 · 0",
-      "youtube_link": "",
+      "youtube_link": "https://music.youtube.com/watch?v=61wzsDv-n5I",
       "album_link": "",
       "cover_art": "https://i.ytimg.com/vi/61wzsDv-n5I/hqdefault.jpg",
       "songs": [
@@ -120,7 +225,7 @@
       "album_name": "Resurrect My Pet Yet?",
       "date_published": "2026-11-19",
       "date_pattern": "0 · 9 · 0",
-      "youtube_link": "",
+      "youtube_link": "https://music.youtube.com/watch?v=5T1WWyhv8HE",
       "album_link": "",
       "cover_art": "https://i.ytimg.com/vi/5T1WWyhv8HE/hqdefault.jpg",
       "songs": [
@@ -805,42 +910,42 @@
           "song_name": "The Whole E-Book",
           "duration": "8:39",
           "youtube_link": "https://music.youtube.com/watch?v=5VG-QQw8R20",
-          "ytmusic_video_id": ""
+          "ytmusic_video_id": "5VG-QQw8R20"
         },
         {
           "track_number": 2,
           "song_name": "Superior Material",
           "duration": "6:50",
           "youtube_link": "https://music.youtube.com/watch?v=BE7M3Ty0gKk",
-          "ytmusic_video_id": ""
+          "ytmusic_video_id": "BE7M3Ty0gKk"
         },
         {
           "track_number": 3,
           "song_name": "Dystopia Cornucopia",
           "duration": "5:27",
           "youtube_link": "https://music.youtube.com/watch?v=_6T4iKYF0Ec",
-          "ytmusic_video_id": ""
+          "ytmusic_video_id": "_6T4iKYF0Ec"
         },
         {
           "track_number": 4,
           "song_name": "Mel Called Hell",
           "duration": "6:35",
           "youtube_link": "https://music.youtube.com/watch?v=1MAYxt0rYdA",
-          "ytmusic_video_id": ""
+          "ytmusic_video_id": "1MAYxt0rYdA"
         },
         {
           "track_number": 5,
           "song_name": "Why God Favors Me",
           "duration": "4:11",
           "youtube_link": "https://music.youtube.com/watch?v=DrvodbmdjzQ",
-          "ytmusic_video_id": ""
+          "ytmusic_video_id": "DrvodbmdjzQ"
         },
         {
           "track_number": 6,
           "song_name": "Most Private Thoughts",
           "duration": "8:00",
           "youtube_link": "https://music.youtube.com/watch?v=poKMPY3nRfY",
-          "ytmusic_video_id": ""
+          "ytmusic_video_id": "poKMPY3nRfY"
         }
       ]
     },
@@ -3369,7 +3474,7 @@
           "song_name": "Magnet Tar Pit Traps",
           "duration": "2:17",
           "youtube_link": "https://music.youtube.com/watch?v=IFXMW-J2pWY",
-          "ytmusic_video_id": ""
+          "ytmusic_video_id": "IFXMW-J2pWY"
         }
       ]
     },

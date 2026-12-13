@@ -430,43 +430,43 @@
    "track_number": 1,
    "song_name": "The Whole E-Book",
    "duration": "8:39",
-   "youtube_link": "",
-   "ytmusic_video_id": ""
+   "youtube_link": "https://music.youtube.com/watch?v=5VG-QQw8R20",
+   "ytmusic_video_id": "5VG-QQw8R20"
   },
   {
    "track_number": 2,
    "song_name": "Superior Material",
    "duration": "6:50",
-   "youtube_link": "",
-   "ytmusic_video_id": ""
+   "youtube_link": "https://music.youtube.com/watch?v=BE7M3Ty0gKk",
+   "ytmusic_video_id": "BE7M3Ty0gKk"
   },
   {
    "track_number": 3,
    "song_name": "Dystopia Cornucopia",
    "duration": "5:27",
-   "youtube_link": "",
-   "ytmusic_video_id": ""
+   "youtube_link": "https://music.youtube.com/watch?v=_6T4iKYF0Ec",
+   "ytmusic_video_id": "_6T4iKYF0Ec"
   },
   {
    "track_number": 4,
    "song_name": "Mel Called Hell",
    "duration": "6:35",
-   "youtube_link": "",
-   "ytmusic_video_id": ""
+   "youtube_link": "https://music.youtube.com/watch?v=1MAYxt0rYdA",
+   "ytmusic_video_id": "1MAYxt0rYdA"
   },
   {
    "track_number": 5,
    "song_name": "Why God Favors Me",
    "duration": "4:11",
-   "youtube_link": "",
-   "ytmusic_video_id": ""
+   "youtube_link": "https://music.youtube.com/watch?v=DrvodbmdjzQ",
+   "ytmusic_video_id": "DrvodbmdjzQ"
   },
   {
    "track_number": 6,
    "song_name": "Most Private Thoughts",
    "duration": "8:00",
-   "youtube_link": "",
-   "ytmusic_video_id": ""
+   "youtube_link": "https://music.youtube.com/watch?v=poKMPY3nRfY",
+   "ytmusic_video_id": "poKMPY3nRfY"
   }
  ],
  "6858d230-ea20-4bfb-8fab-53d9d0731312": [
@@ -1256,8 +1256,8 @@
    "track_number": 1,
    "song_name": "Magnet Tar Pit Traps",
    "duration": "2:17",
-   "youtube_link": "",
-   "ytmusic_video_id": ""
+   "youtube_link": "https://music.youtube.com/watch?v=IFXMW-J2pWY",
+   "ytmusic_video_id": "IFXMW-J2pWY"
   }
  ],
  "9734c35f-d856-4cb5-b56e-a358d22f8b91": [
@@ -2758,7 +2758,8 @@
    "track_number": 1,
    "song_name": "Telsa Seed::super Dewkey",
    "duration": "14:08",
-   "youtube_link": ""
+   "youtube_link": "",
+   "ytmusic_video_id": ""
   }
  ]
 }

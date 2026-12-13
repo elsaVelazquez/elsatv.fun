@@ -586,5 +586,54 @@
   "created_at": "2026-11-24T12:54:01.460035+00:00",
   "first_distributed_at": "2026-11-25T05:02:21.177703+00:00",
   "status": "submitted"
+ },
+ "29b4936c-7495-4f76-9f44-4789570b7eea": {
+  "release_date": "2026-11-30",
+  "original_release_date": null,
+  "created_at": "2026-11-30T03:33:49.293508+00:00",
+  "first_distributed_at": "2026-11-30T08:42:24.800325+00:00",
+  "status": "submitted"
+ },
+ "681da93b-da12-4fc7-a1de-61d3c4af34bd": {
+  "release_date": "2026-11-30",
+  "original_release_date": "2026-11-27",
+  "created_at": "2026-11-27T16:36:55.765325+00:00",
+  "first_distributed_at": "2026-11-30T03:33:12.483357+00:00",
+  "status": "submitted"
+ },
+ "14615cae-c9d9-4096-baef-b11370e040d0": {
+  "release_date": "2026-12-12",
+  "original_release_date": null,
+  "created_at": "2026-12-12T19:05:26.548108+00:00",
+  "first_distributed_at": null,
+  "status": "submitted"
+ },
+ "9adfa5f8-3bfe-4d3d-ae74-3872c671bd46": {
+  "release_date": "2026-12-11",
+  "original_release_date": null,
+  "created_at": "2026-12-09T21:05:00.969367+00:00",
+  "first_distributed_at": "2026-12-11T20:00:11.559532+00:00",
+  "status": "submitted"
+ },
+ "0254f4d9-3592-48d0-b3e7-7c1e680d80fc": {
+  "release_date": "2026-12-09",
+  "original_release_date": null,
+  "created_at": "2026-12-06T06:51:57.842399+00:00",
+  "first_distributed_at": "2026-12-09T05:42:25.04941+00:00",
+  "status": "submitted"
+ },
+ "37c2dcc9-1a51-4a03-8ff4-17e9dc471646": {
+  "release_date": "2026-12-03",
+  "original_release_date": null,
+  "created_at": "2026-12-03T22:16:27.984712+00:00",
+  "first_distributed_at": "2026-12-04T08:20:48.549011+00:00",
+  "status": "submitted"
+ },
+ "f77c1443-770c-46cb-a400-5ad1e6b673ea": {
+  "release_date": "2026-12-03",
+  "original_release_date": null,
+  "created_at": "2026-12-02T20:44:42.970871+00:00",
+  "first_distributed_at": "2026-12-03T05:33:14.713469+00:00",
+  "status": "submitted"
  }
 }
