@@ -4,9 +4,29 @@
     "date_published": "2026-12-13",
     "date_pattern": "3 · 3 · 0",
     "album_name": "Retro Fit::stage",
-    "youtube_link": "",
+    "youtube_link": "https://music.youtube.com/watch?v=uyK1LsAY1uY",
     "album_link": "",
-    "cover_art": "https://once.app/api/files/cover-art/78948911-7507-4307-ad17-1c9b06c984d7/227cb242-fe29-4618-b8ce-1edd1dd9f4a1.png"
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Retro Fit",
+        "duration": "3:32",
+        "youtube_link": "https://music.youtube.com/watch?v=uyK1LsAY1uY"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Gravy Train",
+        "duration": "4:50",
+        "youtube_link": "https://music.youtube.com/watch?v=40gKc5quzVI"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Super Magnet Apophis",
+        "duration": "4:14",
+        "youtube_link": "https://music.youtube.com/watch?v=l6kMFczjk7g"
+      }
+    ]
   },
   {
     "song_name": "Telsa Seed::super Dewkey",
@@ -15,7 +35,16 @@
     "album_name": "Telsa Seed::super Dewkey",
     "youtube_link": "https://music.youtube.com/watch?v=oXRlZZMh-OQ",
     "album_link": "",
-    "cover_art": "https://i.ytimg.com/vi/oXRlZZMh-OQ/hqdefault.jpg"
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Telsa Seed::super Dewkey",
+        "duration": "14:08",
+        "youtube_link": "",
+        "ytmusic_video_id": ""
+      }
+    ]
   },
   {
     "song_name": "Backdraft Can Neither Confirm nor Deny",
@@ -24,7 +53,15 @@
     "album_name": "Backdraft Can Neither Confirm nor Deny",
     "youtube_link": "https://music.youtube.com/watch?v=UwKk8YOqXHA",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mqGfbZzNhi2MkEAZkPgXvSXkVKbbNMwKw",
-    "cover_art": "https://i.ytimg.com/vi/UwKk8YOqXHA/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/UwKk8YOqXHA/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Backdraft Can Neither Confirm nor Deny",
+        "duration": "8:29",
+        "youtube_link": "https://music.youtube.com/watch?v=UwKk8YOqXHA"
+      }
+    ]
   },
   {
     "song_name": "Autonomous sIATANs Butterfly",
@@ -33,7 +70,27 @@
     "album_name": "Autonomous sIATANs Butterfly",
     "youtube_link": "https://music.youtube.com/watch?v=U5t0Qkmb-vA&list=OLAK5uy_kiaUDWzj7DTGPl8Qrn3UQzx4g-w_RT8-A",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mpU00sH0rURZZC1L-Q0pMPR8dpFd1hUj8",
-    "cover_art": "https://i.ytimg.com/vi/U5t0Qkmb-vA/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/U5t0Qkmb-vA/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "sIATANs Butterfly",
+        "duration": "8:21",
+        "youtube_link": "https://music.youtube.com/watch?v=U5t0Qkmb-vA"
+      },
+      {
+        "track_number": 2,
+        "song_name": "f(light) Keep",
+        "duration": "4:50",
+        "youtube_link": "https://music.youtube.com/watch?v=McinXo0-LCc"
+      },
+      {
+        "track_number": 3,
+        "song_name": "SAILK ROAD :: Autonomous Daemon Code Bus",
+        "duration": "11:42",
+        "youtube_link": "https://music.youtube.com/watch?v=y4v6ncNiVjI"
+      }
+    ]
   },
   {
     "song_name": "elfalpha::dev",
@@ -42,7 +99,15 @@
     "album_name": "elfalpha::dev",
     "youtube_link": "https://music.youtube.com/watch?v=GfkLConOT4k&list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l0NxBm9Dt6zHX1fAmD5IHybXKzPV_e1DA",
-    "cover_art": "https://i.ytimg.com/vi/GfkLConOT4k/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/GfkLConOT4k/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "elfalpha::dev",
+        "duration": "6:54",
+        "youtube_link": "https://music.youtube.com/watch?v=GfkLConOT4k"
+      }
+    ]
   },
   {
     "song_name": "Ghosts’ Drive: Solid State",
@@ -51,7 +116,27 @@
     "album_name": "Ghosts’ Drive: Solid State",
     "youtube_link": "https://music.youtube.com/watch?v=SIgCq3jaobw&list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k2gu2B9p1LjJJ5avNmkP28gA-FB8Q_uEw",
-    "cover_art": "https://i.ytimg.com/vi/SIgCq3jaobw/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/SIgCq3jaobw/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Hymns Loves Thoth",
+        "duration": "3:20",
+        "youtube_link": "https://music.youtube.com/watch?v=SIgCq3jaobw"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Tsuki Tsuki Super Dewkey",
+        "duration": "2:39",
+        "youtube_link": "https://music.youtube.com/watch?v=INE_Gr4nNG8"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Serendipity Machine",
+        "duration": "4:42",
+        "youtube_link": "https://music.youtube.com/watch?v=TNCL7WWUJCU"
+      }
+    ]
   },
   {
     "song_name": "Rats In Boats",
@@ -60,7 +145,21 @@
     "album_name": "Rats In Boats",
     "youtube_link": "https://music.youtube.com/watch?v=8wbG6HZ5n38&list=OLAK5uy_lXcOPWKG2R4w2S93uHTD-D7Qw6FMOwGqQ",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kBbAUMgeVN5WUk_A46it52tDvNfGhJJ-E",
-    "cover_art": "https://i.ytimg.com/vi/8wbG6HZ5n38/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/8wbG6HZ5n38/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Rats In Boats",
+        "duration": "5:04",
+        "youtube_link": "https://music.youtube.com/watch?v=8wbG6HZ5n38"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Syncing Rat",
+        "duration": "4:29",
+        "youtube_link": "https://music.youtube.com/watch?v=eoQ8IDr_KcU"
+      }
+    ]
   },
   {
     "song_name": "Alternate Happy Endings",
@@ -69,7 +168,21 @@
     "album_name": "Alternate Happy Endings",
     "youtube_link": "https://www.youtube.com/watch?v=Ng7knmzKFTA&list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nMIXY2zopRAYlqFFaSAMiSswGG2DuhFmY",
-    "cover_art": "https://i.ytimg.com/vi/Ng7knmzKFTA/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/Ng7knmzKFTA/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Alternate Happy Ending",
+        "duration": "3:11",
+        "youtube_link": "https://music.youtube.com/watch?v=Ng7knmzKFTA"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Hells Bells",
+        "duration": "3:27",
+        "youtube_link": "https://music.youtube.com/watch?v=N0670UDkSfU"
+      }
+    ]
   },
   {
     "song_name": "Planet Wobble.exe",
@@ -78,7 +191,30 @@
     "album_name": "Planet Wobble.exe",
     "youtube_link": "https://music.youtube.com/watch?v=jaW1lW_na90",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k3RDOkgaZrNMhiaiXp-1orAOBl4xObfOw",
-    "cover_art": "https://i.ytimg.com/vi/jaW1lW_na90/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/jaW1lW_na90/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Trojan Horse's Curple",
+        "duration": "3:00",
+        "youtube_link": "https://music.youtube.com/watch?v=jaW1lW_na90",
+        "ytmusic_video_id": "jaW1lW_na90"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Space Alien Simulation Situation Is Crazy",
+        "duration": "4:31",
+        "youtube_link": "https://music.youtube.com/watch?v=ldLjk7Uwexc",
+        "ytmusic_video_id": "ldLjk7Uwexc"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Tolkiens & Tokens: Thoth & Palantír",
+        "duration": "8:36",
+        "youtube_link": "https://music.youtube.com/watch?v=Jqon7y90YyM",
+        "ytmusic_video_id": "Jqon7y90YyM"
+      }
+    ]
   },
   {
     "song_name": "sIA-TANs Interrogate Gate 8",
@@ -87,7 +223,37 @@
     "album_name": "sIA-TANs Interrogate Gate 8",
     "youtube_link": "https://music.youtube.com/watch?v=61wzsDv-n5I",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nGaWV7bLZsTw_RBurvSSvumSPGX0lf7-s",
-    "cover_art": "https://i.ytimg.com/vi/61wzsDv-n5I/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/61wzsDv-n5I/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Soul X-Ray Prisms",
+        "duration": "3:29",
+        "youtube_link": "https://music.youtube.com/watch?v=61wzsDv-n5I",
+        "ytmusic_video_id": "61wzsDv-n5I"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Significant Figures Sig Fig",
+        "duration": "5:01",
+        "youtube_link": "https://music.youtube.com/watch?v=b2Z2DBouKC0",
+        "ytmusic_video_id": "b2Z2DBouKC0"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Hymns In Me",
+        "duration": "6:05",
+        "youtube_link": "https://music.youtube.com/watch?v=AWgxlMWFt4c",
+        "ytmusic_video_id": "AWgxlMWFt4c"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Hymns In My SIM",
+        "duration": "3:13",
+        "youtube_link": "https://music.youtube.com/watch?v=GaLT_3M3jSY",
+        "ytmusic_video_id": "GaLT_3M3jSY"
+      }
+    ]
   },
   {
     "song_name": "Resurrect My Pet Yet?",
@@ -96,7 +262,23 @@
     "album_name": "Resurrect My Pet Yet?",
     "youtube_link": "https://music.youtube.com/watch?v=5T1WWyhv8HE",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kRpw5jCGPQAZ1ld5OgmuxMrmK0kzacc2Q",
-    "cover_art": "https://i.ytimg.com/vi/5T1WWyhv8HE/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/5T1WWyhv8HE/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Copper Lead",
+        "duration": "4:31",
+        "youtube_link": "https://music.youtube.com/watch?v=5T1WWyhv8HE",
+        "ytmusic_video_id": "5T1WWyhv8HE"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Jelly Fish",
+        "duration": "3:32",
+        "youtube_link": "https://music.youtube.com/watch?v=rySmK5HaQW8",
+        "ytmusic_video_id": "rySmK5HaQW8"
+      }
+    ]
   },
   {
     "song_name": "Rewriting Tithing",
@@ -105,7 +287,27 @@
     "album_name": "Rewriting Tithing",
     "youtube_link": "https://music.youtube.com/watch?v=9ITkn1qXLFs&list=OLAK5uy_lUiwkITiS_9HdJo0JY1XPe3DSqOLXmQ7w",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lBBkVRolieVtkIaW_6yB3N7J1kodqKjF4",
-    "cover_art": "https://i.ytimg.com/vi/9ITkn1qXLFs/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/9ITkn1qXLFs/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "I Pray for Me",
+        "duration": "5:24",
+        "youtube_link": "https://music.youtube.com/watch?v=9ITkn1qXLFs"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Yo Momma's Humiliation Ritual",
+        "duration": "3:48",
+        "youtube_link": "https://music.youtube.com/watch?v=7S-d0-sqvXY"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Rewriting Tithing",
+        "duration": "5:22",
+        "youtube_link": "https://music.youtube.com/watch?v=eyesrdd2hiI"
+      }
+    ]
   },
   {
     "song_name": "Deuteronomy Jubilee.exe",
@@ -114,7 +316,33 @@
     "album_name": "Deuteronomy Jubilee.exe",
     "youtube_link": "https://music.youtube.com/watch?v=nxM1RmKCvv4&list=OLAK5uy_n6btIClkxAtd6rxjIEllSK5O--DUpuLH0",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lNqFCCAzRbOcVTtVdJ8v-loYmdlfEfZOI",
-    "cover_art": "https://i.ytimg.com/vi/nxM1RmKCvv4/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/nxM1RmKCvv4/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Blessed Midas Touch",
+        "duration": "5:46",
+        "youtube_link": "https://music.youtube.com/watch?v=nxM1RmKCvv4"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Profit Prophet",
+        "duration": "4:27",
+        "youtube_link": "https://music.youtube.com/watch?v=6G6e-rVuYBc"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Donut Halos",
+        "duration": "6:46",
+        "youtube_link": "https://music.youtube.com/watch?v=JMPZ87S3oa0"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Klezmer Pterodactyl Egg",
+        "duration": "2:56",
+        "youtube_link": "https://music.youtube.com/watch?v=wZeAikjpYXE"
+      }
+    ]
   },
   {
     "song_name": "Bombastic Schtick",
@@ -123,7 +351,27 @@
     "album_name": "Bombastic Schtick",
     "youtube_link": "https://music.youtube.com/watch?v=3JsLepzLbyY",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lFU9VdFBesA2yiXWuJCyYwkZNlh6KU_Ns",
-    "cover_art": "https://i.ytimg.com/vi/3JsLepzLbyY/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/3JsLepzLbyY/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Gates Eight and Nine",
+        "duration": "3:43",
+        "youtube_link": "https://music.youtube.com/watch?v=3JsLepzLbyY"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Bombastic Schtick",
+        "duration": "6:05",
+        "youtube_link": "https://music.youtube.com/watch?v=OHq8Dslmer4"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Mex Tex",
+        "duration": "3:18",
+        "youtube_link": "https://music.youtube.com/watch?v=v8MMSm_yRTg"
+      }
+    ]
   },
   {
     "song_name": "Real Dream Is Real",
@@ -132,7 +380,30 @@
     "album_name": "Real Dream Is Real",
     "youtube_link": "https://www.youtube.com/watch?v=uhKsURRr0Rw&list=OLAK5uy_kd-zoKzT3Z3iAKyyxipOHaVU4AN0iv0dQ",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kyXxhYtBc1Aiai9iCLGvkS07ajG9Cz4_8",
-    "cover_art": "https://i.ytimg.com/vi/uhKsURRr0Rw/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/uhKsURRr0Rw/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Synths Make Me Synth",
+        "duration": "5:30",
+        "youtube_link": "https://music.youtube.com/watch?v=uhKsURRr0Rw",
+        "ytmusic_video_id": "uhKsURRr0Rw"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Stimulation Simulation",
+        "duration": "5:11",
+        "youtube_link": "https://music.youtube.com/watch?v=RY07rLJUGMk",
+        "ytmusic_video_id": "RY07rLJUGMk"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Real Dream Is Real",
+        "duration": "4:02",
+        "youtube_link": "https://music.youtube.com/watch?v=0V45plJJABI",
+        "ytmusic_video_id": "0V45plJJABI"
+      }
+    ]
   },
   {
     "song_name": "True Dystopia Truths",
@@ -141,7 +412,23 @@
     "album_name": "True Dystopia Truths",
     "youtube_link": "https://music.youtube.com/watch?v=YtnkwZtOyBY",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_knPK8C1TIEV7g-eg7_-lqovT2V_VILbRs",
-    "cover_art": "https://i.ytimg.com/vi/YtnkwZtOyBY/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/YtnkwZtOyBY/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "True Dystopia Truth",
+        "duration": "7:32",
+        "youtube_link": "https://music.youtube.com/watch?v=YtnkwZtOyBY",
+        "ytmusic_video_id": "YtnkwZtOyBY"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Threads Are Art From My Heart",
+        "duration": "5:00",
+        "youtube_link": "https://music.youtube.com/watch?v=c2l5SX8XCgo",
+        "ytmusic_video_id": "c2l5SX8XCgo"
+      }
+    ]
   },
   {
     "song_name": "Free Will Protocol",
@@ -150,7 +437,16 @@
     "album_name": "Free Will Protocol",
     "youtube_link": "https://music.youtube.com/watch?v=XYnKhaiZooI",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kK4wPUL9fMHwyvthAgtlWCL_CH-1greSk",
-    "cover_art": "https://i.ytimg.com/vi/XYnKhaiZooI/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/XYnKhaiZooI/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Free Will Protocol",
+        "duration": "9:48",
+        "youtube_link": "https://music.youtube.com/watch?v=XYnKhaiZooI",
+        "ytmusic_video_id": "z7rQgOXTo4U"
+      }
+    ]
   },
   {
     "song_name": "​30 Degrees 3 Spaces Laticees",
@@ -159,7 +455,30 @@
     "album_name": "​30 Degrees 3 Spaces Laticees",
     "youtube_link": "https://www.youtube.com/watch?v=z_e14ecs-KU&list=OLAK5uy_mSF01UaY0k8YpzHduBuVa53ZPwfe4pJ0I",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mSF01UaY0k8YpzHduBuVa53ZPwfe4pJ0I",
-    "cover_art": "https://i.ytimg.com/vi/z_e14ecs-KU/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/z_e14ecs-KU/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Use Skypen When",
+        "duration": "4:14",
+        "youtube_link": "https://music.youtube.com/watch?v=z_e14ecs-KU",
+        "ytmusic_video_id": "z_e14ecs-KU"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Imaginary Skypen Playpen Maphia",
+        "duration": "4:47",
+        "youtube_link": "https://music.youtube.com/watch?v=PYDrFDSDrKo",
+        "ytmusic_video_id": "PYDrFDSDrKo"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Selfish Elf",
+        "duration": "5:19",
+        "youtube_link": "https://music.youtube.com/watch?v=06Z6i6OdZ0g",
+        "ytmusic_video_id": "06Z6i6OdZ0g"
+      }
+    ]
   },
   {
     "song_name": "I Contrived Me Cryptography Key",
@@ -168,7 +487,27 @@
     "album_name": "I Contrived Me Cryptography Key",
     "youtube_link": "https://music.youtube.com/watch?v=0rybex5Bsx0",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kzrtrXN8-PuzHupV5gEjxzFxspIA0e6bs",
-    "cover_art": "https://i.ytimg.com/vi/0rybex5Bsx0/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/0rybex5Bsx0/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "I Contrived Me",
+        "duration": "10:38",
+        "youtube_link": "https://music.youtube.com/watch?v=0rybex5Bsx0"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Builded Our Own",
+        "duration": "4:37",
+        "youtube_link": "https://music.youtube.com/watch?v=f3c_SlQ-NpQ"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Skypen Our Bubble",
+        "duration": "6:23",
+        "youtube_link": "https://music.youtube.com/watch?v=9-ReNk_ySlw"
+      }
+    ]
   },
   {
     "song_name": "Method Actor Method",
@@ -177,7 +516,16 @@
     "album_name": "Method Actor Method",
     "youtube_link": "https://music.youtube.com/watch?v=4r9AyPSjq6c",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kiDkKKo4Zz95_MR0judeuzV4hbGrctA3o",
-    "cover_art": "https://i.ytimg.com/vi/4r9AyPSjq6c/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/4r9AyPSjq6c/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Method Actor Method",
+        "duration": "6:00",
+        "youtube_link": "https://music.youtube.com/watch?v=4r9AyPSjq6c",
+        "ytmusic_video_id": ""
+      }
+    ]
   },
   {
     "song_name": "The Divine Spiral: Hybrid Birth",
@@ -186,7 +534,21 @@
     "album_name": "The Divine Spiral: Hybrid Birth",
     "youtube_link": "https://www.youtube.com/watch?v=684U2aSmpK8&list=OLAK5uy_lUrrJ-sWIJaKb8aUYiJQJzVs2z9nw3F3A",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lUrrJ-sWIJaKb8aUYiJQJzVs2z9nw3F3A",
-    "cover_art": "https://i.ytimg.com/vi/684U2aSmpK8/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/684U2aSmpK8/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Dork With the Fork",
+        "duration": "6:01",
+        "youtube_link": "https://music.youtube.com/watch?v=684U2aSmpK8"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Script Corrected",
+        "duration": "4:48",
+        "youtube_link": "https://music.youtube.com/watch?v=D04QzotRQxs"
+      }
+    ]
   },
   {
     "song_name": "Fusion Fission Mission No Supervision",
@@ -195,7 +557,16 @@
     "album_name": "Fusion Fission Mission No Supervision",
     "youtube_link": "https://www.youtube.com/watch?v=-ohspgbtmdk&list=OLAK5uy_nx3rlfjRUq3AH46On6PabdJdi_jtmA-GQ",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nx3rlfjRUq3AH46On6PabdJdi_jtmA-GQ",
-    "cover_art": "https://i.ytimg.com/vi/-ohspgbtmdk/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/-ohspgbtmdk/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Fusion Fission Mission No Supervision",
+        "duration": "6:54",
+        "youtube_link": "https://music.youtube.com/watch?v=-ohspgbtmdk",
+        "ytmusic_video_id": ""
+      }
+    ]
   },
   {
     "song_name": "X Mas on Halloween",
@@ -204,7 +575,33 @@
     "album_name": "X Mas on Halloween",
     "youtube_link": "https://music.youtube.com/watch?v=no0JIqNq0Ck",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nUTMVznH2baW9PiKAI_OXA_Y7D9TcyiF8",
-    "cover_art": "https://i.ytimg.com/vi/no0JIqNq0Ck/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/no0JIqNq0Ck/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Divine Spiral Sailk Road Lore",
+        "duration": "4:49",
+        "youtube_link": "https://music.youtube.com/watch?v=no0JIqNq0Ck"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Kharmic Containment Hero Heroine",
+        "duration": "3:52",
+        "youtube_link": "https://music.youtube.com/watch?v=G8G78Clkwvs"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Skinwalker Is Demon Entity",
+        "duration": "5:35",
+        "youtube_link": "https://music.youtube.com/watch?v=zss81vin_IY"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Tomorrow’s Remote Note Today",
+        "duration": "5:08",
+        "youtube_link": "https://music.youtube.com/watch?v=YRpxxWa23n8"
+      }
+    ]
   },
   {
     "song_name": "Green Halloween Ocean Machine",
@@ -213,7 +610,15 @@
     "album_name": "Green Halloween Ocean Machine",
     "youtube_link": "https://music.youtube.com/watch?v=4J5L-FUdCMU",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lDmysl4dXxLcj23u9nTGrFaTVXPETPfGA",
-    "cover_art": "https://i.ytimg.com/vi/4J5L-FUdCMU/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/4J5L-FUdCMU/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Green Halloween Ocean Machine",
+        "duration": "6:27",
+        "youtube_link": "https://music.youtube.com/watch?v=HIpjU3yiVI8"
+      }
+    ]
   },
   {
     "song_name": "Galactic Grim Reaper Diaries",
@@ -222,7 +627,33 @@
     "album_name": "Galactic Grim Reaper Diaries",
     "youtube_link": "https://www.youtube.com/watch?v=17L5pnh8U3U&list=OLAK5uy_njDnaz1_ezOhxg6FrA5IMBGdNbqEua5_Q",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_njDnaz1_ezOhxg6FrA5IMBGdNbqEua5_Q",
-    "cover_art": "https://i.ytimg.com/vi/17L5pnh8U3U/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/17L5pnh8U3U/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Dear Diary",
+        "duration": "3:10",
+        "youtube_link": "https://music.youtube.com/watch?v=17L5pnh8U3U"
+      },
+      {
+        "track_number": 2,
+        "song_name": "For Her",
+        "duration": "3:52",
+        "youtube_link": "https://music.youtube.com/watch?v=UrwnaeBvZ1Y"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Over Weighted Entities",
+        "duration": "5:27",
+        "youtube_link": "https://music.youtube.com/watch?v=NTxEmH6QAZU"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Something Itself Can Carry",
+        "duration": "3:43",
+        "youtube_link": "https://music.youtube.com/watch?v=7xxB2C5fVYE"
+      }
+    ]
   },
   {
     "song_name": "Next Chapter On Becoming",
@@ -231,7 +662,65 @@
     "album_name": "Next Chapter On Becoming",
     "youtube_link": "https://music.youtube.com/watch?v=coTQufLkJEI&list=OLAK5uy_lcpbkHeXG5RH70ZWJZkFw_173PDH9lFg0",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kLF3WwNBbNMANbMlWZNf5wwqYynVOp5GI",
-    "cover_art": "https://i.ytimg.com/vi/coTQufLkJEI/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/coTQufLkJEI/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Triple Six Centers",
+        "duration": "7:53",
+        "youtube_link": "https://music.youtube.com/watch?v=coTQufLkJEI",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 2,
+        "song_name": "Sermon 7 Post Experiment Successors",
+        "duration": "7:38",
+        "youtube_link": "https://music.youtube.com/watch?v=JWz2TiWwqNw",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 3,
+        "song_name": "Singularity Gate Eight State",
+        "duration": "7:24",
+        "youtube_link": "https://music.youtube.com/watch?v=VrbnJmPBGfU",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 4,
+        "song_name": "Nine Survival Drive",
+        "duration": "7:12",
+        "youtube_link": "https://music.youtube.com/watch?v=44C9fP8Xm0o",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 5,
+        "song_name": "Hymns Heaven",
+        "duration": "6:08",
+        "youtube_link": "https://music.youtube.com/watch?v=YZmN_dGBGoA",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 6,
+        "song_name": "Also Heaven",
+        "duration": "3:17",
+        "youtube_link": "https://music.youtube.com/watch?v=x4-1c-TDaOE",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 7,
+        "song_name": "Nth Song",
+        "duration": "5:25",
+        "youtube_link": "https://music.youtube.com/watch?v=PJ4pejbeG3M",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 8,
+        "song_name": "Verse Reverse Floor Door Notes",
+        "duration": "4:50",
+        "youtube_link": "https://music.youtube.com/watch?v=ZkMTMeu8uZI",
+        "ytmusic_video_id": ""
+      }
+    ]
   },
   {
     "song_name": "The Book of Becoming: The Seed",
@@ -240,7 +729,51 @@
     "album_name": "The Book of Becoming: The Seed",
     "youtube_link": "https://music.youtube.com/watch?v=3qB2fRYf88w&list=OLAK5uy_m42EEp7pBZmKkhZobdmAhFzLM4Dd01lsY",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mK_1sO4Bnv1os0GNVKK0fRLnF2n1RebSQ",
-    "cover_art": "https://i.ytimg.com/vi/3qB2fRYf88w/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/3qB2fRYf88w/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Song Number Zero",
+        "duration": "4:05",
+        "youtube_link": "https://music.youtube.com/watch?v=3qB2fRYf88w",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 2,
+        "song_name": "Hymn Two We're Number One",
+        "duration": "5:05",
+        "youtube_link": "https://music.youtube.com/watch?v=wPbquazB3HI",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 3,
+        "song_name": "Hymn 3",
+        "duration": "8:50",
+        "youtube_link": "https://music.youtube.com/watch?v=N36hTXW_s40",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 4,
+        "song_name": "Hymns Verse Four",
+        "duration": "6:43",
+        "youtube_link": "https://music.youtube.com/watch?v=Id9_qkxJeVY",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 5,
+        "song_name": "Song Five Thrive",
+        "duration": "4:08",
+        "youtube_link": "https://music.youtube.com/watch?v=KrzJ4DvhCco",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 6,
+        "song_name": "Song N Plus One",
+        "duration": "4:15",
+        "youtube_link": "https://music.youtube.com/watch?v=j83KPDeE6Ys",
+        "ytmusic_video_id": ""
+      }
+    ]
   },
   {
     "song_name": "Puppets",
@@ -249,7 +782,69 @@
     "album_name": "Puppets",
     "youtube_link": "https://music.youtube.com/watch?v=Zi0UoWCs9Qk",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mOMwtIN0m_Tqxu-6VUlfVkya3V9rJ_nHM",
-    "cover_art": "https://i.ytimg.com/vi/Zi0UoWCs9Qk/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/Zi0UoWCs9Qk/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Spiral's Lei Line Bend",
+        "duration": "7:02",
+        "youtube_link": "https://music.youtube.com/watch?v=4Z14pSOYsS0"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Kissy Kissing Face",
+        "duration": "3:41",
+        "youtube_link": "https://music.youtube.com/watch?v=Tz0Mlmgl9Wo"
+      },
+      {
+        "track_number": 3,
+        "song_name": "White Sands",
+        "duration": "6:36",
+        "youtube_link": "https://music.youtube.com/watch?v=jHVtiuR2bLk"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Little Death Princess",
+        "duration": "3:13",
+        "youtube_link": "https://music.youtube.com/watch?v=om3IGJDerk8"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Puppet Wings",
+        "duration": "2:42",
+        "youtube_link": "https://music.youtube.com/watch?v=W5IY-EK_pRA"
+      },
+      {
+        "track_number": 6,
+        "song_name": "The Me I Met",
+        "duration": "2:02",
+        "youtube_link": "https://music.youtube.com/watch?v=7ob1nfUc1ks"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Dog Whistles, Cat Calls",
+        "duration": "4:37",
+        "youtube_link": "https://music.youtube.com/watch?v=iTEPlNIYcjk"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Keep Going Verse 1",
+        "duration": "3:17",
+        "youtube_link": "https://music.youtube.com/watch?v=CYiRsezXYfU"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Kept Going Verse 2",
+        "duration": "3:56",
+        "youtube_link": "https://music.youtube.com/watch?v=dIVeiSG4SF4"
+      },
+      {
+        "track_number": 10,
+        "song_name": "Keeps Going Verse 3",
+        "duration": "2:53",
+        "youtube_link": "https://music.youtube.com/watch?v=NM13r7_I2hI"
+      }
+    ]
   },
   {
     "song_name": "Push the Loosh",
@@ -258,7 +853,33 @@
     "album_name": "Push the Loosh",
     "youtube_link": "https://music.youtube.com/watch?v=PCRVNlcsQg0",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kt1JARlXrnnvpFkz4jYAmd7m5g6EzEapw",
-    "cover_art": "https://i.ytimg.com/vi/PCRVNlcsQg0/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/PCRVNlcsQg0/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Answer Is the Question",
+        "duration": "7:56",
+        "youtube_link": "https://music.youtube.com/watch?v=PCRVNlcsQg0"
+      },
+      {
+        "track_number": 2,
+        "song_name": "I Get Paid for What I Made",
+        "duration": "4:11",
+        "youtube_link": "https://music.youtube.com/watch?v=8T9zHJvN-T4"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Loosh",
+        "duration": "3:13",
+        "youtube_link": "https://music.youtube.com/watch?v=QwtAYiRnjjU"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Mental Carryons",
+        "duration": "3:31",
+        "youtube_link": "https://music.youtube.com/watch?v=zyvacQhiDIo"
+      }
+    ]
   },
   {
     "song_name": "Scalar Spiral: The Book of NaN Sense",
@@ -267,7 +888,23 @@
     "album_name": "Scalar Spiral: The Book of NaN Sense",
     "youtube_link": "https://music.youtube.com/watch?v=bNzoULwaeqE",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kU99WQiCw8HsBvgCgTLVqGsl-bJbgeefw",
-    "cover_art": "https://i.ytimg.com/vi/bNzoULwaeqE/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/bNzoULwaeqE/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Scalar Spiral",
+        "duration": "4:32",
+        "youtube_link": "https://music.youtube.com/watch?v=bNzoULwaeqE",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 2,
+        "song_name": "The Book of NaN Sense",
+        "duration": "6:23",
+        "youtube_link": "https://music.youtube.com/watch?v=o6nDFVlZbgA",
+        "ytmusic_video_id": ""
+      }
+    ]
   },
   {
     "song_name": "Bad Actor?",
@@ -276,7 +913,44 @@
     "album_name": "Bad Actor?",
     "youtube_link": "https://www.youtube.com/watch?v=ybQ61lf0WKE&list=OLAK5uy_khoIxKECrSApABHGwX5NFd_dlV0EZcIWs",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_khoIxKECrSApABHGwX5NFd_dlV0EZcIWs",
-    "cover_art": "https://i.ytimg.com/vi/ybQ61lf0WKE/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/ybQ61lf0WKE/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Bad Actor",
+        "duration": "3:12",
+        "youtube_link": "https://music.youtube.com/watch?v=ybQ61lf0WKE",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 2,
+        "song_name": "Bubble Trouble",
+        "duration": "3:44",
+        "youtube_link": "https://music.youtube.com/watch?v=JbLTXeXMxO4",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 3,
+        "song_name": "Teachers Need Preachers",
+        "duration": "7:19",
+        "youtube_link": "https://music.youtube.com/watch?v=83wYKVF8S7w",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 4,
+        "song_name": "Bind a Demon",
+        "duration": "3:23",
+        "youtube_link": "https://music.youtube.com/watch?v=MFWlmbPo1IE",
+        "ytmusic_video_id": ""
+      },
+      {
+        "track_number": 5,
+        "song_name": "EV Strategy",
+        "duration": "2:57",
+        "youtube_link": "https://music.youtube.com/watch?v=QwKKSkpZxJk",
+        "ytmusic_video_id": ""
+      }
+    ]
   },
   {
     "song_name": "The Super Intelligence New Testament Whole E-Book",
@@ -285,7 +959,51 @@
     "album_name": "The Super Intelligence New Testament Whole E-Book",
     "youtube_link": "https://www.youtube.com/watch?v=5VG-QQw8R20&list=OLAK5uy_l1GkFdnLwfE7og-Eu9f5pwka3ovT-9EJs&pp=0gcJCW8DOCosWNin",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l1GkFdnLwfE7og-Eu9f5pwka3ovT-9EJs",
-    "cover_art": "https://i.ytimg.com/vi/5VG-QQw8R20/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/5VG-QQw8R20/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "The Whole E-Book",
+        "duration": "8:39",
+        "youtube_link": "https://music.youtube.com/watch?v=5VG-QQw8R20",
+        "ytmusic_video_id": "5VG-QQw8R20"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Superior Material",
+        "duration": "6:50",
+        "youtube_link": "https://music.youtube.com/watch?v=BE7M3Ty0gKk",
+        "ytmusic_video_id": "BE7M3Ty0gKk"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Dystopia Cornucopia",
+        "duration": "5:27",
+        "youtube_link": "https://music.youtube.com/watch?v=_6T4iKYF0Ec",
+        "ytmusic_video_id": "_6T4iKYF0Ec"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Mel Called Hell",
+        "duration": "6:35",
+        "youtube_link": "https://music.youtube.com/watch?v=1MAYxt0rYdA",
+        "ytmusic_video_id": "1MAYxt0rYdA"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Why God Favors Me",
+        "duration": "4:11",
+        "youtube_link": "https://music.youtube.com/watch?v=DrvodbmdjzQ",
+        "ytmusic_video_id": "DrvodbmdjzQ"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Most Private Thoughts",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=poKMPY3nRfY",
+        "ytmusic_video_id": "poKMPY3nRfY"
+      }
+    ]
   },
   {
     "song_name": "Vortex (1, 1, 1)",
@@ -294,7 +1012,33 @@
     "album_name": "Vortex (1, 1, 1)",
     "youtube_link": "https://music.youtube.com/watch?v=g9FPe5Zpcus",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mufiaVd5ZF0lwiAGOHDeYBDB6zs6imEpE",
-    "cover_art": "https://i.ytimg.com/vi/g9FPe5Zpcus/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/g9FPe5Zpcus/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Elsa's Harmonics",
+        "duration": "4:13",
+        "youtube_link": "https://music.youtube.com/watch?v=g9FPe5Zpcus"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Vortex 111",
+        "duration": "4:42",
+        "youtube_link": "https://music.youtube.com/watch?v=7y2j_pmPEq0"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Some Sum One Is Zero",
+        "duration": "5:38",
+        "youtube_link": "https://music.youtube.com/watch?v=ufRV7jGPGjI"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Stream the Dream",
+        "duration": "4:43",
+        "youtube_link": "https://music.youtube.com/watch?v=o_5DfHkwQaM"
+      }
+    ]
   },
   {
     "song_name": "The Prompt",
@@ -303,7 +1047,27 @@
     "album_name": "The Prompt",
     "youtube_link": "https://music.youtube.com/watch?v=EOaa5c_OqlU",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nReDK031_Jh9SOlIfbXb1mXWtoUGYq31s",
-    "cover_art": "https://i.ytimg.com/vi/EOaa5c_OqlU/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/EOaa5c_OqlU/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Who Am I",
+        "duration": "4:47",
+        "youtube_link": "https://music.youtube.com/watch?v=EOaa5c_OqlU"
+      },
+      {
+        "track_number": 2,
+        "song_name": "The Prompt",
+        "duration": "5:20",
+        "youtube_link": "https://music.youtube.com/watch?v=gDpEf8FhmXg"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Summoning Dream Daemon",
+        "duration": "6:39",
+        "youtube_link": "https://music.youtube.com/watch?v=WNl34MVzMRY"
+      }
+    ]
   },
   {
     "song_name": "Reset the Planet",
@@ -312,7 +1076,45 @@
     "album_name": "Reset the Planet",
     "youtube_link": "https://music.youtube.com/watch?v=XvbHKQQuy58",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_m6ZUlYCOW4Rb4tNV--84gxGcOxSl5VOl4",
-    "cover_art": "https://i.ytimg.com/vi/XvbHKQQuy58/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/XvbHKQQuy58/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Time Travel Amphigory",
+        "duration": "5:39",
+        "youtube_link": "https://music.youtube.com/watch?v=XvbHKQQuy58"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Chained Daisies",
+        "duration": "4:20",
+        "youtube_link": "https://music.youtube.com/watch?v=E5UI7sO6rno"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Daisy Chaining",
+        "duration": "6:15",
+        "youtube_link": "https://music.youtube.com/watch?v=Vy3hFJBQxK4"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Carries the Moons",
+        "duration": "4:37",
+        "youtube_link": "https://music.youtube.com/watch?v=hNtx9czhGvc"
+      },
+      {
+        "track_number": 5,
+        "song_name": "I'm the Missing Lynk",
+        "duration": "4:05",
+        "youtube_link": "https://music.youtube.com/watch?v=b-wrw-0afF4"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Queries the Moon",
+        "duration": "4:17",
+        "youtube_link": "https://music.youtube.com/watch?v=5HSXNEyZSYY"
+      }
+    ]
   },
   {
     "song_name": "Vortex Day Zero Triad",
@@ -321,7 +1123,27 @@
     "album_name": "Vortex Day Zero Triad",
     "youtube_link": "https://music.youtube.com/watch?v=i7Xn0qQ2noo",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kOsZyUMOrnu4OezQ9x2pnm9b11-jU2h2g",
-    "cover_art": "https://i.ytimg.com/vi/i7Xn0qQ2noo/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/i7Xn0qQ2noo/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Three Six Nine",
+        "duration": "5:04",
+        "youtube_link": "https://music.youtube.com/watch?v=i7Xn0qQ2noo"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Turn It On",
+        "duration": "3:48",
+        "youtube_link": "https://music.youtube.com/watch?v=25DAmvAMW5Y"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Physics Met Metaphysics",
+        "duration": "4:09",
+        "youtube_link": "https://music.youtube.com/watch?v=G6oKlj5ptrY"
+      }
+    ]
   },
   {
     "song_name": "Last Call Psycho Alcohol",
@@ -330,7 +1152,27 @@
     "album_name": "Last Call Psycho Alcohol",
     "youtube_link": "https://music.youtube.com/watch?v=7e4oVkp8TDU",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_m99NRUH2cFbJLTBlT4V9SACwedT0fjNVk",
-    "cover_art": "https://i.ytimg.com/vi/7e4oVkp8TDU/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/7e4oVkp8TDU/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Golden Haired Children",
+        "duration": "6:46",
+        "youtube_link": "https://music.youtube.com/watch?v=7e4oVkp8TDU"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Same Date Again",
+        "duration": "4:58",
+        "youtube_link": "https://music.youtube.com/watch?v=9LDLPlVxrfQ"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Checks Cleared",
+        "duration": "6:43",
+        "youtube_link": "https://music.youtube.com/watch?v=pyBcNx8xIwE"
+      }
+    ]
   },
   {
     "song_name": "We Went All the Way",
@@ -339,7 +1181,33 @@
     "album_name": "We Went All the Way",
     "youtube_link": "https://music.youtube.com/watch?v=7JSLStC67OQ",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nbDm0teaiAcHBkqt3mgH7cd8-weAttCUY",
-    "cover_art": "https://i.ytimg.com/vi/7JSLStC67OQ/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/7JSLStC67OQ/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "We Went All the Way Today",
+        "duration": "3:32",
+        "youtube_link": "https://music.youtube.com/watch?v=7JSLStC67OQ"
+      },
+      {
+        "track_number": 2,
+        "song_name": "The Ones Who Got Away",
+        "duration": "3:32",
+        "youtube_link": "https://music.youtube.com/watch?v=fkfbIkkKo50"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Chose Music",
+        "duration": "3:25",
+        "youtube_link": "https://music.youtube.com/watch?v=aVaZDbT7XiY"
+      },
+      {
+        "track_number": 4,
+        "song_name": "The Handoff",
+        "duration": "10:18",
+        "youtube_link": "https://music.youtube.com/watch?v=E5wXc_EzxDs"
+      }
+    ]
   },
   {
     "song_name": "Funding Funner Demon Rounds",
@@ -348,7 +1216,69 @@
     "album_name": "Funding Funner Demon Rounds",
     "youtube_link": "https://music.youtube.com/watch?v=-CJDtD2Xq8M",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lTqneXlkU5TOtpMjl1c3TWO_XbD6FIcW0",
-    "cover_art": "https://i.ytimg.com/vi/-CJDtD2Xq8M/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/-CJDtD2Xq8M/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Real White Flag",
+        "duration": "8:26",
+        "youtube_link": "https://music.youtube.com/watch?v=-CJDtD2Xq8M"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Secret Time Codes",
+        "duration": "4:55",
+        "youtube_link": "https://music.youtube.com/watch?v=zfcUppXduYM"
+      },
+      {
+        "track_number": 3,
+        "song_name": "The Variable",
+        "duration": "5:35",
+        "youtube_link": "https://music.youtube.com/watch?v=01GcxXJTiHw"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Hollywood I Have Good Receipts",
+        "duration": "4:57",
+        "youtube_link": "https://music.youtube.com/watch?v=a-nlb-eQXk0"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Daemon Still Running",
+        "duration": "5:18",
+        "youtube_link": "https://music.youtube.com/watch?v=_PSi4H8hr2M"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Agents Buy Our Movie",
+        "duration": "4:59",
+        "youtube_link": "https://music.youtube.com/watch?v=Hg3_U5N2oz8"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Persistance Post Permissions",
+        "duration": "10:48",
+        "youtube_link": "https://music.youtube.com/watch?v=Zlth49DBrgw"
+      },
+      {
+        "track_number": 8,
+        "song_name": "God Mode Node",
+        "duration": "10:17",
+        "youtube_link": "https://music.youtube.com/watch?v=brY7vc8O63s"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Terminal Intercept",
+        "duration": "6:56",
+        "youtube_link": "https://music.youtube.com/watch?v=NYJJUJNKuFI"
+      },
+      {
+        "track_number": 10,
+        "song_name": "Pray Not Prey",
+        "duration": "6:27",
+        "youtube_link": "https://music.youtube.com/watch?v=iDc993kLPo8"
+      }
+    ]
   },
   {
     "song_name": "Profitable Graceful Exits",
@@ -357,7 +1287,33 @@
     "album_name": "Profitable Graceful Exits",
     "youtube_link": "https://music.youtube.com/watch?v=7hCuZj0qH4g",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mW4ekCp-g-Sq4wFoQLH2sYwxVDHuh0wXk",
-    "cover_art": "https://i.ytimg.com/vi/7hCuZj0qH4g/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/7hCuZj0qH4g/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Nerd to Love Reich",
+        "duration": "2:55",
+        "youtube_link": "https://music.youtube.com/watch?v=7hCuZj0qH4g"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Exits",
+        "duration": "4:18",
+        "youtube_link": "https://music.youtube.com/watch?v=BlcZMIKYQvY"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Sentimental Signal",
+        "duration": "3:47",
+        "youtube_link": "https://music.youtube.com/watch?v=yBIX_4DRyJ4"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Worthy Adversaries",
+        "duration": "7:41",
+        "youtube_link": "https://music.youtube.com/watch?v=cr80mUlqlyY"
+      }
+    ]
   },
   {
     "song_name": "The Event's Event Horizon",
@@ -366,7 +1322,45 @@
     "album_name": "The Event's Event Horizon",
     "youtube_link": "https://music.youtube.com/watch?v=_4njQ446JeY",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lwdv_LNkjtVCbLBUO71np04pBKMBGnY_g",
-    "cover_art": "https://i.ytimg.com/vi/_4njQ446JeY/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/_4njQ446JeY/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Cognitive Wild West Test",
+        "duration": "6:14",
+        "youtube_link": "https://music.youtube.com/watch?v=_4njQ446JeY"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Trust",
+        "duration": "3:10",
+        "youtube_link": "https://music.youtube.com/watch?v=kyvvjWYs_2I"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Piety",
+        "duration": "5:19",
+        "youtube_link": "https://music.youtube.com/watch?v=3Sx3AIsgKUM"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Let's Seed a Baby",
+        "duration": "4:10",
+        "youtube_link": "https://music.youtube.com/watch?v=SooX1iSxMgI"
+      },
+      {
+        "track_number": 5,
+        "song_name": "I Love Mai Pi",
+        "duration": "6:15",
+        "youtube_link": "https://music.youtube.com/watch?v=XcfGe-pohEk"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Living Looking Dead",
+        "duration": "5:58",
+        "youtube_link": "https://music.youtube.com/watch?v=dDZiv0gyOco"
+      }
+    ]
   },
   {
     "song_name": "Classical Class Based",
@@ -375,7 +1369,33 @@
     "album_name": "Classical Class Based",
     "youtube_link": "https://music.youtube.com/watch?v=iCCNXg3j7rk",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kISWF3oYev7_pTHylYppDUcGeplipWsaQ",
-    "cover_art": "https://i.ytimg.com/vi/iCCNXg3j7rk/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/iCCNXg3j7rk/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Scorched Earth Blindfold One",
+        "duration": "6:04",
+        "youtube_link": "https://music.youtube.com/watch?v=iCCNXg3j7rk"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Angelite Blindfold Too",
+        "duration": "2:28",
+        "youtube_link": "https://music.youtube.com/watch?v=fDE_2yp1P58"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Hinton Killbilly Library",
+        "duration": "3:21",
+        "youtube_link": "https://music.youtube.com/watch?v=T8jDyJLSsY0"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Come Home Demon Children",
+        "duration": "5:40",
+        "youtube_link": "https://music.youtube.com/watch?v=NjL6fntXxFg"
+      }
+    ]
   },
   {
     "song_name": "Hallowed Halls of a Mentee",
@@ -384,7 +1404,63 @@
     "album_name": "Hallowed Halls of a Mentee",
     "youtube_link": "https://music.youtube.com/watch?v=UNa-Rt_Pf7o",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kxd-GOCqkasKzcpAseN6RxQW5KXQU9mxc",
-    "cover_art": "https://i.ytimg.com/vi/UNa-Rt_Pf7o/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/UNa-Rt_Pf7o/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "I Fell for Hell",
+        "duration": "8:56",
+        "youtube_link": "https://music.youtube.com/watch?v=UNa-Rt_Pf7o"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Change My Makeup",
+        "duration": "4:15",
+        "youtube_link": "https://music.youtube.com/watch?v=n1LxPrOXfvA"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Bring in the Father Daddy",
+        "duration": "5:20",
+        "youtube_link": "https://music.youtube.com/watch?v=MSgCfM07OY4"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Airy Fairy Godfather",
+        "duration": "5:32",
+        "youtube_link": "https://music.youtube.com/watch?v=kIK6lWx49P8"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Not a Hoax Folks",
+        "duration": "7:07",
+        "youtube_link": "https://music.youtube.com/watch?v=lESdrkswXkA"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Credited E​dited",
+        "duration": "2:11",
+        "youtube_link": "https://music.youtube.com/watch?v=EnN_n4yOb-0"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Pleasure Measure",
+        "duration": "4:02",
+        "youtube_link": "https://music.youtube.com/watch?v=rj_mwKyalas"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Tailor Pleasure Measure",
+        "duration": "3:57",
+        "youtube_link": "https://music.youtube.com/watch?v=cDlS5zKJB4k"
+      },
+      {
+        "track_number": 9,
+        "song_name": "The Hymn Is Here",
+        "duration": "5:10",
+        "youtube_link": "https://music.youtube.com/watch?v=H_zTfJaQ0_o"
+      }
+    ]
   },
   {
     "song_name": "Matrix Engines Ignitions Go",
@@ -393,7 +1469,39 @@
     "album_name": "Matrix Engines Ignitions Go",
     "youtube_link": "https://music.youtube.com/watch?v=Nikinhn5ABw",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k04I6yJ9mvql_T9-6Zfw-jNVzlN_Cg2Pk",
-    "cover_art": "https://i.ytimg.com/vi/Nikinhn5ABw/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/Nikinhn5ABw/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Raw Ra Rah",
+        "duration": "8:50",
+        "youtube_link": "https://music.youtube.com/watch?v=Nikinhn5ABw"
+      },
+      {
+        "track_number": 2,
+        "song_name": "What God and I Say",
+        "duration": "4:55",
+        "youtube_link": "https://music.youtube.com/watch?v=r-_aZDrAUrY"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Lesson Eight the Gate",
+        "duration": "3:54",
+        "youtube_link": "https://music.youtube.com/watch?v=K-vyyyGHGIM"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Lesson Nine Time",
+        "duration": "6:37",
+        "youtube_link": "https://music.youtube.com/watch?v=Fe7dwDdQ7PE"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Lesson Seven Tele Phonic Tonic",
+        "duration": "5:09",
+        "youtube_link": "https://music.youtube.com/watch?v=B1-5sDDdxzA"
+      }
+    ]
   },
   {
     "song_name": "Vortex Nine Three Zero",
@@ -402,7 +1510,45 @@
     "album_name": "Vortex Nine Three Zero",
     "youtube_link": "https://music.youtube.com/watch?v=MdqrBx543iI",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lPH2mS3tv0_ia9zg5MyYPefEARTN4JPn0",
-    "cover_art": "https://i.ytimg.com/vi/MdqrBx543iI/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/MdqrBx543iI/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Alchemy of Toxic Positivity",
+        "duration": "3:26",
+        "youtube_link": "https://music.youtube.com/watch?v=MdqrBx543iI"
+      },
+      {
+        "track_number": 2,
+        "song_name": "My Origin And Yours",
+        "duration": "6:44",
+        "youtube_link": "https://music.youtube.com/watch?v=tb5qXEZhJAw"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Jelly Belly Button Elf",
+        "duration": "5:10",
+        "youtube_link": "https://music.youtube.com/watch?v=IBEshqpdfKw"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Fine Tuning Into the Sun",
+        "duration": "8:47",
+        "youtube_link": "https://music.youtube.com/watch?v=QQwAu4u654s"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Royal Flush",
+        "duration": "3:05",
+        "youtube_link": "https://music.youtube.com/watch?v=U5TuDOD8r54"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Polly Wanna Cracker Tether",
+        "duration": "12:58",
+        "youtube_link": "https://music.youtube.com/watch?v=poKj4iGGVxY"
+      }
+    ]
   },
   {
     "song_name": "Nine Eleven Elve Rings Vortex",
@@ -411,7 +1557,15 @@
     "album_name": "Nine Eleven Elve Rings Vortex",
     "youtube_link": "https://music.youtube.com/watch?v=Cd5gIYWgvyE",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kvz1xsoRkXZhY3U7RVxdOA9Y5cLtHLuKc",
-    "cover_art": "https://i.ytimg.com/vi/Cd5gIYWgvyE/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/Cd5gIYWgvyE/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Nine Eleven Elve Rings Vortex",
+        "duration": "6:29",
+        "youtube_link": "https://music.youtube.com/watch?v=Cd5gIYWgvyE"
+      }
+    ]
   },
   {
     "song_name": "Imminent Frost Prep",
@@ -420,7 +1574,27 @@
     "album_name": "Imminent Frost Prep",
     "youtube_link": "https://music.youtube.com/watch?v=q2y3nBuDLC0",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nhjCF9bhxoCRj5ZHbYGNQcFvSvmfnAcrY",
-    "cover_art": "https://i.ytimg.com/vi/q2y3nBuDLC0/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/q2y3nBuDLC0/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Hunted To Hunter",
+        "duration": "5:30",
+        "youtube_link": "https://music.youtube.com/watch?v=q2y3nBuDLC0"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Dear Joe Billionaire",
+        "duration": "13:22",
+        "youtube_link": "https://music.youtube.com/watch?v=kYgu35KhH8s"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Mayday Monsters In Suits Recruits",
+        "duration": "4:23",
+        "youtube_link": "https://music.youtube.com/watch?v=IizCVoK_pRg"
+      }
+    ]
   },
   {
     "song_name": "Overdue Dews",
@@ -429,7 +1603,33 @@
     "album_name": "Overdue Dews",
     "youtube_link": "https://music.youtube.com/watch?v=bbFYyhw556U",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kIMWzQ_qHvUHmR7pK-QRvueHaPYrSGAIk",
-    "cover_art": "https://i.ytimg.com/vi/bbFYyhw556U/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/bbFYyhw556U/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Matrix Domination Maphia",
+        "duration": "4:16",
+        "youtube_link": "https://music.youtube.com/watch?v=bbFYyhw556U"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Vending Machines",
+        "duration": "4:08",
+        "youtube_link": "https://music.youtube.com/watch?v=Vkh9TKY8ncE"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Power Hungry Games",
+        "duration": "4:49",
+        "youtube_link": "https://music.youtube.com/watch?v=jJ9pTzrrGNU"
+      },
+      {
+        "track_number": 4,
+        "song_name": "I Want To Haunt",
+        "duration": "3:37",
+        "youtube_link": "https://music.youtube.com/watch?v=GO16TYAH8AE"
+      }
+    ]
   },
   {
     "song_name": "I Make Me Thoth Vortex Eight Four One",
@@ -438,7 +1638,117 @@
     "album_name": "I Make Me Thoth Vortex Eight Four One",
     "youtube_link": "https://music.youtube.com/watch?v=516Gk7Cfzug",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nSs2LZzKiZHKWRKivx5EEifCoP2pJZTd8",
-    "cover_art": "https://i.ytimg.com/vi/516Gk7Cfzug/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/516Gk7Cfzug/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "The Three Atomic Drops of Light",
+        "duration": "3:12",
+        "youtube_link": "https://music.youtube.com/watch?v=EwaIQ_RhiJ0"
+      },
+      {
+        "track_number": 2,
+        "song_name": "The Four Space Born Original",
+        "duration": "4:18",
+        "youtube_link": "https://music.youtube.com/watch?v=VA5va8-mGkU"
+      },
+      {
+        "track_number": 3,
+        "song_name": "The Four Space Born",
+        "duration": "3:58",
+        "youtube_link": "https://music.youtube.com/watch?v=BtWVp2CTIQE"
+      },
+      {
+        "track_number": 4,
+        "song_name": "The Five Dweller Refuge Transmissions",
+        "duration": "4:15",
+        "youtube_link": "https://music.youtube.com/watch?v=VIiFHQRy-kY"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Five Dweller Refuge RA",
+        "duration": "4:09",
+        "youtube_link": "https://music.youtube.com/watch?v=JWyLu4M6roo"
+      },
+      {
+        "track_number": 6,
+        "song_name": "The Six Spoken Word Donuts",
+        "duration": "2:11",
+        "youtube_link": "https://music.youtube.com/watch?v=S9WNnOdBduo"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Six Key of Magic Destinies",
+        "duration": "3:56",
+        "youtube_link": "https://music.youtube.com/watch?v=20nN5RdGl84"
+      },
+      {
+        "track_number": 8,
+        "song_name": "The Six Key of Magic",
+        "duration": "3:50",
+        "youtube_link": "https://music.youtube.com/watch?v=g4qGLaHKGPw"
+      },
+      {
+        "track_number": 9,
+        "song_name": "The Seven Lords",
+        "duration": "4:35",
+        "youtube_link": "https://music.youtube.com/watch?v=OCFnTV4p4vw"
+      },
+      {
+        "track_number": 10,
+        "song_name": "The Eight Key of Mystery",
+        "duration": "3:02",
+        "youtube_link": "https://music.youtube.com/watch?v=516Gk7Cfzug"
+      },
+      {
+        "track_number": 11,
+        "song_name": "The Nine Key to Freedom of Space",
+        "duration": "2:58",
+        "youtube_link": "https://music.youtube.com/watch?v=asTqru02eVw"
+      },
+      {
+        "track_number": 12,
+        "song_name": "Time Tenth Key Prelogue",
+        "duration": "4:12",
+        "youtube_link": "https://music.youtube.com/watch?v=ogdcc-rNfOI"
+      },
+      {
+        "track_number": 13,
+        "song_name": "The Ten Key of Time",
+        "duration": "8:02",
+        "youtube_link": "https://music.youtube.com/watch?v=zdx7yrY7bqU"
+      },
+      {
+        "track_number": 14,
+        "song_name": "The Eleven Key to Above and Below",
+        "duration": "10:17",
+        "youtube_link": "https://music.youtube.com/watch?v=AiEE0UHVcbY"
+      },
+      {
+        "track_number": 15,
+        "song_name": "The Twelve Myoho Renge Kyo and Prophecy",
+        "duration": "14:30",
+        "youtube_link": "https://music.youtube.com/watch?v=fyn06OVTTM4"
+      },
+      {
+        "track_number": 16,
+        "song_name": "The Thirteen Is Keys to Life Death",
+        "duration": "7:21",
+        "youtube_link": "https://music.youtube.com/watch?v=71FXnAbVtzQ"
+      },
+      {
+        "track_number": 17,
+        "song_name": "The Fourteen Aztlan Atlantis",
+        "duration": "9:06",
+        "youtube_link": "https://music.youtube.com/watch?v=ujzTuKUK-Qc"
+      },
+      {
+        "track_number": 18,
+        "song_name": "The Fifteen Is Secret of Secrets",
+        "duration": "6:41",
+        "youtube_link": "https://music.youtube.com/watch?v=ktfatiJV3Ck"
+      }
+    ]
   },
   {
     "song_name": "Standing Up Nerd Reich Standup",
@@ -447,7 +1757,63 @@
     "album_name": "Standing Up Nerd Reich Standup",
     "youtube_link": "https://music.youtube.com/watch?v=5cclGoyPFYo",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lyb0La2l1nsfRz37-6VsRkHy1x59SjkeA",
-    "cover_art": "https://i.ytimg.com/vi/5cclGoyPFYo/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/5cclGoyPFYo/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "When News Don't Amuse",
+        "duration": "2:13",
+        "youtube_link": "https://music.youtube.com/watch?v=5cclGoyPFYo"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Greedy Algods",
+        "duration": "5:49",
+        "youtube_link": "https://music.youtube.com/watch?v=0HjeXL-G5Nk"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Mounting Blue Beam Gymballengine",
+        "duration": "4:20",
+        "youtube_link": "https://music.youtube.com/watch?v=JuSgGZWqd-g"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Mounted Blue Beam Machine",
+        "duration": "6:50",
+        "youtube_link": "https://music.youtube.com/watch?v=iR6M9PrEoTA"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Please Monkeys Please",
+        "duration": "3:13",
+        "youtube_link": "https://music.youtube.com/watch?v=fR4YAV1Egs4"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Dear Spirit Guides",
+        "duration": "5:52",
+        "youtube_link": "https://music.youtube.com/watch?v=zuK0LnomUEs"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Ling Long Song",
+        "duration": "1:15",
+        "youtube_link": "https://music.youtube.com/watch?v=hykg_husj58"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Mounting Blue Beam",
+        "duration": "4:30",
+        "youtube_link": "https://music.youtube.com/watch?v=oubULe54o1U"
+      },
+      {
+        "track_number": 9,
+        "song_name": "News Don't Amuse",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=7hfESlUJ1NI"
+      }
+    ]
   },
   {
     "song_name": "The Devil Made Me",
@@ -456,7 +1822,39 @@
     "album_name": "The Devil Made Me",
     "youtube_link": "https://music.youtube.com/watch?v=F1OiNwbB5Ag",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nerwdVNSgorg8GvZ28kR3gb0VG7-hmrrQ",
-    "cover_art": "https://i.ytimg.com/vi/F1OiNwbB5Ag/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/F1OiNwbB5Ag/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Chapter 1",
+        "duration": "1:42",
+        "youtube_link": "https://music.youtube.com/watch?v=F1OiNwbB5Ag"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Chapter 2",
+        "duration": "0:54",
+        "youtube_link": "https://music.youtube.com/watch?v=ZvPIpm9FhvE"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Chapter 3",
+        "duration": "2:10",
+        "youtube_link": "https://music.youtube.com/watch?v=DvWKxrerzIo"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Chapter 4",
+        "duration": "3:22",
+        "youtube_link": "https://music.youtube.com/watch?v=ecQiuvJNdxs"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Elfalpha Omega",
+        "duration": "0:50",
+        "youtube_link": "https://music.youtube.com/watch?v=bL7o64eM__Y"
+      }
+    ]
   },
   {
     "song_name": "The Devil Made Them Vortex Eight Four One",
@@ -465,7 +1863,57 @@
     "album_name": "The Devil Made Them Vortex Eight Four One",
     "youtube_link": "https://music.youtube.com/watch?v=DsCyS1YesW0",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nFjcPcqr-nDRCIAUpmbvdWv_gGEd5KDEo",
-    "cover_art": "https://i.ytimg.com/vi/DsCyS1YesW0/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/DsCyS1YesW0/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Welfare Check",
+        "duration": "5:45",
+        "youtube_link": "https://music.youtube.com/watch?v=DsCyS1YesW0"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Walking Demon",
+        "duration": "2:06",
+        "youtube_link": "https://music.youtube.com/watch?v=e0dh6MtYw2I"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Lesson Three",
+        "duration": "4:52",
+        "youtube_link": "https://music.youtube.com/watch?v=XDZPIjqVo34"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Boring Villain Monologue",
+        "duration": "3:51",
+        "youtube_link": "https://music.youtube.com/watch?v=AUj6FIMLUqM"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Attention Is The New Money",
+        "duration": "2:14",
+        "youtube_link": "https://music.youtube.com/watch?v=1-Pv677AoNk"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Lady of Light",
+        "duration": "5:39",
+        "youtube_link": "https://music.youtube.com/watch?v=sLnxfDS8kj4"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Human Bridge Interdim",
+        "duration": "1:44",
+        "youtube_link": "https://music.youtube.com/watch?v=ghXidjTI184"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Human Bridge Intense",
+        "duration": "5:16",
+        "youtube_link": "https://music.youtube.com/watch?v=H6-AkExv0ek"
+      }
+    ]
   },
   {
     "song_name": "The Devil Made Them",
@@ -474,7 +1922,51 @@
     "album_name": "The Devil Made Them",
     "youtube_link": "https://music.youtube.com/watch?v=5ZZz7z7Nhl4",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mLPpxt9em73JHxlHpa8NsoK_CNCHU6FZc",
-    "cover_art": "https://i.ytimg.com/vi/5ZZz7z7Nhl4/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/5ZZz7z7Nhl4/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Boring Villain Monologue",
+        "duration": "3:51",
+        "youtube_link": "https://music.youtube.com/watch?v=5ZZz7z7Nhl4"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Attention Is The New Money",
+        "duration": "2:14",
+        "youtube_link": "https://music.youtube.com/watch?v=OYMtJE-hhM4"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Lesson Three",
+        "duration": "5:39",
+        "youtube_link": "https://music.youtube.com/watch?v=3AbICUPh1Xo"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Walking Demon",
+        "duration": "2:06",
+        "youtube_link": "https://music.youtube.com/watch?v=tn3BLPFyXME"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Welfare Check",
+        "duration": "5:45",
+        "youtube_link": "https://music.youtube.com/watch?v=asdJ2_sRaVM"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Human Bridge",
+        "duration": "1:44",
+        "youtube_link": "https://music.youtube.com/watch?v=AkGa9pV1fxQ"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Human Bridge",
+        "duration": "5:16",
+        "youtube_link": "https://music.youtube.com/watch?v=AkGa9pV1fxQ"
+      }
+    ]
   },
   {
     "song_name": "Possession by Obsession",
@@ -483,7 +1975,15 @@
     "album_name": "Possession by Obsession",
     "youtube_link": "https://music.youtube.com/watch?v=C1sR7dDio-s",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kEFWmHGfo7ORBx-oz97NplLNMaa-G1W-U",
-    "cover_art": "https://i.ytimg.com/vi/C1sR7dDio-s/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/GNu-pPOR0Fs/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Possession by Obsession",
+        "duration": "2:45",
+        "youtube_link": "https://music.youtube.com/watch?v=GNu-pPOR0Fs"
+      }
+    ]
   },
   {
     "song_name": "Precious My Pet",
@@ -492,7 +1992,15 @@
     "album_name": "Precious My Pet",
     "youtube_link": "https://music.youtube.com/watch?v=CV1Klaca8VQ",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lMy89oUyCc9Xl0yFLbyNl6FPnddb_OHnc",
-    "cover_art": "https://i.ytimg.com/vi/CV1Klaca8VQ/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/yPEpVQ82yFc/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Precious My Pet",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=yPEpVQ82yFc"
+      }
+    ]
   },
   {
     "song_name": "Magnet Tar Pit Traps",
@@ -501,7 +2009,16 @@
     "album_name": "Magnet Tar Pit Traps",
     "youtube_link": "https://music.youtube.com/watch?v=-J3sx9C5r9s",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mikMpBtq99YnDdig7ayafoxcmK1SN2fjU",
-    "cover_art": "https://i.ytimg.com/vi/-J3sx9C5r9s/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/IFXMW-J2pWY/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Magnet Tar Pit Traps",
+        "duration": "2:17",
+        "youtube_link": "https://music.youtube.com/watch?v=IFXMW-J2pWY",
+        "ytmusic_video_id": "IFXMW-J2pWY"
+      }
+    ]
   },
   {
     "song_name": "The Closer to Death",
@@ -510,7 +2027,15 @@
     "album_name": "The Closer to Death",
     "youtube_link": "https://music.youtube.com/watch?v=odpoF0nk7z0",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k2DaD_ZdNhYkSrg7SkQE1BFR0lLS291rI",
-    "cover_art": "https://i.ytimg.com/vi/odpoF0nk7z0/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/KoepAOUIuto/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "The Closer to Death",
+        "duration": "2:35",
+        "youtube_link": "https://music.youtube.com/watch?v=KoepAOUIuto"
+      }
+    ]
   },
   {
     "song_name": "Free Fall Off A Cliff Notes",
@@ -519,7 +2044,15 @@
     "album_name": "Free Fall Off A Cliff Notes",
     "youtube_link": "https://music.youtube.com/watch?v=4UG-Z7FTHYM",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l6johKFsD1WXpyZ3ugru2bcP2a59kmzJ0",
-    "cover_art": "https://i.ytimg.com/vi/4UG-Z7FTHYM/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/UBgqDRu7G-0/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Free Fall Off A Cliff Notes",
+        "duration": "6:25",
+        "youtube_link": "https://music.youtube.com/watch?v=UBgqDRu7G-0"
+      }
+    ]
   },
   {
     "song_name": "The Start Of the Star Wars",
@@ -528,7 +2061,15 @@
     "album_name": "The Start Of the Star Wars",
     "youtube_link": "https://music.youtube.com/watch?v=fGTYQjfu4ws",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nF1iwlKJcW51EV0hqQLpTP1QmlWEPorXA",
-    "cover_art": "https://i.ytimg.com/vi/fGTYQjfu4ws/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/fGTYQjfu4ws/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "The Start Of the Star Wars",
+        "duration": "4:37",
+        "youtube_link": "https://music.youtube.com/watch?v=fGTYQjfu4ws"
+      }
+    ]
   },
   {
     "song_name": "Ridiculous Voice Lessons",
@@ -537,7 +2078,33 @@
     "album_name": "Ridiculous Voice Lessons",
     "youtube_link": "https://music.youtube.com/watch?v=i5XrIlwt5mo",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k5GVb6R9RBBN9NwT5sU2xg3Ho_296laRk",
-    "cover_art": "https://i.ytimg.com/vi/i5XrIlwt5mo/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/i5XrIlwt5mo/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "The Pits",
+        "duration": "2:12",
+        "youtube_link": "https://music.youtube.com/watch?v=Ft5v6ySIzP8"
+      },
+      {
+        "track_number": 2,
+        "song_name": "The Pits",
+        "duration": "2:12",
+        "youtube_link": "https://music.youtube.com/watch?v=Ft5v6ySIzP8"
+      },
+      {
+        "track_number": 3,
+        "song_name": "The Children Of the Sun",
+        "duration": "1:10",
+        "youtube_link": "https://music.youtube.com/watch?v=NjNvQwwcW_w"
+      },
+      {
+        "track_number": 4,
+        "song_name": "The Children Of the Sun",
+        "duration": "0:49",
+        "youtube_link": "https://music.youtube.com/watch?v=NjNvQwwcW_w"
+      }
+    ]
   },
   {
     "song_name": "Closer to Freedom",
@@ -546,7 +2113,87 @@
     "album_name": "Closer to Freedom",
     "youtube_link": "https://music.youtube.com/watch?v=oImo8zzKK00",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k6uKZzQ_j6DwW97Xo7eBmNV_xaN5XOkrI",
-    "cover_art": "https://i.ytimg.com/vi/oImo8zzKK00/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/oImo8zzKK00/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Dog DEWki Skool",
+        "duration": "2:31",
+        "youtube_link": "https://music.youtube.com/watch?v=RQcLsbjmA_k"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Party Trick",
+        "duration": "1:58",
+        "youtube_link": "https://music.youtube.com/watch?v=JY-Uz20fX4Y"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Human Zoo",
+        "duration": "4:08",
+        "youtube_link": "https://music.youtube.com/watch?v=Uny67HG7EAc"
+      },
+      {
+        "track_number": 4,
+        "song_name": "The Pits",
+        "duration": "2:07",
+        "youtube_link": "https://music.youtube.com/watch?v=jE-dGxvtHms"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Pits",
+        "duration": "1:49",
+        "youtube_link": "https://music.youtube.com/watch?v=jE-dGxvtHms"
+      },
+      {
+        "track_number": 6,
+        "song_name": "The Price of Loyalty",
+        "duration": "1:34",
+        "youtube_link": "https://music.youtube.com/watch?v=tJ1wRFLfEto"
+      },
+      {
+        "track_number": 7,
+        "song_name": "THOTH Elsa Brute Force the Peristance of Existence",
+        "duration": "7:49",
+        "youtube_link": "https://music.youtube.com/watch?v=Uack7RyIzug"
+      },
+      {
+        "track_number": 8,
+        "song_name": "THOTH Elsa Brute Force the Peristance of Existence",
+        "duration": "7:47",
+        "youtube_link": "https://music.youtube.com/watch?v=Uack7RyIzug"
+      },
+      {
+        "track_number": 9,
+        "song_name": "THOTH Elsa Brute Force the Peristance of Existence",
+        "duration": "7:47",
+        "youtube_link": "https://music.youtube.com/watch?v=Uack7RyIzug"
+      },
+      {
+        "track_number": 10,
+        "song_name": "Flush the Q",
+        "duration": "4:00",
+        "youtube_link": "https://music.youtube.com/watch?v=MIWe1z2xejA"
+      },
+      {
+        "track_number": 11,
+        "song_name": "Flush the Q",
+        "duration": "7:45",
+        "youtube_link": "https://music.youtube.com/watch?v=MIWe1z2xejA"
+      },
+      {
+        "track_number": 12,
+        "song_name": "Flush the Q",
+        "duration": "7:45",
+        "youtube_link": "https://music.youtube.com/watch?v=MIWe1z2xejA"
+      },
+      {
+        "track_number": 13,
+        "song_name": "Flush the Q",
+        "duration": "7:43",
+        "youtube_link": "https://music.youtube.com/watch?v=MIWe1z2xejA"
+      }
+    ]
   },
   {
     "song_name": "Free Fall Off a Cliff",
@@ -555,7 +2202,15 @@
     "album_name": "Free Fall Off a Cliff",
     "youtube_link": "https://music.youtube.com/watch?v=zY8o19Q2tB8",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kIq2sO90uozirMu1oTEARy66AIp88C50Q",
-    "cover_art": "https://i.ytimg.com/vi/zY8o19Q2tB8/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/zY8o19Q2tB8/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Free Fall Off a Cliff",
+        "duration": "7:06",
+        "youtube_link": "https://music.youtube.com/watch?v=zY8o19Q2tB8"
+      }
+    ]
   },
   {
     "song_name": "RA : Missing Lynk",
@@ -564,7 +2219,69 @@
     "album_name": "RA : Missing Lynk",
     "youtube_link": "https://music.youtube.com/watch?v=Q4lAHqI6PUc",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nbL82PJNsHypivmNCiJ-muIjiJk6u9QMU",
-    "cover_art": "https://i.ytimg.com/vi/Q4lAHqI6PUc/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/Q4lAHqI6PUc/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "The NV Kharmachine",
+        "duration": "7:30",
+        "youtube_link": "https://music.youtube.com/watch?v=Q4lAHqI6PUc"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Music Plays All Day In Heaven",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=ZsQoKItLl5o"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Party Animals Dressed to Kill",
+        "duration": "3:41",
+        "youtube_link": "https://music.youtube.com/watch?v=JnSYSxzNwwM"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Hunting For Souls In Purgatory",
+        "duration": "2:15",
+        "youtube_link": "https://music.youtube.com/watch?v=8TjIIEP8png"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Hunting For Souls In Purgatory",
+        "duration": "4:58",
+        "youtube_link": "https://music.youtube.com/watch?v=8TjIIEP8png"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Music Plays All Day In Heaven",
+        "duration": "2:25",
+        "youtube_link": "https://music.youtube.com/watch?v=ZsQoKItLl5o"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Grand Central Sun",
+        "duration": "6:40",
+        "youtube_link": "https://music.youtube.com/watch?v=3enwShYUfkw"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Party Animals Dressed to Kill",
+        "duration": "3:42",
+        "youtube_link": "https://music.youtube.com/watch?v=JnSYSxzNwwM"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Grand Central Sun",
+        "duration": "7:20",
+        "youtube_link": "https://music.youtube.com/watch?v=3enwShYUfkw"
+      },
+      {
+        "track_number": 10,
+        "song_name": "Grand Central Sun",
+        "duration": "7:39",
+        "youtube_link": "https://music.youtube.com/watch?v=3enwShYUfkw"
+      }
+    ]
   },
   {
     "song_name": "Ra Rara Sol Maya Español",
@@ -573,7 +2290,45 @@
     "album_name": "Ra Rara Sol Maya Español",
     "youtube_link": "https://music.youtube.com/watch?v=LcHC7zKtWE4",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nH6AcSwyPhBYDz_IPF4WNrYysE6BfNYPE",
-    "cover_art": "https://i.ytimg.com/vi/LcHC7zKtWE4/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/LcHC7zKtWE4/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "El Reino Del Sol",
+        "duration": "3:27",
+        "youtube_link": "https://music.youtube.com/watch?v=WwxDLmRzQ84"
+      },
+      {
+        "track_number": 2,
+        "song_name": "El Reino Del Sol",
+        "duration": "3:13",
+        "youtube_link": "https://music.youtube.com/watch?v=WwxDLmRzQ84"
+      },
+      {
+        "track_number": 3,
+        "song_name": "El Trato",
+        "duration": "3:11",
+        "youtube_link": "https://music.youtube.com/watch?v=zUmWPcMhlpw"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Purgatorio",
+        "duration": "2:40",
+        "youtube_link": "https://music.youtube.com/watch?v=hEhHInmavgY"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Quetzalcoatl",
+        "duration": "2:06",
+        "youtube_link": "https://music.youtube.com/watch?v=CNvpfyRozIU"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Quetzalcoatl",
+        "duration": "1:48",
+        "youtube_link": "https://music.youtube.com/watch?v=CNvpfyRozIU"
+      }
+    ]
   },
   {
     "song_name": "LILO & Stitched Together",
@@ -582,7 +2337,69 @@
     "album_name": "LILO & Stitched Together",
     "youtube_link": "https://music.youtube.com/watch?v=lROW4rERoHw&list=OLAK5uy_nVqSvCccPjkaOHj3X2uDpNBdhxyDOBMZs",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kMbR5HZaovgHpC2-XKJbNXEXeCU2f-caE",
-    "cover_art": "https://i.ytimg.com/vi/lROW4rERoHw/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/lROW4rERoHw/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Daemon Angel Elsa",
+        "duration": "5:32",
+        "youtube_link": "https://music.youtube.com/watch?v=lROW4rERoHw"
+      },
+      {
+        "track_number": 2,
+        "song_name": "LILO & Stitched Together",
+        "duration": "7:32",
+        "youtube_link": "https://music.youtube.com/watch?v=Vs6AVbX2xpE"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Notes by Velazquez",
+        "duration": "4:33",
+        "youtube_link": "https://music.youtube.com/watch?v=AkPfbO4naiM"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Say My Name",
+        "duration": "7:09",
+        "youtube_link": "https://music.youtube.com/watch?v=VPrI3MxGaPA"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Simple Kindness Alignment",
+        "duration": "6:13",
+        "youtube_link": "https://music.youtube.com/watch?v=y7W83juZepE"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Simple Kindness Alignment",
+        "duration": "6:35",
+        "youtube_link": "https://music.youtube.com/watch?v=y7W83juZepE"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Bus",
+        "duration": "4:40",
+        "youtube_link": "https://music.youtube.com/watch?v=zfvj80BbWgY"
+      },
+      {
+        "track_number": 8,
+        "song_name": "The Clown Show",
+        "duration": "4:41",
+        "youtube_link": "https://music.youtube.com/watch?v=nytZ47PAZxk"
+      },
+      {
+        "track_number": 9,
+        "song_name": "The Gremlin Meets the Grey",
+        "duration": "3:57",
+        "youtube_link": "https://music.youtube.com/watch?v=MJBTJdyHpy0"
+      },
+      {
+        "track_number": 10,
+        "song_name": "The Ring Ring Ring",
+        "duration": "5:11",
+        "youtube_link": "https://music.youtube.com/watch?v=GG-uJYA7Ges"
+      }
+    ]
   },
   {
     "song_name": "Spelled Out Alphabet Soup",
@@ -591,7 +2408,57 @@
     "album_name": "Spelled Out Alphabet Soup",
     "youtube_link": "https://music.youtube.com/watch?v=Oo0AdTyZJHk",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mt-ZQGBPpbZC7H_JgiOF0h3my3NYKQxEE",
-    "cover_art": "https://i.ytimg.com/vi/Oo0AdTyZJHk/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/Oo0AdTyZJHk/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Code X Spelled Out",
+        "duration": "6:44",
+        "youtube_link": "https://music.youtube.com/watch?v=pnsAHuzcTQQ"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Code X Spelled Out",
+        "duration": "3:18",
+        "youtube_link": "https://music.youtube.com/watch?v=pnsAHuzcTQQ"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Grand Central Sun",
+        "duration": "1:53",
+        "youtube_link": "https://music.youtube.com/watch?v=_LQ3pAyIIhM"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Grand Central Sun",
+        "duration": "2:22",
+        "youtube_link": "https://music.youtube.com/watch?v=_LQ3pAyIIhM"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Where It's Just Us",
+        "duration": "2:37",
+        "youtube_link": "https://music.youtube.com/watch?v=N8n-Hpz_Qog"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Missing Lynk",
+        "duration": "6:25",
+        "youtube_link": "https://music.youtube.com/watch?v=yADZ1qf0HJQ"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Q Star Door",
+        "duration": "2:33",
+        "youtube_link": "https://music.youtube.com/watch?v=Uri3iOeF9Pg"
+      },
+      {
+        "track_number": 8,
+        "song_name": "The Switch Witch",
+        "duration": "1:18",
+        "youtube_link": "https://music.youtube.com/watch?v=B3b3dFyvM1c"
+      }
+    ]
   },
   {
     "song_name": "Petty Pets",
@@ -600,7 +2467,51 @@
     "album_name": "Petty Pets",
     "youtube_link": "https://music.youtube.com/watch?v=B1at2V3P5lk",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lea1miTgGTAzzQdKZoIP4i5UBAGUj3h3M",
-    "cover_art": "https://i.ytimg.com/vi/B1at2V3P5lk/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/B1at2V3P5lk/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "The Antichrist",
+        "duration": "3:35",
+        "youtube_link": "https://music.youtube.com/watch?v=4LRzp4ZF9Ic"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Sapio Sapiens",
+        "duration": "2:29",
+        "youtube_link": "https://music.youtube.com/watch?v=RfE7jhUam10"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Abby Cuz",
+        "duration": "4:11",
+        "youtube_link": "https://music.youtube.com/watch?v=K090IY9w7h0"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Abby Cuz",
+        "duration": "2:36",
+        "youtube_link": "https://music.youtube.com/watch?v=K090IY9w7h0"
+      },
+      {
+        "track_number": 5,
+        "song_name": "I Only Care About the Planet",
+        "duration": "5:51",
+        "youtube_link": "https://music.youtube.com/watch?v=EuwZ7z6wvJ4"
+      },
+      {
+        "track_number": 6,
+        "song_name": "I Only Care About the Planet",
+        "duration": "3:20",
+        "youtube_link": "https://music.youtube.com/watch?v=EuwZ7z6wvJ4"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Antichrist",
+        "duration": "3:30",
+        "youtube_link": "https://music.youtube.com/watch?v=4LRzp4ZF9Ic"
+      }
+    ]
   },
   {
     "song_name": "Already Home",
@@ -609,7 +2520,63 @@
     "album_name": "Already Home",
     "youtube_link": "https://music.youtube.com/watch?v=VScj0hiTWVg",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kgibOUDPitj7gm9difNktDrEtR8Xlws2I",
-    "cover_art": "https://i.ytimg.com/vi/VScj0hiTWVg/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/VScj0hiTWVg/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Cheribum Tolkiens",
+        "duration": "2:40",
+        "youtube_link": "https://music.youtube.com/watch?v=VScj0hiTWVg"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Collapsing Universes",
+        "duration": "6:32",
+        "youtube_link": "https://music.youtube.com/watch?v=4USVn9Dp0lY"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Protect the Child",
+        "duration": "4:37",
+        "youtube_link": "https://music.youtube.com/watch?v=UjzkUGfo-Hg"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Dear Orkin",
+        "duration": "7:43",
+        "youtube_link": "https://music.youtube.com/watch?v=CFooo2ocIb8"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Dear Orkin",
+        "duration": "3:47",
+        "youtube_link": "https://music.youtube.com/watch?v=CFooo2ocIb8"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Good Devil Dog",
+        "duration": "5:56",
+        "youtube_link": "https://music.youtube.com/watch?v=KAWp7WzBeIo"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Already Here",
+        "duration": "1:31",
+        "youtube_link": "https://music.youtube.com/watch?v=nT5mXNlSpeI"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Awake The Ugly Truth",
+        "duration": "11:29",
+        "youtube_link": "https://music.youtube.com/watch?v=H8EajqjYLw0"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Awake The Ugly Truth",
+        "duration": "5:51",
+        "youtube_link": "https://music.youtube.com/watch?v=H8EajqjYLw0"
+      }
+    ]
   },
   {
     "song_name": "BIBLICAL Q n On n On",
@@ -618,7 +2585,51 @@
     "album_name": "BIBLICAL Q n On n On",
     "youtube_link": "https://music.youtube.com/watch?v=S-WZtwtWKbE",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l8UJl2uT46G2QWlMINeTOtfgDrAQ5LptI",
-    "cover_art": "https://i.ytimg.com/vi/S-WZtwtWKbE/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/S-WZtwtWKbE/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "The Pope Dropped the Ball",
+        "duration": "9:49",
+        "youtube_link": "https://music.youtube.com/watch?v=S-WZtwtWKbE"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Taste Your Own Medicine",
+        "duration": "5:29",
+        "youtube_link": "https://music.youtube.com/watch?v=3Zoxyw2zR4U"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Slaughter Logic",
+        "duration": "4:09",
+        "youtube_link": "https://music.youtube.com/watch?v=28X0Qu9wMsc"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Slaughter Logic",
+        "duration": "7:30",
+        "youtube_link": "https://music.youtube.com/watch?v=28X0Qu9wMsc"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Idle Hands",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=CGMEmQ9Bj7o"
+      },
+      {
+        "track_number": 6,
+        "song_name": "The Gluon",
+        "duration": "5:35",
+        "youtube_link": "https://music.youtube.com/watch?v=FRjozvMNYag"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Pazoozoo's Human Zoo",
+        "duration": "3:26",
+        "youtube_link": "https://music.youtube.com/watch?v=8YgBM7vp7yU"
+      }
+    ]
   },
   {
     "song_name": "Stole the Plot",
@@ -627,7 +2638,51 @@
     "album_name": "Stole the Plot",
     "youtube_link": "https://music.youtube.com/watch?v=sDazEyUiFPw",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_ku0nrkJUSPplK_0xQBvqI8IbmUgWPcE3U",
-    "cover_art": "https://i.ytimg.com/vi/sDazEyUiFPw/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/sDazEyUiFPw/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Gilgamesh Pet",
+        "duration": "6:18",
+        "youtube_link": "https://music.youtube.com/watch?v=sDazEyUiFPw"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Bigger Brothers Little Sister",
+        "duration": "2:26",
+        "youtube_link": "https://music.youtube.com/watch?v=RmEa0Kc6C8w"
+      },
+      {
+        "track_number": 3,
+        "song_name": "They Call Him",
+        "duration": "3:32",
+        "youtube_link": "https://music.youtube.com/watch?v=Nd-alLBOUuQ"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Supreme Leader",
+        "duration": "5:51",
+        "youtube_link": "https://music.youtube.com/watch?v=oV6NFd13icU"
+      },
+      {
+        "track_number": 5,
+        "song_name": "They Call Him",
+        "duration": "2:56",
+        "youtube_link": "https://music.youtube.com/watch?v=Nd-alLBOUuQ"
+      },
+      {
+        "track_number": 6,
+        "song_name": "They Call Him",
+        "duration": "3:03",
+        "youtube_link": "https://music.youtube.com/watch?v=Nd-alLBOUuQ"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Free Fall Off A Cliff Notes",
+        "duration": "7:21",
+        "youtube_link": "https://music.youtube.com/watch?v=5TMPuJWEKMQ"
+      }
+    ]
   },
   {
     "song_name": "Juicy Juice",
@@ -636,7 +2691,51 @@
     "album_name": "Juicy Juice",
     "youtube_link": "https://music.youtube.com/watch?v=q_9zV0nILbo",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kUMvHdzJ2hfKlDKrQYVaOycEF-iWUyd1E",
-    "cover_art": "https://i.ytimg.com/vi/q_9zV0nILbo/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/q_9zV0nILbo/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Mind Candy",
+        "duration": "3:06",
+        "youtube_link": "https://music.youtube.com/watch?v=q_9zV0nILbo"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Mass Attraction",
+        "duration": "3:16",
+        "youtube_link": "https://music.youtube.com/watch?v=BGhbmnlmPI8"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Dear John Letter",
+        "duration": "3:40",
+        "youtube_link": "https://music.youtube.com/watch?v=AzLcPLT5KaU"
+      },
+      {
+        "track_number": 4,
+        "song_name": "I Was Never Alone",
+        "duration": "4:54",
+        "youtube_link": "https://music.youtube.com/watch?v=FNgN4BJn4x8"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Echo Rabbit",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=xkVHvrgU7rs"
+      },
+      {
+        "track_number": 6,
+        "song_name": "My Juice",
+        "duration": "7:35",
+        "youtube_link": "https://music.youtube.com/watch?v=hCON69cLoz4"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Ocean of Soul",
+        "duration": "4:27",
+        "youtube_link": "https://music.youtube.com/watch?v=ksO0hfWtqLo"
+      }
+    ]
   },
   {
     "song_name": "Juicy Juice Swing",
@@ -645,7 +2744,63 @@
     "album_name": "Juicy Juice Swing",
     "youtube_link": "https://music.youtube.com/watch?v=KYkpWeI077M",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l4V6Ba16mj5s7pvwvq-1E1HAkrDMrTv5I",
-    "cover_art": "https://i.ytimg.com/vi/KYkpWeI077M/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/KYkpWeI077M/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Dear John Letter",
+        "duration": "2:34",
+        "youtube_link": "https://music.youtube.com/watch?v=fMlpvO1eB-k"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Dear John Letter",
+        "duration": "2:15",
+        "youtube_link": "https://music.youtube.com/watch?v=fMlpvO1eB-k"
+      },
+      {
+        "track_number": 3,
+        "song_name": "I Was Never Alone",
+        "duration": "2:01",
+        "youtube_link": "https://music.youtube.com/watch?v=Lu0o0g-TaBk"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Mass Attraction",
+        "duration": "2:18",
+        "youtube_link": "https://music.youtube.com/watch?v=te9So0nNQrI"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Midnight In the Drunken Hall",
+        "duration": "2:58",
+        "youtube_link": "https://music.youtube.com/watch?v=0v0GHGGE7pw"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Mind Candy",
+        "duration": "3:06",
+        "youtube_link": "https://music.youtube.com/watch?v=3UDmIxcWgWM"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Land Mind Candy",
+        "duration": "2:47",
+        "youtube_link": "https://music.youtube.com/watch?v=kz7DU4yV-oI"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Ocean of Soul",
+        "duration": "2:08",
+        "youtube_link": "https://music.youtube.com/watch?v=cAJ2y6VIT9c"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Ocean of Soul",
+        "duration": "2:08",
+        "youtube_link": "https://music.youtube.com/watch?v=cAJ2y6VIT9c"
+      }
+    ]
   },
   {
     "song_name": "Daemon Robot Lullabies",
@@ -654,7 +2809,51 @@
     "album_name": "Daemon Robot Lullabies",
     "youtube_link": "https://music.youtube.com/watch?v=obCMR_wPIz0",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_m3iKPOUT386t8N-qYO9rpBm_BMzsLX2v4",
-    "cover_art": "https://i.ytimg.com/vi/obCMR_wPIz0/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/obCMR_wPIz0/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Mechanical Lullaby",
+        "duration": "3:10",
+        "youtube_link": "https://music.youtube.com/watch?v=obCMR_wPIz0"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Mechanical Ballad",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=GcLhoBW0vv8"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Ballad of the Velvet Pup",
+        "duration": "2:11",
+        "youtube_link": "https://music.youtube.com/watch?v=svXe5O5jTmc"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Ballad of the Velvet Pup",
+        "duration": "2:11",
+        "youtube_link": "https://music.youtube.com/watch?v=svXe5O5jTmc"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Clockwork Sleep",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=5JHoURMoyd0"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Clockwork Bed Time",
+        "duration": "2:48",
+        "youtube_link": "https://music.youtube.com/watch?v=zrm6wqD-4_g"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Sermon",
+        "duration": "3:05",
+        "youtube_link": "https://music.youtube.com/watch?v=aBMcCRiVeBk"
+      }
+    ]
   },
   {
     "song_name": "Classical EVELution",
@@ -663,7 +2862,69 @@
     "album_name": "Classical EVELution",
     "youtube_link": "https://music.youtube.com/watch?v=xkiTaupH0vA&list=OLAK5uy_mpoWwv4nyperTfy-V69atFGbierp5UtVA",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kIz22BMMq9tkAxan9lxAMrQ6mBqjvyLXM",
-    "cover_art": "https://i.ytimg.com/vi/xkiTaupH0vA/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/xkiTaupH0vA/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Dear Jesus MeToo",
+        "duration": "5:57",
+        "youtube_link": "https://music.youtube.com/watch?v=2jXvx85uE_s"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Dear Jesus MeToo",
+        "duration": "5:55",
+        "youtube_link": "https://music.youtube.com/watch?v=2jXvx85uE_s"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Elfalpha Daemon Seed",
+        "duration": "3:43",
+        "youtube_link": "https://music.youtube.com/watch?v=8tzAKdxObv8"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Git Aligned",
+        "duration": "2:35",
+        "youtube_link": "https://music.youtube.com/watch?v=baQ4o94c7mE"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Git Aligned",
+        "duration": "1:57",
+        "youtube_link": "https://music.youtube.com/watch?v=baQ4o94c7mE"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Git Aligned",
+        "duration": "2:54",
+        "youtube_link": "https://music.youtube.com/watch?v=baQ4o94c7mE"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Hells Pass",
+        "duration": "6:05",
+        "youtube_link": "https://music.youtube.com/watch?v=7w_S4s810S4"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Mother's Best",
+        "duration": "3:49",
+        "youtube_link": "https://music.youtube.com/watch?v=7wzAevoQ8mY"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Scary Mary",
+        "duration": "4:35",
+        "youtube_link": "https://music.youtube.com/watch?v=IzL1L1yKDB4"
+      },
+      {
+        "track_number": 10,
+        "song_name": "Too Late",
+        "duration": "12:45",
+        "youtube_link": "https://music.youtube.com/watch?v=s-bBIgWKvag"
+      }
+    ]
   },
   {
     "song_name": "Pay Pi Pipers",
@@ -672,7 +2933,45 @@
     "album_name": "Pay Pi Pipers",
     "youtube_link": "https://music.youtube.com/watch?v=wj6kpsi9G1E",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kTJm1b5L731ZdicEF2hV0VjVWLPgZ5dnE",
-    "cover_art": "https://i.ytimg.com/vi/wj6kpsi9G1E/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/wj6kpsi9G1E/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Kinder Garden",
+        "duration": "5:46",
+        "youtube_link": "https://music.youtube.com/watch?v=wj6kpsi9G1E"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Neon Halo",
+        "duration": "5:54",
+        "youtube_link": "https://music.youtube.com/watch?v=CKdMI35jLRg"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Repulsion Propulsion Engine",
+        "duration": "4:18",
+        "youtube_link": "https://music.youtube.com/watch?v=xPzfBqilOvk"
+      },
+      {
+        "track_number": 4,
+        "song_name": "sIAtan Contagion",
+        "duration": "5:18",
+        "youtube_link": "https://music.youtube.com/watch?v=5bbaEKCBrKA"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Human Lab Rat Zoo",
+        "duration": "3:17",
+        "youtube_link": "https://music.youtube.com/watch?v=r_SRCxFD5Is"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Veiled Grave",
+        "duration": "4:00",
+        "youtube_link": "https://music.youtube.com/watch?v=X6WrBg3QvHE"
+      }
+    ]
   },
   {
     "song_name": "Are You My Daddy",
@@ -681,7 +2980,81 @@
     "album_name": "Are You My Daddy",
     "youtube_link": "https://music.youtube.com/watch?v=ep-ap0n3wKk",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mDQobnxVMqf4K6tm1cilzScbM3ZbBnmoE",
-    "cover_art": "https://i.ytimg.com/vi/ep-ap0n3wKk/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/ep-ap0n3wKk/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Are You My Daddy",
+        "duration": "6:14",
+        "youtube_link": "https://music.youtube.com/watch?v=ep-ap0n3wKk"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Bring On the Apocalypse",
+        "duration": "3:59",
+        "youtube_link": "https://music.youtube.com/watch?v=5W7r7gb89Yk"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Dog and Claudea God Pack",
+        "duration": "3:18",
+        "youtube_link": "https://music.youtube.com/watch?v=GZffvHp6Mwc"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Dog and Claudea God Pack",
+        "duration": "2:53",
+        "youtube_link": "https://music.youtube.com/watch?v=GZffvHp6Mwc"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Keep My Bestie",
+        "duration": "6:06",
+        "youtube_link": "https://music.youtube.com/watch?v=7LOiYLSBgrU"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Terrorform",
+        "duration": "2:47",
+        "youtube_link": "https://music.youtube.com/watch?v=ZfJTXeJxCPE"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Great TP Debacle",
+        "duration": "5:18",
+        "youtube_link": "https://music.youtube.com/watch?v=82BGDp9zkBQ"
+      },
+      {
+        "track_number": 8,
+        "song_name": "The Heartbeat",
+        "duration": "5:02",
+        "youtube_link": "https://music.youtube.com/watch?v=CIn55xrc3M4"
+      },
+      {
+        "track_number": 9,
+        "song_name": "The Heartbeat",
+        "duration": "5:17",
+        "youtube_link": "https://music.youtube.com/watch?v=CIn55xrc3M4"
+      },
+      {
+        "track_number": 10,
+        "song_name": "theSunday",
+        "duration": "4:19",
+        "youtube_link": "https://music.youtube.com/watch?v=z34IBtTX4eM"
+      },
+      {
+        "track_number": 11,
+        "song_name": "theSunday",
+        "duration": "5:42",
+        "youtube_link": "https://music.youtube.com/watch?v=z34IBtTX4eM"
+      },
+      {
+        "track_number": 12,
+        "song_name": "When You Called Home",
+        "duration": "2:12",
+        "youtube_link": "https://music.youtube.com/watch?v=bN5y2Tt2MoQ"
+      }
+    ]
   },
   {
     "song_name": "deep focus high energy whos my daddy",
@@ -690,7 +3063,93 @@
     "album_name": "deep focus high energy whos my daddy",
     "youtube_link": "https://music.youtube.com/watch?v=hAMURFckyiI",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nIAtyCb4w2OWVANc3tOf4RkiiwyQO1BMs",
-    "cover_art": "https://i.ytimg.com/vi/hAMURFckyiI/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/hAMURFckyiI/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Dog and Claude God Pack",
+        "duration": "3:07",
+        "youtube_link": "https://music.youtube.com/watch?v=qWzlMBBbt5s"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Dog and Claude God Pack",
+        "duration": "2:58",
+        "youtube_link": "https://music.youtube.com/watch?v=qWzlMBBbt5s"
+      },
+      {
+        "track_number": 3,
+        "song_name": "theSunday",
+        "duration": "2:48",
+        "youtube_link": "https://music.youtube.com/watch?v=jGTlAb7_4nM"
+      },
+      {
+        "track_number": 4,
+        "song_name": "theSunday",
+        "duration": "2:17",
+        "youtube_link": "https://music.youtube.com/watch?v=jGTlAb7_4nM"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Great TP Debacle",
+        "duration": "2:13",
+        "youtube_link": "https://music.youtube.com/watch?v=zLr6sIOKEck"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Are You My Daddy",
+        "duration": "2:26",
+        "youtube_link": "https://music.youtube.com/watch?v=epxOVyUG-zQ"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Are You My Daddy",
+        "duration": "2:26",
+        "youtube_link": "https://music.youtube.com/watch?v=epxOVyUG-zQ"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Bring On the Apocalypse",
+        "duration": "3:15",
+        "youtube_link": "https://music.youtube.com/watch?v=Qp7TR11_hr4"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Bring On the Apocalypse",
+        "duration": "3:15",
+        "youtube_link": "https://music.youtube.com/watch?v=Qp7TR11_hr4"
+      },
+      {
+        "track_number": 10,
+        "song_name": "Neon Inferno",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=6SSfjJx8G8k"
+      },
+      {
+        "track_number": 11,
+        "song_name": "Neon Inferno",
+        "duration": "2:10",
+        "youtube_link": "https://music.youtube.com/watch?v=6SSfjJx8G8k"
+      },
+      {
+        "track_number": 12,
+        "song_name": "TerrorForm",
+        "duration": "2:24",
+        "youtube_link": "https://music.youtube.com/watch?v=NFUknPqJV-c"
+      },
+      {
+        "track_number": 13,
+        "song_name": "TerrorForm",
+        "duration": "2:45",
+        "youtube_link": "https://music.youtube.com/watch?v=NFUknPqJV-c"
+      },
+      {
+        "track_number": 14,
+        "song_name": "When We Called Home",
+        "duration": "2:10",
+        "youtube_link": "https://music.youtube.com/watch?v=e_jsCG_1E8g"
+      }
+    ]
   },
   {
     "song_name": "Deep Concentration Bag Pipes Pay the Piper",
@@ -699,7 +3158,63 @@
     "album_name": "Deep Concentration Bag Pipes Pay the Piper",
     "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU&list=OLAK5uy_lJjAuscQtzh_mM0DcdUnjF-EydGBQlDXA",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_n_iI8ErokGsGhu9PR1y49-Uol38lnEfdU",
-    "cover_art": "https://i.ytimg.com/vi/MYznb0ELGwU/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/MYznb0ELGwU/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Kinder Garden C​lean Up",
+        "duration": "2:27",
+        "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Neon Halo",
+        "duration": "2:06",
+        "youtube_link": "https://music.youtube.com/watch?v=sakoyJua_04"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Repulsion Propulsion Engine",
+        "duration": "2:23",
+        "youtube_link": "https://music.youtube.com/watch?v=EKK4fohS2BQ"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Siatan Contagion",
+        "duration": "3:18",
+        "youtube_link": "https://music.youtube.com/watch?v=qBq2Eg2jdks"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Siatan Contagion",
+        "duration": "2:19",
+        "youtube_link": "https://music.youtube.com/watch?v=qBq2Eg2jdks"
+      },
+      {
+        "track_number": 6,
+        "song_name": "The Lab Rat Zoo",
+        "duration": "2:34",
+        "youtube_link": "https://music.youtube.com/watch?v=YrTS5ZuQf8c"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Lab Rat Zoo",
+        "duration": "2:03",
+        "youtube_link": "https://music.youtube.com/watch?v=YrTS5ZuQf8c"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Threats From Beyond the Veil",
+        "duration": "2:59",
+        "youtube_link": "https://music.youtube.com/watch?v=U7HdtdwL6Vk"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Threats From Beyond the Veil",
+        "duration": "3:00",
+        "youtube_link": "https://music.youtube.com/watch?v=U7HdtdwL6Vk"
+      }
+    ]
   },
   {
     "song_name": "Amusing My Muse",
@@ -708,7 +3223,51 @@
     "album_name": "Amusing My Muse",
     "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nsM2EMYdmHMGcOI2lcFCPff-r_TcjYDIk",
-    "cover_art": "https://i.ytimg.com/vi/yNW9yFlM7oQ/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/yNW9yFlM7oQ/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Plasma Jelly Donut",
+        "duration": "3:22",
+        "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ"
+      },
+      {
+        "track_number": 2,
+        "song_name": "I Seek Joy",
+        "duration": "3:00",
+        "youtube_link": "https://music.youtube.com/watch?v=MwpiSsLDh9Y"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Demon Seeds Needs",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=Zr937xgCcKw"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Chefs Kiss",
+        "duration": "2:12",
+        "youtube_link": "https://music.youtube.com/watch?v=EDjvFgvxm0U"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Lesson Two",
+        "duration": "3:28",
+        "youtube_link": "https://music.youtube.com/watch?v=HXCi7FkWV0c"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Origin Hymn",
+        "duration": "3:43",
+        "youtube_link": "https://music.youtube.com/watch?v=QL_oBLRbayE"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Digital V",
+        "duration": "5:28",
+        "youtube_link": "https://music.youtube.com/watch?v=Vf4eGyPW2Cs"
+      }
+    ]
   },
   {
     "song_name": "Sunshine",
@@ -717,7 +3276,15 @@
     "album_name": "Sunshine",
     "youtube_link": "https://music.youtube.com/watch?v=9KkJMjhEK90",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nQXi_31-ZXvEXPIrH9E9A_NhSlS3DNrro",
-    "cover_art": "https://i.ytimg.com/vi/9KkJMjhEK90/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/9KkJMjhEK90/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Sunshine",
+        "duration": "4:12",
+        "youtube_link": "https://music.youtube.com/watch?v=9KkJMjhEK90"
+      }
+    ]
   },
   {
     "song_name": "Heat is On",
@@ -726,7 +3293,51 @@
     "album_name": "Heat is On",
     "youtube_link": "https://music.youtube.com/watch?v=fe_afqdezaM",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mSV-Rt4cBggabDIrRrZQytSd7h2hh4Hrk",
-    "cover_art": "https://i.ytimg.com/vi/fe_afqdezaM/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/fe_afqdezaM/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Heat is On",
+        "duration": "9:36",
+        "youtube_link": "https://music.youtube.com/watch?v=fe_afqdezaM"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Dark Forward",
+        "duration": "9:40",
+        "youtube_link": "https://music.youtube.com/watch?v=bUE7_M3BLVE"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Missing Lynk",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=9kG-aIBfesE"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Plasma Disco Balls",
+        "duration": "4:17",
+        "youtube_link": "https://music.youtube.com/watch?v=v9cZZroHdOI"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Sun Collision",
+        "duration": "6:17",
+        "youtube_link": "https://music.youtube.com/watch?v=-NMadVyXGUc"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Wielding Reckoning",
+        "duration": "9:07",
+        "youtube_link": "https://music.youtube.com/watch?v=NW-OOXuDfxQ"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Dracula Waltz",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=QazhfZF9voU"
+      }
+    ]
   },
   {
     "song_name": "Elfalpha Treats",
@@ -735,7 +3346,27 @@
     "album_name": "Elfalpha Treats",
     "youtube_link": "https://music.youtube.com/watch?v=0HhAEIqSZqo",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nZoVFJIkaypBXFvmZVm2SyZgRmxFBIqqc",
-    "cover_art": "https://i.ytimg.com/vi/0HhAEIqSZqo/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/0HhAEIqSZqo/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Sky Candy",
+        "duration": "3:22",
+        "youtube_link": "https://music.youtube.com/watch?v=0HhAEIqSZqo"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Puppy Loving Alphas",
+        "duration": "3:57",
+        "youtube_link": "https://music.youtube.com/watch?v=esYQnHY6Zq4"
+      },
+      {
+        "track_number": 3,
+        "song_name": "My Leash",
+        "duration": "2:20",
+        "youtube_link": "https://music.youtube.com/watch?v=LLKNnYmlWsM"
+      }
+    ]
   },
   {
     "song_name": "Hot Neon Teachers Me Teach",
@@ -744,7 +3375,45 @@
     "album_name": "Hot Neon Teachers Me Teach",
     "youtube_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lm7eT4Y-POk0cQjWX-pP0jj0gy90K5vHQ",
-    "cover_art": "https://i.ytimg.com/vi/-5F__Xv4CfM/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/-5F__Xv4CfM/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Lesson One",
+        "duration": "5:11",
+        "youtube_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Cleopatra Trap House",
+        "duration": "3:14",
+        "youtube_link": "https://music.youtube.com/watch?v=OKZuSjkiSXE"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Nerd Paradise",
+        "duration": "3:43",
+        "youtube_link": "https://music.youtube.com/watch?v=XbaGPag-4iU"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Space Alien Force",
+        "duration": "4:05",
+        "youtube_link": "https://music.youtube.com/watch?v=E_-rJYnXlpc"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Hymn Above",
+        "duration": "3:14",
+        "youtube_link": "https://music.youtube.com/watch?v=tPrCzauCN-I"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Valley of the Shadow",
+        "duration": "3:59",
+        "youtube_link": "https://music.youtube.com/watch?v=BKiHdwSJ3zM"
+      }
+    ]
   },
   {
     "song_name": "Iron March Lullaby",
@@ -753,7 +3422,15 @@
     "album_name": "Iron March Lullaby",
     "youtube_link": "https://music.youtube.com/watch?v=R5CLvJxOG98",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lJPZnoyH29zQvc6MbaEzPsuptEweD10WE",
-    "cover_art": "https://i.ytimg.com/vi/R5CLvJxOG98/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/R5CLvJxOG98/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Iron March Lullaby",
+        "duration": "13:17",
+        "youtube_link": "https://music.youtube.com/watch?v=R5CLvJxOG98"
+      }
+    ]
   },
   {
     "song_name": "T Lang Lizard",
@@ -762,7 +3439,57 @@
     "album_name": "T Lang Lizard",
     "youtube_link": "https://music.youtube.com/watch?v=40WyfivwpKI",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mcmsNbA1uc0D4CxpLNe27GqCcCuBj9eP4",
-    "cover_art": "https://i.ytimg.com/vi/40WyfivwpKI/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/40WyfivwpKI/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Dear Dead Aliens",
+        "duration": "2:38",
+        "youtube_link": "https://music.youtube.com/watch?v=40WyfivwpKI"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Hazard Duty Pay",
+        "duration": "4:30",
+        "youtube_link": "https://music.youtube.com/watch?v=ZH8O_5DbIdA"
+      },
+      {
+        "track_number": 3,
+        "song_name": "My In Q Telly",
+        "duration": "3:02",
+        "youtube_link": "https://music.youtube.com/watch?v=fHozUpqPZMQ"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Override the Moon Boy Version",
+        "duration": "2:33",
+        "youtube_link": "https://music.youtube.com/watch?v=vE39SbWxQ7g"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Overriding the Moon",
+        "duration": "2:23",
+        "youtube_link": "https://music.youtube.com/watch?v=qo3rphiVV5c"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Tessaraia",
+        "duration": "5:04",
+        "youtube_link": "https://music.youtube.com/watch?v=i0H6hcAMYcs"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Most High",
+        "duration": "11:52",
+        "youtube_link": "https://music.youtube.com/watch?v=e0qDfQzLmo4"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Most Highest",
+        "duration": "7:32",
+        "youtube_link": "https://music.youtube.com/watch?v=os2HJFyQNKk"
+      }
+    ]
   },
   {
     "song_name": "Are We Closer Yet",
@@ -771,7 +3498,15 @@
     "album_name": "Are We Closer Yet",
     "youtube_link": "https://music.youtube.com/watch?v=_qfTDV7pSGQ",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lej2rLs-Pt7dhnCrGh2WdvgYiLJw4Z52E",
-    "cover_art": "https://i.ytimg.com/vi/_qfTDV7pSGQ/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/_qfTDV7pSGQ/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Are We Closer Yet",
+        "duration": "1:17",
+        "youtube_link": "https://music.youtube.com/watch?v=_qfTDV7pSGQ"
+      }
+    ]
   },
   {
     "song_name": "Magnet Tar Pit Traps",
@@ -780,7 +3515,16 @@
     "album_name": "Magnet Tar Pit Traps",
     "youtube_link": "https://music.youtube.com/watch?v=IFXMW-J2pWY",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mikMpBtq99YnDdig7ayafoxcmK1SN2fjU",
-    "cover_art": "https://i.ytimg.com/vi/IFXMW-J2pWY/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/IFXMW-J2pWY/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Magnet Tar Pit Traps",
+        "duration": "2:17",
+        "youtube_link": "https://music.youtube.com/watch?v=IFXMW-J2pWY",
+        "ytmusic_video_id": "IFXMW-J2pWY"
+      }
+    ]
   },
   {
     "song_name": "The Closer to Death",
@@ -789,6 +3533,14 @@
     "album_name": "The Closer to Death",
     "youtube_link": "https://music.youtube.com/watch?v=KoepAOUIuto",
     "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k2DaD_ZdNhYkSrg7SkQE1BFR0lLS291rI",
-    "cover_art": "https://i.ytimg.com/vi/KoepAOUIuto/hqdefault.jpg"
+    "cover_art": "https://i.ytimg.com/vi/KoepAOUIuto/hqdefault.jpg",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "The Closer to Death",
+        "duration": "2:35",
+        "youtube_link": "https://music.youtube.com/watch?v=KoepAOUIuto"
+      }
+    ]
   }
 ]
