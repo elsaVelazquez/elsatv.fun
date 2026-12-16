@@ -61,6 +61,8 @@ STAGE = [
     'kissingface.html', 'lore/songs.json', 'lore/albums.json',
     'lore/music_links_enriched.json', 'lore/yt_link_cache.json',
     'lore/releases_cache.json', 'lore/release_dates.json',
+    # the homepage's three sleeves and the releases they point at
+    'index.html', 'lore/home_cover.json', 'lore/covers',
 ]
 
 
@@ -158,7 +160,22 @@ def main():
             return 1
         merge_links(old, ENRICHED)
 
-    if not run('FINAL_SYNC.py', (), '3/3 rebuild kissingface.html'):
+        # THE ALBUM LINKS ALREADY ON THE PAGE ARE NOT REBUILT HERE.
+        #
+        # build_albums.py resolved album playlists by title alone, so 36 of the
+        # 88 releases in lore/albums.json point at a playlist titled slightly
+        # differently — Backdraft at the "(Deluxe)" release, while its own
+        # track has a different video id. collect_music_links.py then rebuilds
+        # lore/albums.json from that lookup, and FINAL_SYNC.py takes the album
+        # link from the QA'd file. Letting this step rewrite them would redecorate
+        # 36 cards on a rebuild, with no warning. So FINAL_SYNC runs with
+        # --no-albums: it keeps the link each card already has.
+        collect = run('FINAL_SYNC.py', ('--no-albums',),
+                      '3/3 rebuild kissingface.html (album links kept)')
+    else:
+        collect = run('FINAL_SYNC.py', ('--no-albums',),
+                      'rebuild kissingface.html (album links kept)')
+    if not collect:
         return 1
 
     missing = unlinked_songs(PAGE)

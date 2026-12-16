@@ -10,8 +10,9 @@ import sys
 from html import escape
 
 import requests
+from html import escape, unescape
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timezone
 import time
 
 # The sibling modules below live next to this file, not in the repo root, and
@@ -51,6 +52,20 @@ YT_HOST = 'music.youtube.com'
 # to the main channel's releases shelf. Reading both is what lets an album
 # resolve even when ONCE never listed a YouTube Music store for it.
 TOPIC_RELEASES_URL = 'https://www.youtube.com/channel/UC8p2YZheQLKVxMmhENGmDdQ/releases'
+# The only hosts a store button may point at. A link from music_links_enriched.json
+# is only put on the page when it lives on one of these — the data decides the
+# store, this decides whether it is a store at all.
+TRUSTED_STORE_HOSTS = ('https://music.apple.com/', 'https://open.spotify.com/')
+# Hosts a cover image may come from. The QA'd square sleeves are yt3.ggpht.com /
+# yt3.googleusercontent.com; i.ytimg.com is a YouTube video still. Anything else
+# (ONCE's account-private file URLs) 404s in a browser.
+TRUSTED_COVER_HOSTS = ('i.ytimg.com/', 'yt3.ggpht.com/',
+                       'yt3.googleusercontent.com/')
+
+
+def _loadable(url):
+    """True when a cover URL is on a host a browser can actually load."""
+    return any(host in (url or '') for host in TRUSTED_COVER_HOSTS)
 UA = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/120.0 Safari/537.36')
 
@@ -250,15 +265,17 @@ def load_enriched():
     """
     lore/music_links_enriched.json — QA'd links, keyed by album title.
 
-    Written by the separate lookup pass, not by this script. Only two fields are
+    Written by the separate lookup pass, not by this script. Only these fields are
     read out of it:
 
         youtubemusic_album_link   the album playlist the card button opens
         youtubemusic_song_link    per track, the link behind the song title
+        cover_art                 a square sleeve for the card
+        apple_album_link          the release on Apple Music, when it is live
+        spotify_album_link        the release on Spotify, when it is live
 
-    Everything else in the file — apple_*, spotify_*, the plain youtube_ urls,
-    cover_art, and the lookup_status/link_counts summary — is deliberately
-    ignored.
+    Everything else in the file — the plain youtube_ urls, the per-song store
+    links, and the lookup_status/link_counts summary — is deliberately ignored.
 
     Album and song links are kept apart on purpose: the button must always open
     the release, and a song title must always open that one song.
@@ -285,8 +302,85 @@ def load_enriched():
         albums[norm(title)] = {
             'album_link': a.get('youtubemusic_album_link') or '',
             'songs': songs,
+            # a square sleeve, and the store links, when the lookup found them
+            'cover_art': a.get('cover_art') or '',
+            'apple_album_link': a.get('apple_album_link') or '',
+            'spotify_album_link': a.get('spotify_album_link') or '',
         }
     return albums
+
+
+def _ytmusic_id(url):
+    """The id a music.youtube.com link points at: a video id or a playlist id.
+
+    Accepts watch?v=, /playlist?list= and a bare video/playlist id. Returns
+    (kind, id) with kind 'video' / 'playlist', or (None, None) when there is
+    nothing usable.
+    """
+    url = (url or '').strip()
+    if not url:
+        return None, None
+    m = re.search(r'[?&]v=([A-Za-z0-9_-]{11})', url)
+    if m:
+        return 'video', m.group(1)
+    m = re.search(r'[?&]list=(OLAK5uy_[A-Za-z0-9_-]+)', url)
+    if m:
+        return 'playlist', m.group(1)
+    if re.fullmatch(r'OLAK5uy_[A-Za-z0-9_-]+', url):
+        return 'playlist', url
+    if re.fullmatch(r'[A-Za-z0-9_-]{11}', url):
+        return 'video', url
+    return None, None
+
+
+def _song_from_playlist(playlist_id, song_name, duration=None):
+    """Find one song's video id on an album playlist, via YouTube Music.
+
+    The house adapter: a YouTube playlist for the release is already the most
+    reliable thing we have (it is what the card button opens). When ONCE gave
+    no per-track video id the song link stayed empty; the playlist still has
+    every track, so this is where a missing link is repaired from.
+
+    Conservative on purpose: the normalised song name must match, and when the
+    durations both read as mm:ss they must agree too. The first match wins;
+    an ambiguous or missing match returns None and the link stays empty.
+    """
+    try:
+        from ytmusicapi import YTMusic
+    except ImportError:
+        return None
+    try:
+        yt = YTMusic()
+        pl = yt.get_playlist(playlist_id, limit=None)
+    except Exception as e:
+        # A dead playlist (or a YouTube Music outage) must never stop the
+        # sync: the song simply stays unlinked, the run carries on.
+        print(f"  ⚠️  playlist lookup failed for {playlist_id}: "
+              f"{type(e).__name__}", flush=True)
+        return None
+
+    want = norm(song_name)
+    want_dur = (duration or '').strip()
+    match = None
+    for t in pl.get('tracks') or []:
+        vid = t.get('videoId')
+        if not vid:
+            continue
+        title = t.get('title') or ''
+        dur = (t.get('duration') or '').strip()
+        # YouTube Music adds a "(feat. …)" suffix ONCE omits; match the base
+        # title against the prefix of the playlist title when the whole name
+        # does not line up.
+        name_ok = (norm(title) == want or
+                   norm(re.sub(r'\s*\(feat\..*?\)', '', title, flags=re.I)) == want or
+                   norm(title).startswith(want))
+        if not name_ok:
+            continue
+        if want_dur and dur and want_dur != dur:
+            continue
+        match = vid
+        break
+    return match
 
 
 def release_date_for(release, pat, retries=3):
@@ -601,7 +695,49 @@ def search_youtube_video(title, api_key):
     return None
 
 
-def create_album_data(releases, api_key):
+def load_last_cover_pick():
+    """The albums the homepage showed last run, from lore/home_cover.json.
+
+    Only used so the next pick does not repeat them. A missing or unreadable
+    stamp just means no guard — picking goes on as before.
+    """
+    stamp = Path('lore/home_cover.json')
+    try:
+        data = json.loads(stamp.read_text(encoding='utf-8'))
+        return [c.get('album_name') for c in data.get('covers') or []]
+    except Exception:
+        return []
+
+
+def read_page_rows():
+    """What the page already shows, per release: its per-song links and sleeve.
+
+    A rebuild fills a card that lacks something; it does not repaint the 88
+    cards that are already right. Read from kissingface.html itself (it is the
+    live page), keyed by normalised album title.
+    """
+    try:
+        page_html = Path('kissingface.html').read_text(encoding='utf-8')
+    except OSError:
+        return {}
+    rows = {}
+    for card in page_html.split('<div class="album"')[1:]:
+        t = re.search(r'<h3 class="album-title">(.*?)</h3>', card, re.S)
+        if not t:
+            continue
+        img = re.search(r'<img src="([^"]+)"', card)
+        songs = {}
+        for m in re.finditer(
+                r'<a class="name" href="([^"]+)"[^>]*title="([^"]*)"', card):
+            songs.setdefault(norm(unescape(m.group(2))), m.group(1))
+        rows[norm(unescape(t.group(1)))] = {
+            'songs': songs,
+            'cover_art': (img.group(1) if img else ''),
+        }
+    return rows
+
+
+def create_album_data(releases, api_key, keep_qa=True, page_rows=None):
     """
     Build one card per ONCE release — ALL of them, whatever their status.
 
@@ -609,8 +745,18 @@ def create_album_data(releases, api_key):
       0. lore/manual_links.json          (you typed it — never overwritten)
       1. ONCE store status `urlInStore`  (exact track URL)
       2. scrape @elsavelaz/releases      (exact track + album playlist)
-      3. blank + "Coming soon" placeholder (no YouTube API calls, no quota)
-    Cover: the YouTube thumbnail for whatever link we ended up with.
+      3. YouTube search by title          (when neither shelf lists it)
+      4. blank + "Coming soon" placeholder (no YouTube API calls, no quota)
+    Cover: the YouTube thumbnail for whatever link we ended up with, then the
+    QA'd square sleeve, then the ElfAlpha logo — never a track's own thumbnail.
+
+    keep_qa=False leaves every album link exactly as the card already had it:
+    the QA'd playlist is not applied. Used for a bare rebuild (sync_music.py),
+    where links that are already right must not be redecorated.
+
+    page_playlists are the release playlists the page already uses. They are the
+    fallback when ONCE answers a release with nothing: the playlist is the
+    release, and the card must not drop it for "Coming soon".
     """
     albums = []
     pat = os.getenv('ONCE_PAT')
@@ -620,6 +766,9 @@ def create_album_data(releases, api_key):
     if enriched:
         print(f"{len(enriched)} album(s) with QA'd links in "
               f"music_links_enriched.json", flush=True)
+
+    # The per-song links and the sleeve the page already uses.
+    page_rows = page_rows or {}
 
     # build_albums.py -> lore/albums.json is the richest source we have. It
     # carries the tracklists, plus an album playlist and a cover that it already
@@ -764,21 +913,27 @@ def create_album_data(releases, api_key):
         qa = enriched.get(norm(title)) or {}
         if preferred:
             playlist_url = override['album_link']
-        elif qa.get('album_link'):
+        elif qa.get('album_link') and keep_qa:
             playlist_url = qa['album_link']
         else:
             playlist_url = playlist_url or hit_link or meta.get('album_link') or ''
 
-        video_id = None
-        if youtube_url:
-            m = re.search(r'[?&]v=([A-Za-z0-9_-]{11})', youtube_url)
-            video_id = m.group(1) if m else None
-        if not video_id:
-            video_id = meta.get('video_id')
+        # A video id is a cover, and nothing else here: ONCE, albums.json and the
+        # scrape all supply the actual links. Pulling v= out of youtube_url would
+        # make the card link to one track (it shows that track's own artwork)
+        # instead of the release. video_id also seeds the plain-YouTube button.
+        video_id = meta.get('video_id')
 
         if not youtube_url:
             print(f"  ⚠️  no YouTube link yet (ONCE status: "
                   f"{release.get('status')})", flush=True)
+
+        # An album playlist ONCE or QA already knows is a working way in even
+        # when no single track link was found. Without this the card offered
+        # "Coming soon" while its playlist link was sitting right there.
+        # youtube_url itself stays empty: it is the release's own track link.
+        if not youtube_url and (playlist_url or meta.get('album_link')):
+            youtube_url = playlist_url or meta['album_link']
 
         # Cover art: the YouTube thumbnail is the one the browser can actually
         # load (ONCE's /api/files cover-art URLs are account-private → 404).
@@ -787,10 +942,32 @@ def create_album_data(releases, api_key):
         if not cover:
             # build_albums.py may already have found a public thumbnail
             cover = meta.get('cover_art') or ''
+            # a square sleeve from the QA'd lookup: used only for a release with
+            # no video yet. A card that already has artwork keeps it — one run
+            # must not repaint 41 covers.
+            if not youtube_url:
+                cover = qa.get('cover_art') or cover
         if not cover:
             cover = release.get('cover_art_file_url') or ''
             if cover.startswith('/'):
                 cover = 'https://once.app' + cover
+
+        # Only a thumbnail a browser can actually load is usable; an ONCE file
+        # URL 404s, so the card gets the logo instead.
+        if cover and not _loadable(cover):
+            cover = ''
+
+        # A release ONCE is still submitting (the one that shows "Coming soon")
+        # may already be on Apple Music or Spotify. Those links live in the QA'd
+        # file, next to the YouTube ones — take them too, when present, so the
+        # placeholder card carries every real store link we have.
+        # Only the domain is checked: what is placed in an href, not the data.
+        stores = [
+            (platform, qa.get(key))
+            for platform, key in (('Apple Music', 'apple_album_link'),
+                                  ('Spotify', 'spotify_album_link'))
+            if (qa.get(key) or '').startswith(TRUSTED_STORE_HOSTS)
+        ]
 
         if youtube_url:
             entry = {
@@ -806,14 +983,21 @@ def create_album_data(releases, api_key):
             # Looked for it and it isn't there. Remember the ONCE status we saw
             # so the next run skips it until that status changes (e.g. the
             # release actually goes live).
-            cache[rid] = {
+            # That memo is only for THIS run's lookup: title, cover and the
+            # per-song links below were just resolved and must still be kept, or
+            # a release the releases page missed (Telsa Seed::super Dewkey was
+            # found there, Backdraft was not) loses its cover and its working
+            # song link every time it is re-checked. Write it whole.
+            entry = {
                 'title': title,
                 'youtube_url': None,
-                'album_link': None,
-                'cover_art': '',
+                'album_link': playlist_url or None,
+                'cover_art': cover,
                 'checked_status': release.get('status'),
             }
-            save_cache(cache)
+            if cache.get(rid) != entry:
+                cache[rid] = entry
+                save_cache(cache)
             print(f"  ⏳ marked checked — not on YouTube yet "
                   f"(ONCE status: {release.get('status')})", flush=True)
 
@@ -837,10 +1021,21 @@ def create_album_data(releases, api_key):
             # release submitted since that snapshot was taken.
             'songs': _with_song_links(
                 tracklists.get(norm(title)) or tracks_from_once(rid, pat),
-                qa.get('songs') or {}),
+                qa.get('songs') or {},
+                (page_rows.get(norm(title)) or {}).get('songs') or {},
+                keep_existing=keep_qa,
+                # the playlist to repair a missing song link from: the card's
+                # own, then the QA'd one, then the releases-page cache, then
+                # albums.json — a release can have no card playlist and still
+                # have a playlist on YouTube Music.
+                playlist_url=(playlist_url or qa.get('album_link')
+                              or (channel_found.get(norm(title)) or {}).get('playlist_url')
+                              or meta.get('album_link') or '')),
             'genre': release.get('genre', 'Electronic'),
             'preferred_link': preferred,
-            'qa_album_link': qa.get('album_link') or '',
+            'qa_album_link': (qa.get('album_link') or '') if keep_qa else '',
+            # store links for a release YouTube has not published yet
+            'stores': stores,
         }
         albums.append(album)
 
@@ -849,22 +1044,97 @@ def create_album_data(releases, api_key):
     return albums
 
 
-def _with_song_links(songs, qa_songs):
+def _with_song_links(songs, qa_songs, page_songs=None, keep_existing=False,
+                     playlist_url=''):
     """
     Attach the per-song link from music_links_enriched.json to each track.
 
     ONCE only sometimes knows a track's video id, so most tracklists arrived
     with youtube_link empty and the song titles rendered as dead text. A QA'd
-    link wins when present; anything ONCE supplied stays otherwise.
+    link fills a song that has none; a link ONCE already supplied stays.
+
+    A track that is STILL without a link is repaired from the release's own
+    YouTube Music playlist (the one the card button already opens): a song
+    first cached while the release was still submitted has a null link that
+    nothing revisits. The repaired link is stored in music_links_enriched.json
+    so the next run reuses it without asking YouTube Music again.
 
     A track with no link is still shown, as a plain title — an unlinked song
     name is a finished card, not a missing one.
+
+    keep_existing keeps the page's own per-song link where a song already has
+    one: a rebuild fills gaps, it does not repoint songs listeners know.
     """
     for s in songs:
-        link = qa_songs.get(norm(s.get('song_name', '')))
-        if link:
-            s['youtube_link'] = link
+        name = norm(s.get('song_name', ''))
+        # 1. A link the page already shows is kept; a rebuild fills gaps, it
+        # does not repoint songs listeners know.
+        page_link = (page_songs or {}).get(name)
+        if page_link and (keep_existing or not s.get('youtube_link')):
+            s['youtube_link'] = page_link
+            continue
+
+        # 2. The QA'd file is the curated source; it outranks a playlist match.
+        if not s.get('youtube_link') or not keep_existing:
+            link = qa_songs.get(name)
+            if link:
+                s['youtube_link'] = link
+
+        # 3. Still unlinked: repair from the release's own YouTube Music
+        # playlist (the one the card button opens) and store the result in
+        # music_links_enriched.json so the next run reuses it.
+        if not s.get('youtube_link') and playlist_url:
+            kind, pid = _ytmusic_id(playlist_url)
+            if kind == 'playlist':
+                repaired = _song_from_playlist(pid, s.get('song_name') or '',
+                                               s.get('duration')) or ''
+                if repaired:
+                    s['youtube_link'] = f'https://music.youtube.com/watch?v={repaired}'
+                    s['ytmusic_video_id'] = repaired
+                    _store_song_link(playlist_url, s.get('song_name') or '',
+                                     s.get('duration'), repaired)
+                    print(f"  ✅ repaired song link: {s.get('song_name')} "
+                          f"-> {repaired}", flush=True)
     return songs
+
+
+def _store_song_link(playlist_url, song_name, duration, video_id):
+    """Remember a repaired song link in music_links_enriched.json.
+
+    Matches the album by normalised title and the song by normalised name and
+    duration, so a release re-catalogued with different casing still lands in
+    the right entry. No-op when the file is missing or the song isn't in it.
+    """
+    try:
+        doc = json.loads(ENRICHED_FILE.read_text(encoding='utf-8'))
+    except Exception:
+        return
+    if not isinstance(doc, dict) or not isinstance(doc.get('albums'), list):
+        return
+    _, pid = _ytmusic_id(playlist_url)
+    want = norm(song_name)
+    want_dur = (duration or '').strip()
+    changed = False
+    for a in doc['albums']:
+        a_pid = _ytmusic_id(a.get('youtubemusic_album_link') or '')[1]
+        if pid and a_pid and a_pid != pid:
+            continue
+        for s in a.get('songs') or []:
+            if s.get('youtubemusic_song_link'):
+                continue
+            if norm(s.get('song_name') or '') != want:
+                continue
+            dur = (s.get('duration') or '').strip()
+            if want_dur and dur and want_dur != dur:
+                continue
+            s['youtubemusic_song_link'] = f'https://music.youtube.com/watch?v={video_id}'
+            s['youtube_song_link'] = f'https://www.youtube.com/watch?v={video_id}'
+            s['ytmusic_video_id'] = video_id
+            changed = True
+    if changed:
+        doc['generated_at'] = datetime.now(timezone.utc).isoformat()
+        ENRICHED_FILE.write_text(json.dumps(doc, indent=2, ensure_ascii=False),
+                                 encoding='utf-8')
 
 
 def _plain_youtube_url(href, album):
@@ -927,8 +1197,9 @@ def _song_title(song):
     return f'<span class="name">{name}</span>'
 
 
-def create_html(albums):
+def create_html(albums, keep_qa=True, page_rows=None):
     """Create the final HTML"""
+    page_rows = page_rows or {}
 
     html = '''<!doctype html>
 <html lang="en">
@@ -1100,11 +1371,36 @@ def create_html(albums):
         return re.sub(r'[^a-z0-9]+', '-', str(value).lower()).strip('-')
 
     for i, album in enumerate(albums):
+        # The button always opens the RELEASE, never a single track. A hand-typed
+        # or QA'd playlist wins; otherwise keep whatever link the card had.
+        if album.get('preferred_link') and album.get('album_link'):
+            href = album['album_link']
+        elif album.get('qa_album_link') and keep_qa:
+            href = album['qa_album_link']
+        else:
+            href = album['youtube_url'] or album.get('album_link')
+        if not href and isinstance(album.get('songs'), list):
+            # last resort: a per-song link ONCE published for the tracklist
+            href = next((s.get('youtube_link') for s in album['songs']
+                         if s.get('youtube_link')), '')
+
         # ONCE cover-art URLs are account-private (404 for a browser), so only
         # use a cover we know is publicly loadable. Anything without one gets
         # the album's own YouTube thumbnail — free, always public, and the real
         # artwork — before falling back to the ElfAlpha logo.
-        cover = album['cover_art'] if 'ytimg' in album['cover_art'] else ''
+        cover = album['cover_art'] if _loadable(album['cover_art']) else ''
+        img_class = ''
+        if keep_qa:
+            # the sleeve the page already shows for this release, as it is
+            shown = (page_rows.get(norm(album['title'])) or {}).get('cover_art')
+            if _loadable(shown):
+                cover = shown
+        if not cover and not href:
+            # Nothing published yet: the artwork YouTube already shows for this
+            # release — a cover only, never a link, so no card opens one track.
+            hit_id = album.get('video_id') or ''
+            if hit_id:
+                cover = f'https://i.ytimg.com/vi/{hit_id}/hqdefault.jpg'
         if not cover:
             vid = album.get('video_id') or ''
             if not vid:
@@ -1118,23 +1414,11 @@ def create_html(albums):
                         break
             if vid:
                 cover = f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg'
-        img_class = ''
         if not cover:
+            # No cover anywhere: the card still shows, by name and date, under
+            # the logo. It sits whole in its frame (.pending-cover), not cropped.
             cover = PENDING_LOGO
             img_class = ' class="pending-cover"'
-
-        # The button always opens the RELEASE, never a single track. A hand-typed
-        # or QA'd playlist wins; otherwise keep whatever link the card had.
-        if album.get('preferred_link') and album.get('album_link'):
-            href = album['album_link']
-        elif album.get('qa_album_link'):
-            href = album['qa_album_link']
-        else:
-            href = album['youtube_url'] or album.get('album_link')
-        if not href and isinstance(album.get('songs'), list):
-            # last resort: a per-song link ONCE published for the tracklist
-            href = next((s.get('youtube_link') for s in album['songs']
-                         if s.get('youtube_link')), '')
         if href:
             # Two ways in, same audio. The YouTube Music button is unchanged —
             # it works and some listeners prefer it. The plain YouTube button
@@ -1149,6 +1433,18 @@ def create_html(albums):
         else:
             link = '<span class="album-link pending">Coming soon</span>'
 
+        # A store the release is already live on, for a card YouTube has not
+        # published yet — the card that says "Coming soon". A card that already
+        # has a YouTube way in keeps exactly the buttons it has (no card is
+        # repainted just because another store now has it).
+        if not href:
+            for platform, store_href in album.get('stores') or []:
+                link += (f'<a href="{store_href}" target="_blank" rel="noopener" '
+                         f'class="album-link alt">{platform}</a>')
+
+        # Every song ONCE knows, linked when its own video or QA'd link is
+        # known, plain text otherwise — a placeholder card still shows its
+        # track names (no durations yet is fine).
         songs = album.get('songs') or []
         if songs:
             items = ''.join(
@@ -1157,8 +1453,14 @@ def create_html(albums):
                 f'<span class="dur">{s.get("duration", "")}</span></li>'
                 for s in songs
             )
-        else:
+        elif href or album.get('stores'):
+            # nothing published to list, but there is somewhere to listen
             items = '<li class="empty">tracklist not published yet</li>'
+        else:
+            # The incoming release: no songs, no link, and ONCE still calls it
+            # submitted. Say so, beside the album name, the date and its
+            # vortex, which the card shows as soon as ONCE has them.
+            items = '<li class="empty">Coming soon</li>'
 
         # Release date, shown under the album title. The 0/3/6/9 signature rides
         # alongside it as a label, so the real date stays the only date shown.
@@ -1262,6 +1564,14 @@ def create_html(albums):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--no-albums', action='store_true',
+                    help='leave every album link as the card already has it '
+                         '(no QA\'d playlist applied)')
+    args = ap.parse_args()
+    keep_qa = not args.no_albums
+
     print("🎵 DJ Elsa - FINAL WORKING SYNC")
     print("===============================")
     print()
@@ -1284,22 +1594,32 @@ def main():
         return
 
     # Create album data with real YouTube thumbnails
-    albums = create_album_data(releases, api_key)
+    page_rows = read_page_rows()
+    albums = create_album_data(releases, api_key, keep_qa=keep_qa, page_rows=page_rows)
 
     # One card per release, newest first, in an order that does not churn:
     # the page (and lore/songs.json) only changes when something changed.
     albums = stable_order(albums)
 
     # Create HTML
-    html = create_html(albums)
+    html = create_html(albums, keep_qa=keep_qa, page_rows=page_rows)
     Path('kissingface.html').write_text(html)
 
     # Rotate the three covers index.html shows. Deliberately not fatal: a bad
     # cover download must never cost us the release data written above.
     try:
-        pick_home_covers()
+        # twice in a row (first two runs on a fresh install) the homepage
+        # would pick the same sleeves; the stamp remembers the last one.
+        pick_home_covers(last=load_last_cover_pick())
     except Exception as e:
         print(f"  ⚠️  homepage covers not rotated: {e}")
+
+    # Check BEFORE lore/songs.json is rewritten: the next run of build_albums.py
+    # keeps a tracklist or sleeve from this file when ONCE returns neither.
+    no_tracks = [a['title'] for a in albums if not (a.get('songs') or [])]
+    total_tracks = sum(len(a.get('songs') or []) for a in albums)
+    unlinked = [(a['title'], s.get('song_name')) for a in albums
+                for s in (a.get('songs') or []) if not s.get('youtube_link')]
 
     # Create lore/songs.json — slim, one row per release
     songs = [
@@ -1312,6 +1632,7 @@ def main():
             'youtube_link': a['youtube_url'],
             'album_link': a['album_link'],
             'cover_art': a['cover_art'],
+            'songs': a.get('songs') or [],
         }
         for a in albums
     ]
@@ -1330,10 +1651,6 @@ def main():
     # Tracklists are a separate failure from a dead button: a card can have a
     # working link and still show "tracklist not published yet". Count them so
     # a release ONCE already has songs for never slips through as an empty card.
-    no_tracks = [a['title'] for a in albums if not (a.get('songs') or [])]
-    total_tracks = sum(len(a.get('songs') or []) for a in albums)
-    unlinked = [(a['title'], s.get('song_name')) for a in albums
-                for s in (a.get('songs') or []) if not s.get('youtube_link')]
     print(f"   {total_tracks} song title(s) across {len(albums) - len(no_tracks)} "
           f"tracklist(s), {len(unlinked)} without their own link")
     if no_tracks:

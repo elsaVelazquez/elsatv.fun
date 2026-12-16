@@ -44,6 +44,9 @@ from pattern_dates import label as pattern_label, pick as date_pick
 MANUAL_FILE = Path('lore/manual_links.json')
 CACHE_FILE = Path('lore/yt_link_cache.json')
 TRACKS_FILE = Path('lore/tracks_cache.json')
+# QA'd album + per-song links, written by collect_music_links.py. This script
+# only reads it when deciding the album link (see main).
+ENRICHED_FILE = Path('lore/music_links_enriched.json')
 # release_date lives only on the per-release endpoint; cached so the nightly
 # run makes one extra call per release instead of one per render.
 RELEASE_FILE = Path('lore/release_cache.json')
@@ -67,6 +70,21 @@ def norm(s):
     s = (s or '').replace('\u200b', '').replace(
         '\u200c', '').replace('\u200d', '')
     return re.sub(r'[^a-z0-9]', '', s.lower())
+
+
+def load_enriched():
+    """{'normalised album': {'album_link': …}} from music_links_enriched.json.
+
+    Read for the album playlist only, exactly as FINAL_SYNC.py reads it, so the
+    two scripts pick the same link for the same release. A missing file is fine.
+    """
+    data = load_json(ENRICHED_FILE, {})
+    out = {}
+    for a in data.get('albums') or []:
+        title = a.get('album_name') or ''
+        if title:
+            out[norm(title)] = a.get('youtubemusic_album_link') or ''
+    return out
 
 
 def video_id(url):
@@ -180,13 +198,20 @@ def date_published(rel, detail):
 
 
 def get_tracks(release_id, pat, retries=4):
-    """Tracklist for one release. Cached in lore/tracks_cache.json."""
+    """Tracklist for one release. Cached in lore/tracks_cache.json.
+
+    A cached list is reused when it has the per-song link key and at least one
+    link. It is re-fetched when it predates that key or holds no links at all: a
+    release first read while still "submitted" caches empty links, and treating
+    that as final meant it could never gain them, however long it had been live.
+
+    An EMPTY result never replaces a non-empty cache. ONCE returns no tracks for
+    a release it has not published yet; writing that over a real tracklist is
+    how a good one gets destroyed by a routine sync. When the fetch is empty the
+    cached copy (if any) is returned instead, so the card keeps its songs.
+    """
     cache = load_json(TRACKS_FILE, {})
     cached = cache.get(release_id)
-    # Re-fetch when the cached copy predates the per-song youtube_link key, or
-    # when it holds no links at all. A release first fetched while it was still
-    # "submitted" caches empty links; treating that as final meant it could
-    # never gain them, however long it had been live on YouTube Music.
     if cached and all('youtube_link' in t for t in cached) \
             and any(t.get('youtube_link') for t in cached):
         return cached
@@ -215,6 +240,10 @@ def get_tracks(release_id, pat, retries=4):
                     'ytmusic_video_id': vid or '',
                 })
             tracks.sort(key=lambda t: t['track_number'])
+            if not tracks:
+                # ONCE knows the release but not its tracks yet. Keep whatever
+                # we already had rather than overwriting it with nothing.
+                return cached or []
             cache[release_id] = tracks
             TRACKS_FILE.parent.mkdir(parents=True, exist_ok=True)
             TRACKS_FILE.write_text(json.dumps(
@@ -225,7 +254,7 @@ def get_tracks(release_id, pat, retries=4):
                 print(f'  ⚠️  tracklist failed for {release_id}: {e}')
             else:
                 time.sleep(5 * (attempt + 1))
-    return []
+    return cached or []
 
 
 def scrape_albums():
@@ -273,6 +302,32 @@ def main():
     manual = {norm(k): v for k, v in load_json(MANUAL_FILE, {}).items()
               if not k.startswith('_')}
     cache = load_json(CACHE_FILE, {})
+    enriched = load_enriched()
+    # What the last run of this script resolved for each album, so a release
+    # that comes back empty from ONCE on one run does not lose the date and
+    # links it already had: the card would flip back to "Coming soon".
+    previous = {norm(a.get('album_name')): a
+                for a in (load_json(OUT, {}).get('albums') or [])}
+    # release id -> songs / track artwork from lore/songs.json, the page's own
+    # rows. Read before songs.json is rewritten, as a last place to find a song
+    # list or a sleeve when ONCE returns neither for a release.
+    catalog, tracks_by_id = {}, {}
+    for row in load_json(Path('lore/songs.json'), []) or []:
+        if not isinstance(row, dict):
+            continue
+        key = norm(row.get('album_name') or row.get('song_name'))
+        if key and row.get('album_link'):
+            catalog.setdefault(key, {})
+            catalog[key].setdefault('album_link', row['album_link'])
+        if key and row.get('cover_art'):
+            catalog.setdefault(key, {})
+            catalog[key].setdefault('cover_art', row['cover_art'])
+        if key and row.get('songs'):
+            catalog.setdefault(key, {})
+            catalog[key].setdefault('songs', row['songs'])
+        rid_row = row.get('release_id')
+        if rid_row and row.get('songs'):
+            tracks_by_id.setdefault(rid_row, row['songs'])
 
     releases = get_releases(pat)
     print(f'{len(releases)} releases on ONCE')
@@ -285,15 +340,27 @@ def main():
         known = cache.get(rid, {})
         over = manual.get(norm(title), {})
 
-        # Album playlist: manual first, then the scraped page
+        # Album playlist: manual first, then the QA'd lookup, then the cache,
+        # then the scraped page. Same precedence as FINAL_SYNC.py, so a release
+        # ONCE links to YouTube Music is not written here as "Coming soon".
         album_url = over.get('album_link') or ''
+        if not album_url:
+            album_url = enriched.get(norm(title)) or ''
         if not album_url:
             album_url = as_album_url(known.get('youtube_url'))
         if not album_url:
             pid = scraped.get(norm(title))
             album_url = f'https://music.youtube.com/playlist?list={pid}' if pid else ''
 
-        track_url = over.get('youtube_link') or known.get('youtube_url') or ''
+        old = previous.get(norm(title)) or {}
+        keep = catalog.get(norm(title)) or {}
+        # A release ONCE answered nothing for on this run (a timeout looks like
+        # "no link") keeps the link it already had, instead of flipping back to
+        # "Coming soon".
+        album_url = album_url or old.get('album_link') or ''
+        track_url = (over.get('youtube_link') or known.get('youtube_url')
+                     or old.get('youtube_link')
+                     or as_album_url(old.get('album_link')) or '')
 
         # song name -> direct track URL, when we already know it
         by_title = {norm(v.get('title')): v.get('youtube_url')
@@ -305,18 +372,40 @@ def main():
         for s in songs:
             if not s.get('youtube_link'):
                 s['youtube_link'] = by_title.get(norm(s['song_name']), '')
+        if not songs:
+            # ONCE returned no tracklist for a release it already listed (a
+            # timeout answers the same way). Keep the songs we had instead of
+            # rewriting the album as "tracklist not published yet".
+            songs = keep.get('songs') or tracks_by_id.get(rid) or []
 
-        # Cover art needs a *video* id. An album playlist URL carries only
-        # list=, so fall back to the first track's video id — otherwise a
-        # release whose only link is a playlist gets no artwork at all.
-        vid = (video_id(track_url) or video_id(album_url)
-               or next((video_id(s.get('youtube_link')) for s in songs
-                        if video_id(s.get('youtube_link'))), ''))
-        cover = f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg' if vid else ''
+        # Cover art is the RELEASE's own sleeve. That is the QA'd square image
+        # when the lookup has one; otherwise the thumbnail of the release's own
+        # video (track_url / album_url), which is the artwork YouTube shows for
+        # it. Never a random track's still: that is a different picture.
+        # A release with neither keeps no cover and the page shows the logo.
+        cover = keep.get('cover_art') or ''
+        if not cover:
+            vid = video_id(track_url) or video_id(album_url)
+            if not vid:
+                # the releases page's own video for this release, then a video
+                # ONCE already gave us for it — the card's artwork before it
+                # was live
+                vid = (scraped.get(norm(title)) or {}).get('video_id') or ''
+            if not vid:
+                m = re.search(r'/vi/([A-Za-z0-9_-]{11})', known.get('cover_art') or '')
+                vid = m.group(1) if m else ''
+            cover = f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg' if vid else ''
+
+        # A track's still is NOT the album art (see above). Only keep a video
+        # thumbnail that was deliberately stored as this album's cover last run.
+        old_cover = old.get('cover_art') or ''
+        if not cover and ('ytimg' in old_cover or 'scdn.co' in old_cover):
+            cover = old_cover
 
         print(f'[{i}/{len(releases)}] {title[:44]:44} {len(songs)} song(s)')
 
-        published = date_published(rel, get_release(rid, pat))
+        published = (date_published(rel, get_release(rid, pat))
+                     or old.get('date_published') or '')
 
         albums.append({
             'album_name': title,
@@ -360,7 +449,7 @@ def main():
         except Exception as e:
             print(f'    ! link dump unreadable: {e}')
 
-    albums.sort(key=lambda a: a['date_published'], reverse=True)
+    albums.sort(key=lambda a: a['date_published'] or '', reverse=True)
 
     payload = {
         'generated_at': datetime.now(timezone.utc).isoformat(timespec='seconds'),
@@ -376,6 +465,11 @@ def main():
     print(f'\n→ {OUT}')
     print(f'  {len(albums)} albums, {payload["song_count"]} songs')
     print(f'  {with_album} with an album playlist link')
+    no_cover = [a['album_name'] for a in albums if not a['cover_art']]
+    if no_cover:
+        print(f'  {len(no_cover)} without a cover — the page shows the logo')
+        for name in no_cover:
+            print(f'     - {name}')
 
 
 if __name__ == '__main__':

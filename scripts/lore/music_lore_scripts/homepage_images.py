@@ -153,8 +153,13 @@ def _art_box(im, tol=24):
     return left, top, right, bottom
 
 
-def pick(count=COUNT, rng=None):
+def pick(count=COUNT, rng=None, last=()):
     """Choose `count` albums (no repeats), download their covers, stamp the run.
+
+    `last` is the pick the previous run stamped. It is only a nudge: the new
+    pick avoids those albums when there are others to choose from, so two runs
+    back to back never show the same sleeves. The choice also does not use a
+    seed, so restarting the process does not repeat it either.
 
     Returns the list of stamped records. Raises nothing for a single bad
     cover — that slot is skipped — but raises FileNotFoundError when there is
@@ -168,6 +173,10 @@ def pick(count=COUNT, rng=None):
         raise RuntimeError('no albums with cover art in albums.json')
 
     rng = rng or random.SystemRandom()
+    skip = {str(name).strip() for name in (last or ()) if name}
+    pool = [a for a in albums if a.get('album_name') not in skip]
+    if len(pool) >= min(count, len(albums)):
+        albums = pool
     chosen = rng.sample(albums, min(count, len(albums)))
 
     os.makedirs(COVERS, exist_ok=True)
