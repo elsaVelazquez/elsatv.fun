@@ -80,10 +80,19 @@ Run these from the **repo root** as well — they read and write
 | 5    | `ocr_multi.py`        | `images/`                    | `ocr_extra.json` (tesseract, multi-pass)      |
 | 6    | `ocr_llm_openai.py`   | `images/`                    | `llm_text.json` (vision model, verbatim)      |
 | 7    | `stamp_images.py`     | `images/`                    | `datestamped/` (date bar on top)              |
-| 8    | `build_day_index.py`  | all of the above             | `days.json`                                   |
-| 9    | `build_posts_html.py` | `days.json`                  | `posts.html`                                  |
+| 8    | `backfill_quality.py` | the three OCR files          | `quality.json` (noise marked, honest counts)  |
+| 9    | `build_day_index.py`  | all of the above             | `days.json`                                   |
+| 10   | `build_posts_html.py` | `days.json`                  | `posts.html`                                  |
 
-Only steps 1–3 hit the network. Steps 4–9 are local, free, and re-runnable.
+Only steps 1–3 hit the network, and step 6 costs money (capped by
+`--max-cost`, for the whole run). Steps 4–5 and 7–10 are local, free, and
+re-runnable.
+
+An image is queued for the vision model (step 6) **only** when `llm_text.json`
+has no entry for it — a tesseract reading does not put it back in that queue.
+`recover_llm_text.py --check` verifies `llm_text.json` against the vision text
+embedded in `posts.html`, and `--write` restores anything missing, with no API
+calls and no re-reading.
 
 `ocr_llm.py` (Gemini) is **not used** — the key in `.env` is a Google Cloud key
 that the Gemini API rejects. `ocr_llm_openai.py` is the one with the cost caps,

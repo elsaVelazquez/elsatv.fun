@@ -206,7 +206,7 @@ venv/bin/python scripts/lore/yt_posts_lore_scripts/build_posts_html.py
 
 DO NOT change the process for this as of Dec 3, 2026, it is working perfectly
 use these commands to update https://elsatv.fun/posts.html:
-
+uSE THIS ONE
 ```sh
 venv/bin/python scripts/lore/yt_posts_lore_scripts/sync_posts.py
 git add posts.html
@@ -215,9 +215,29 @@ git push origin main
 open "https://elsatv.fun/posts.html"
 ```
 
+How the sync decides what is new (the OCR queue):
+
+- An image is queued for the **vision model** only if `llm_text.json` has no
+  entry for it. A tesseract reading alone does **not** count as read for the
+  vision pass — that used to re-queue the whole archive every day at $0.50.
+- `--max-cost` is for the **whole run** (one vision call, newest posts first),
+  and each run only ever queues the images still missing from `llm_text.json`,
+  so the queue shrinks instead of refilling.
+- `backfill_quality.py` runs every sync, is free, and writes `quality.json`:
+  how many images have a real reading, how many are only vision (tesseract
+  returned noise), and how many still need the vision pass.
+
+If a cron run reports "push failed", the commit is on the Mac but not on GitHub.
+From a Terminal in the repo: `git push origin main`. (The cron wrapper now
+retries the push three times and stores the GitHub token in the keychain, so
+this should not come back. The token entry is a **credential** — never copy it
+into a file, an email or anything that is published.)
+
 use this to update the  https://elsatv.fun/kissingface.html
 
 DO NOT change the process for this as of Dec 3, 2026, it is working perfectly
+
+USE THIS ONE
 ```sh
 venv/bin/python scripts/lore/music_lore_scripts/sync_music.py --skip-links
 git add kissingface.html lore/songs.json lore/albums.json lore/tracks_cache.json lore/yt_link_cache.json lore/releases_cache.json lore/release_dates.json
@@ -287,3 +307,15 @@ first: *Upload failed* → *Inspection* → *Delivered to DSP, not published yet
 
 This script only reads. It makes no changes, writes no cache, and does not
 touch git — so it is always safe to run while a sync is going.
+
+
+
+use these instructions
+
+```sh
+venv/bin/python scripts/lore/music_lore_scripts/sync_music.py --skip-links
+git add kissingface.html lore/songs.json lore/albums.json lore/tracks_cache.json lore/yt_link_cache.json lore/releases_cache.json lore/release_dates.json
+git commit -m "Update music page"
+git push origin main
+open "https://elsatv.fun/kissingface.html"
+```

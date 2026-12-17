@@ -1,26 +1,26 @@
 {
-  "picked_at": "2026-11-25T22:07:04Z",
+  "picked_at": "2026-12-17T04:06:30Z",
   "covers": [
     {
       "slot": 1,
       "file": "lore/covers/home_cover_1.jpg",
-      "album_name": "Deuteronomy Jubilee.exe",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_n6btIClkxAtd6rxjIEllSK5O--DUpuLH0",
-      "album_slug": "deuteronomy-jubilee-exe"
+      "album_name": "Pay Pi Pipers",
+      "album_link": "https://music.youtube.com/watch?v=wj6kpsi9G1E",
+      "album_slug": "pay-pi-pipers"
     },
     {
       "slot": 2,
       "file": "lore/covers/home_cover_2.jpg",
-      "album_name": "Next Chapter On Becoming",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lcpbkHeXG5RH70ZWJZkFw_173PDH9lFg0",
-      "album_slug": "next-chapter-on-becoming"
+      "album_name": "Bombastic Schtick",
+      "album_link": "https://music.youtube.com/watch?v=3JsLepzLbyY",
+      "album_slug": "bombastic-schtick"
     },
     {
       "slot": 3,
       "file": "lore/covers/home_cover_3.jpg",
-      "album_name": "I Make Me Thoth Vortex Eight Four One",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mfEZ4lWwspBBrs_pyM6SMglKY6yDg9jWA",
-      "album_slug": "i-make-me-thoth-vortex-eight-four-one"
+      "album_name": "Already Home",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nzjSOfyXTurYrNzNQEm8ha0cCgoTkOXoQ",
+      "album_slug": "already-home"
     }
   ]
 }

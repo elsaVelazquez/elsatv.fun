@@ -3,8 +3,11 @@
 build_posts_html.py — turn days.json into a self-contained, browsable page.
 
     venv/bin/python scripts/lore/yt_posts_lore_scripts/build_posts_html.py
+    venv/bin/python scripts/lore/yt_posts_lore_scripts/build_posts_html.py \
+        --fallback-base https://img.elsatv.fun
 
 Reads  lore/YTelsaTVposts/days.json
+       lore/YTelsaTVposts/index.json      (optional: the original image URLs)
 Writes lore/YTelsaTVposts/posts.html   (canonical, folder-relative copy)
        posts.html                      (same page at the repo root: the
                                         homepage link and the public URL)
@@ -39,8 +42,15 @@ No external requests: fonts are system fonts, the zoom is ~40 lines of JS.
 import argparse
 import html
 import json
+import sys
+from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
+from typing import Iterable, Mapping
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from lore_io import read_json                                   # noqa: E402
 
 ROOT = Path('lore/YTelsaTVposts')
 DAYS = ROOT / 'days.json'
@@ -97,23 +107,52 @@ CDN_SIZE = '=s800'
 FALLBACK_BASE = ''
 FALLBACK_DIR = 'web'
 FALLBACK_EXT = '.webp'
-# If the uploaded files sit directly in the bucket root instead of a web/
-# prefix, pass --fallback-dir '' on the command line.
-FALLBACK_SUBPREFIX = ''
+
+# How many of the newest days the sticky header offers as jump links.
+JUMP_COUNT = 8
 
 
-# --------------------------------------------------------------------------- #
-def esc(text):
+# --------------------------------------------------------------------------- configuration
+@dataclass(frozen=True)
+class ImageHost:
+    """Where the fallback copies of the images live, and under which prefix.
+
+    An empty `base` is the default and means "no fallback markup at all": the
+    bucket may not exist yet, and then nothing about the page changes.
+    """
+    base: str = FALLBACK_BASE
+    prefix: str = FALLBACK_DIR
+    ext: str = FALLBACK_EXT
+
+    def url(self, filename: str) -> str:
+        """This file's copy on the bucket, or '' when no bucket is configured."""
+        if not self.base or not filename:
+            return ''
+        # The bucket holds the WebP re-encode, not the original: same stem, new
+        # suffix (web_images.py writes <stem>.webp for every file in datestamped/).
+        stem = filename.rsplit('.', 1)[0] if '.' in filename else filename
+        parts = [self.base.rstrip('/')]
+        if self.prefix:
+            parts.append(self.prefix.strip('/'))
+        parts.append(stem + self.ext)
+        return '/'.join(parts)
+
+
+NO_HOST = ImageHost(base='')
+
+
+# --------------------------------------------------------------------------- helpers
+def esc(text) -> str:
     """HTML-escape, and keep the line breaks a post actually had."""
     return html.escape(text or '').replace('\n', '<br>')
 
 
-def image_path(img):
+def image_path(img: Mapping) -> str:
     """Stamped copy if we have one, original otherwise."""
     return img.get('stamped') or f"{IMG_FALLBACK}/{img.get('file', '')}"
 
 
-def cdn_path(url):
+def cdn_path(url: str) -> str:
     """A yt3/yt4 ggpht URL at CDN_SIZE, or '' if it is not one.
 
     The stored URL ends in a size token like =s0; swapping it for =s800 asks
@@ -126,138 +165,34 @@ def cdn_path(url):
     return head + CDN_SIZE
 
 
-def fallback_path(img):
-    """This file's URL on the R2 bucket, or '' when no bucket is configured.
+def is_absolute(url: str) -> bool:
+    return bool(url) and url.startswith(('http://', 'https://'))
 
-    Only the stamped copy is uploaded — the one with the date bar — so the
-    public page shows the date even in the picture, not just in the text line
-    underneath it.
+
+def cdn_urls_by_file(index: Mapping) -> dict[str, str]:
+    """{image file: original YouTube URL} from index.json.
+
+    The two lists are parallel — image_files[n] came from image_urls[n] when
+    archive_posts.py downloaded them — so the file index is the join key. A file
+    whose position has no matching URL simply gets no entry.
     """
-    if not FALLBACK_BASE:
-        return ''
-    name = img.get('file', '')
-    if not name:
-        return ''
-    # The bucket holds the WebP re-encode, not the original: same stem, new
-    # suffix (web_images.py writes <stem>.webp for every file in datestamped/).
-    stem = name.rsplit('.', 1)[0] if '.' in name else name
-    parts = [FALLBACK_BASE.rstrip('/')]
-    if FALLBACK_SUBPREFIX:
-        parts.append(FALLBACK_SUBPREFIX.strip('/'))
-    parts.append(stem + FALLBACK_EXT)
-    return '/'.join(parts)
+    urls: dict[str, str] = {}
+    for post in index.get('posts', []):
+        for name, url in zip(post.get('image_files') or [],
+                             post.get('image_urls') or []):
+            if name and url:
+                urls[name] = url
+    return urls
 
 
-def render_image(img, idx, post=None):
-    """
-    One image, plus the text found inside it.
-
-    `loading="lazy"` is deliberately NOT used: these files have no width/height
-    in the markup, so a lazy image in a tall page never enters the viewport,
-    never loads, and collapses to a 2px sliver. Loading eagerly plus the CSS
-    aspect-ratio keeps the layout stable without measuring anything.
-    """
-    # CDN sentinel: 'youtube' in index.json means the URL is a real yt3.ggpht
-    # URL. Anything else (a local path, the string 'webp', etc.) is not an
-    # absolute URL, so it must never win over the local file.
-    cdn = img.get('cdn') or ''
-    src = cdn if cdn.startswith(('http://', 'https://')) else image_path(img)
-    fallback = fallback_path(img)
-    fallback_attr = (f'\n                 data-fallback="{html.escape(fallback)}"'
-                     if fallback else '')
-
-    # Order matters and is the user's: the LLM read comes first, then the first
-    # tesseract pass, then the multi-pass reading. All three are verbatim.
-    #
-    # Each block carries a coloured badge naming the reader that produced it,
-    # because the point is to show the different engines side by side: a vision
-    # model sees what tesseract cannot (text burned over a busy photo) and
-    # tesseract sees what a model paraphrases away. The label lives OUTSIDE the
-    # text so the transcription itself stays untouched and copy-pasteable.
-    def block(kind, label, text):
-        return (f'<div class="ocr {kind}">'
-                f'<span class="badge">{label}</span>'
-                f'<span class="said">{esc(text)}</span></div>')
-
-    blocks = []
-    llm = (img.get('llm_text') or '').strip()
-    if llm:
-        blocks.append(block('llm', 'OpenAI · vision', llm))
-    ocr = (img.get('ocr_text') or '').strip()
-    if ocr:
-        blocks.append(block('tess1', 'Tesseract · pass 1', ocr))
-    extra = (img.get('ocr_extra') or '').strip()
-    if extra:
-        blocks.append(block('tess2', 'Tesseract · multi-pass', extra))
-    text_html = ''.join(blocks)
-
-    # The date, as text under the image. This is the point of the whole
-    # exercise: what was said, and WHEN it was said. Keeping it in the markup
-    # means it survives even when the photo itself is served without the black
-    # date bar (the public page points at YouTube's copy of the picture, which
-    # has no bar), it is searchable, and it is selectable for copy/paste.
-    date_html = ''
-    if post and post.get('published'):
-        iso = post.get('published_iso', '')
-        stamp = f'<time datetime="{html.escape(iso)}">{esc(post["published"])}</time>'
-        if post.get('url'):
-            stamp = (f'<a href="{html.escape(post["url"])}" target="_blank"'
-                     f' rel="noopener">{stamp}</a>')
-        date_html = f'<div class="shot-date">{stamp}</div>'
-
-    return f'''
-        <figure class="shot">
-          <a href="{html.escape(src)}" class="zoom" data-i="{idx}">
-            <img src="{html.escape(src)}"{fallback_attr}
-                 alt="{html.escape(img.get('file', ''))}">
-          </a>
-          {date_html}
-          {text_html}
-        </figure>'''
+def iter_images(payload: Mapping) -> Iterable[Mapping]:
+    """Every image entry on every post of every day, in page order."""
+    for day in payload.get('days', {}).values():
+        for post in day.get('posts', []):
+            yield from post.get('images') or []
 
 
-def render_comments(comments):
-    if not comments:
-        return '<p class="none">—</p>'
-    rows = []
-    for c in comments:
-        cls = 'reply' if c.get('is_reply') else 'comment'
-        likes = (f'<span class="likes">♥ {esc(c["likes"])}</span>'
-                 if c.get('likes') else '')
-        rows.append(
-            f'<div class="{cls}">'
-            f'<div class="who">{esc(c.get("author", ""))}'
-            f'<span class="when">{esc(c.get("published", ""))}</span></div>'
-            f'<div class="what">{esc(c.get("text", ""))}</div>'
-            f'{likes}</div>')
-    return ''.join(rows)
-
-
-def render_post(post):
-    tags = ''.join(f'<span class="tag">{esc(t)}</span>'
-                   for t in (post.get('hashtags') or []))
-    imgs = ''.join(render_image(i, n, post)
-                   for n, i in enumerate(post.get('images') or []))
-    if not imgs:
-        imgs = '<p class="none">no image</p>'
-    likes = (f'<span class="likes">♥ {esc(post["likes"])}</span>'
-             if post.get('likes') else '')
-    return f'''
-      <article class="post">
-        <div class="col copy">
-          <div class="stamp">{esc(post.get('published', ''))}</div>
-          <p class="body">{esc(post.get('text', ''))}</p>
-          <div class="tags">{tags}</div>
-          <div class="meta">{likes}
-            <a href="{html.escape(post.get('url', '#'))}" target="_blank"
-               rel="noopener">on YouTube ↗</a></div>
-        </div>
-        <div class="col shots">{imgs}</div>
-        <div class="col talk">{render_comments(post.get('comments'))}</div>
-      </article>'''
-
-
-def anchor_id(key):
+def anchor_id(key: str) -> str:
     """The id a day is reachable at: d-YYYY-MM-DD.
 
     Already matches the homepage's links, so nothing there needs to change.
@@ -265,39 +200,6 @@ def anchor_id(key):
     return f'd-{key}'
 
 
-# How many of the newest days the sticky header offers as jump links.
-JUMP_COUNT = 8
-
-
-def render_jump(payload):
-    """'Newest → oldest' shortcuts in the sticky header, plus one back
-    to the homepage. Plain links: no JS needed, they work on any browser."""
-    days = list(payload.get('days', {}).items())[:JUMP_COUNT]
-    if not days:
-        return ''
-    first = days[0]
-    links = ''.join(
-        f'<a href="#{html.escape(anchor_id(k))}">{esc(d.get("display", k))}</a>'
-        for k, d in days)
-    last = list(payload.get('days', {}).items())
-    oldest = ''
-    if len(last) > JUMP_COUNT:
-        ok, od = last[-1]
-        oldest = (f'<a href="#{html.escape(anchor_id(ok))}"'
-                  f' title="Jump to the oldest posts">oldest</a>')
-    return (f'<div class="jump"><span>jump to</span>{links}{oldest}</div>')
-
-
-def render_day(key, day):
-    return f'''
-    <section class="day" id="{html.escape(anchor_id(key))}">
-      <h2><time datetime="{key}">{esc(day.get('display', key))}</time>
-        <span class="count">{len(day.get('posts', []))} post(s)</span></h2>
-      {''.join(render_post(p) for p in day.get('posts', []))}
-    </section>'''
-
-
-# --------------------------------------------------------------------------- #
 CSS = '''
 :root{--bg:#0a0c08;--panel:#141912;--line:#303a2d;--fg:#f5f6f0;--dim:#6f7d66;
 --acc:#5ff2d0;--lime:#b8ff43}
@@ -446,6 +348,7 @@ padding:1px 5px;font:inherit;font-size:.72rem;color:var(--fg)}
 }
 '''
 
+
 JS = r'''
 (function(){
   // If a picture fails to load from where it was first pointed, try its own
@@ -593,14 +496,160 @@ JS = r'''
 '''
 
 
-def build_page(payload, remote_images=False):
-    days = payload.get('days', {})
-    # NOTE: the `cdn` key set in main() is intentionally NOT stripped here.
-    # render_image() already prefers it only when it is an absolute URL, so the
-    # local copy still shows datestamped/ files from disk (it opens with
-    # file://, where a remote URL is useless) while the public copy — where
-    # those relative paths cannot resolve on GitHub Pages — gets the CDN.
-    body = ''.join(render_day(k, d) for k, d in days.items())
+# --------------------------------------------------------------------------- rendering
+def render_image(img: Mapping, idx: int, post: Mapping | None = None,
+                 host: ImageHost = NO_HOST) -> str:
+    """
+    One image, plus the text found inside it.
+
+    `loading="lazy"` is deliberately NOT used: these files have no width/height
+    in the markup, so a lazy image in a tall page never enters the viewport,
+    never loads, and collapses to a 2px sliver. Loading eagerly plus the CSS
+    aspect-ratio keeps the layout stable without measuring anything.
+    """
+    # CDN sentinel: 'youtube' in index.json means the URL is a real yt3.ggpht
+    # URL. Anything else (a local path, the string 'webp', etc.) is not an
+    # absolute URL, so it must never win over the local file. The local copy of
+    # the page opens with file://, where a remote URL would be useless anyway.
+    cdn = img.get('cdn') or ''
+    src = cdn if is_absolute(cdn) else image_path(img)
+    fallback = host.url(img.get('file', ''))
+    fallback_attr = (f'\n                 data-fallback="{html.escape(fallback)}"'
+                     if fallback else '')
+
+    # Order matters and is the user's: the LLM read comes first, then the first
+    # tesseract pass, then the multi-pass reading. All three are verbatim.
+    #
+    # Each block carries a coloured badge naming the reader that produced it,
+    # because the point is to show the different engines side by side: a vision
+    # model sees what tesseract cannot (text burned over a busy photo) and
+    # tesseract sees what a model paraphrases away. The label lives OUTSIDE the
+    # text so the transcription itself stays untouched and copy-pasteable.
+    def block(kind: str, label: str, text: str) -> str:
+        return (f'<div class="ocr {kind}">'
+                f'<span class="badge">{label}</span>'
+                f'<span class="said">{esc(text)}</span></div>')
+
+    blocks = []
+    for kind, label, field in READERS:
+        text = (img.get(field) or '').strip()
+        if text:
+            blocks.append(block(kind, label, text))
+    text_html = ''.join(blocks)
+
+    # The date, as text under the image. This is the point of the whole
+    # exercise: what was said, and WHEN it was said. Keeping it in the markup
+    # means it survives even when the photo itself is served without the black
+    # date bar (the public page points at YouTube's copy of the picture, which
+    # has no bar), it is searchable, and it is selectable for copy/paste.
+    date_html = ''
+    if post and post.get('published'):
+        iso = post.get('published_iso', '')
+        stamp = f'<time datetime="{html.escape(iso)}">{esc(post["published"])}</time>'
+        if post.get('url'):
+            stamp = (f'<a href="{html.escape(post["url"])}" target="_blank"'
+                     f' rel="noopener">{stamp}</a>')
+        date_html = f'<div class="shot-date">{stamp}</div>'
+
+    return f'''
+        <figure class="shot">
+          <a href="{html.escape(src)}" class="zoom" data-i="{idx}">
+            <img src="{html.escape(src)}"{fallback_attr}
+                 alt="{html.escape(img.get('file', ''))}">
+          </a>
+          {date_html}
+          {text_html}
+        </figure>'''
+
+
+# Which reading is shown, under which badge, from which field of the image entry:
+# (css class, badge text, days.json field). This order is the user's.
+READERS: tuple[tuple[str, str, str], ...] = (
+    ('llm', 'OpenAI · vision', 'llm_text'),
+    ('tess1', 'Tesseract · pass 1', 'ocr_text'),
+    ('tess2', 'Tesseract · multi-pass', 'ocr_extra'),
+)
+
+
+def render_comments(comments: Iterable[Mapping] | None) -> str:
+    if not comments:
+        return '<p class="none">—</p>'
+    rows = []
+    for c in comments:
+        cls = 'reply' if c.get('is_reply') else 'comment'
+        likes = (f'<span class="likes">♥ {esc(c["likes"])}</span>'
+                 if c.get('likes') else '')
+        rows.append(
+            f'<div class="{cls}">'
+            f'<div class="who">{esc(c.get("author", ""))}'
+            f'<span class="when">{esc(c.get("published", ""))}</span></div>'
+            f'<div class="what">{esc(c.get("text", ""))}</div>'
+            f'{likes}</div>')
+    return ''.join(rows)
+
+
+def render_post(post: Mapping, host: ImageHost = NO_HOST) -> str:
+    tags = ''.join(f'<span class="tag">{esc(t)}</span>'
+                   for t in (post.get('hashtags') or []))
+    imgs = ''.join(render_image(i, n, post, host)
+                   for n, i in enumerate(post.get('images') or []))
+    if not imgs:
+        imgs = '<p class="none">no image</p>'
+    likes = (f'<span class="likes">♥ {esc(post["likes"])}</span>'
+             if post.get('likes') else '')
+    return f'''
+      <article class="post">
+        <div class="col copy">
+          <div class="stamp">{esc(post.get('published', ''))}</div>
+          <p class="body">{esc(post.get('text', ''))}</p>
+          <div class="tags">{tags}</div>
+          <div class="meta">{likes}
+            <a href="{html.escape(post.get('url', '#'))}" target="_blank"
+               rel="noopener">on YouTube ↗</a></div>
+        </div>
+        <div class="col shots">{imgs}</div>
+        <div class="col talk">{render_comments(post.get('comments'))}</div>
+      </article>'''
+
+
+def render_jump(payload: Mapping) -> str:
+    """'Newest → oldest' shortcuts in the sticky header, plus one back
+    to the homepage. Plain links: no JS needed, they work on any browser."""
+    days = list(payload.get('days', {}).items())
+    if not days:
+        return ''
+    newest = days[:JUMP_COUNT]
+    links = ''.join(
+        f'<a href="#{html.escape(anchor_id(k))}">{esc(d.get("display", k))}</a>'
+        for k, d in newest)
+    oldest = ''
+    if len(days) > JUMP_COUNT:
+        oldest_key, _oldest_day = days[-1]
+        oldest = (f'<a href="#{html.escape(anchor_id(oldest_key))}"'
+                  f' title="Jump to the oldest posts">oldest</a>')
+    return (f'<div class="jump"><span>jump to</span>{links}{oldest}</div>')
+
+
+def render_day(key: str, day: Mapping, host: ImageHost = NO_HOST) -> str:
+    return f'''
+    <section class="day" id="{html.escape(anchor_id(key))}">
+      <h2><time datetime="{key}">{esc(day.get('display', key))}</time>
+        <span class="count">{len(day.get('posts', []))} post(s)</span></h2>
+      {''.join(render_post(p, host) for p in day.get('posts', []))}
+    </section>'''
+
+
+# --------------------------------------------------------------------------- page
+def build_page(payload: Mapping, host: ImageHost = NO_HOST) -> str:
+    """The whole document, for one place: the image policy comes in as `host`.
+
+    The `cdn` key on every image entry is intentionally NOT stripped here.
+    render_image() prefers it only when it is an absolute URL, so the local copy
+    still shows datestamped/ files from disk, while the public copy — where
+    those relative paths cannot resolve on GitHub Pages — gets the CDN.
+    """
+    body = ''.join(render_day(k, d, host)
+                   for k, d in payload.get('days', {}).items())
     stats = (f'{payload.get("day_count", 0)} days · '
              f'{payload.get("post_count", 0)} posts · '
              f'{datetime.now():%b %-d, %Y}')
@@ -661,9 +710,8 @@ def build_page(payload, remote_images=False):
 '''
 
 
-# --------------------------------------------------------------------------- #
-def main():
-    global FALLBACK_BASE, FALLBACK_SUBPREFIX
+# --------------------------------------------------------------------------- main
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description='Render days.json into posts.html (twice: local + public).')
     parser.add_argument(
@@ -673,38 +721,39 @@ def main():
              'Empty = no fallback markup.')
     parser.add_argument(
         '--fallback-dir', default=FALLBACK_DIR, metavar='PREFIX',
-        help="Object prefix inside the bucket ('datestamped' by default; "
+        help="Object prefix inside the bucket ('web' by default; "
              "pass '' when the files are at the bucket root).")
-    args = parser.parse_args()
-    FALLBACK_BASE = args.fallback_base.strip()
-    FALLBACK_SUBPREFIX = args.fallback_dir if args.fallback_base else ''
+    return parser.parse_args(argv)
+
+
+def attach_cdn_urls(payload: dict, urls: Mapping[str, str]) -> None:
+    """Give every image entry its CDN URL, in place — the renderer decides if it wins."""
+    for img in iter_images(payload):
+        img['cdn'] = cdn_path(urls.get(img.get('file'), ''))
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = parse_args(argv)
+    base = args.fallback_base.strip()
+    host = ImageHost(base=base, prefix=args.fallback_dir if base else '',
+                     ext=FALLBACK_EXT)
 
     if not DAYS.exists():
-        raise SystemExit('no days.json — run scripts/lore/yt_posts_lore_scripts/build_day_index.py first')
+        raise SystemExit('no days.json — run '
+                         'scripts/lore/yt_posts_lore_scripts/build_day_index.py first')
     payload = json.loads(DAYS.read_text())
+    index = read_json(INDEX, {})
+    attach_cdn_urls(payload, cdn_urls_by_file(index))
 
-    # Map file name -> original YouTube URL, so the public copy can hotlink it.
-    index = json.loads(INDEX.read_text()) if INDEX.exists() else {}
-    urls = {}
-    for post in index.get('posts', []):
-        for name, url in zip(post.get('image_files') or [],
-                             post.get('image_urls') or []):
-            if name and url:
-                urls[name] = url
-    for day in payload.get('days', {}).values():
-        for post in day.get('posts', []):
-            for img in post.get('images', []):
-                img['cdn'] = cdn_path(urls.get(img.get('file'), ''))
-    remote = sum(1 for day in payload.get('days', {}).values()
-                 for post in day.get('posts', [])
-                 for img in post.get('images', [])
-                 if (img.get('cdn') or '').startswith(('http://', 'https://')))
-    total = sum(1 for day in payload.get('days', {}).values()
-                for post in day.get('posts', [])
-                for img in post.get('images', []))
+    total = 0
+    remote = 0
+    for img in iter_images(payload):
+        total += 1
+        if is_absolute(img.get('cdn', '')):
+            remote += 1
 
     # 1. Local copy, in ROOT, next to datestamped/ and images/ — opens from disk.
-    page = build_page(payload, remote_images=False)
+    page = build_page(payload, host)
     OUT.write_text(page, encoding='utf-8')
     print(f'→ {OUT}  (local images)')
 
@@ -712,7 +761,7 @@ def main():
     #    images come from YouTube's CDN, so there is nothing to upload and
     #    nothing for GitHub Pages to store. If an image has no recorded URL it
     #    falls back to the relative path, which simply will not resolve here.
-    root_page = build_page(payload, remote_images=True)
+    root_page = build_page(payload, host)
     # Deliberately NO path rewriting. An earlier version prefixed every leftover
     # relative path with lore/YTelsaTVposts/ because that is where datestamped/
     # and images/ live on this machine — but that folder is gitignored, so on
@@ -724,16 +773,17 @@ def main():
     ROOT_COPY.write_text(root_page, encoding='utf-8')
     print(f'→ {ROOT_COPY}  ({remote}/{total} images from YouTube CDN, '
           f'{total - remote} with no URL)')
-    if FALLBACK_BASE:
-        print(f'  fallback: {FALLBACK_BASE.rstrip("/")}/'
-              f'{"" if not FALLBACK_SUBPREFIX else FALLBACK_SUBPREFIX.strip("/") + "/"}'
+    if base:
+        print(f'  fallback: {base.rstrip("/")}/'
+              f'{"" if not host.prefix else host.prefix.strip("/") + "/"}'
               f'<file>  ({total} image(s))')
     else:
         print('  fallback: none (FALLBACK_BASE is empty — no data-fallback on images)')
 
     print(f'  {payload.get("day_count", 0)} days, '
           f'{payload.get("post_count", 0)} posts, {len(page)/1024:.0f} KB')
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit(main())
