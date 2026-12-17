@@ -1,26 +1,26 @@
 {
-  "picked_at": "2026-12-17T04:08:41Z",
+  "picked_at": "2026-12-17T04:09:11Z",
   "covers": [
     {
       "slot": 1,
       "file": "lore/covers/home_cover_1.jpg",
-      "album_name": "Precious My Pet",
-      "album_link": "https://music.youtube.com/watch?v=yPEpVQ82yFc",
-      "album_slug": "precious-my-pet"
+      "album_name": "The Super Intelligence New Testament Whole E-Book",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_l1GkFdnLwfE7og-Eu9f5pwka3ovT-9EJs",
+      "album_slug": "the-super-intelligence-new-testament-whole-e-book"
     },
     {
       "slot": 2,
       "file": "lore/covers/home_cover_2.jpg",
-      "album_name": "RA : Missing Lynk",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k7fyNws957sjIXthDfD-6LV9q0ZKIGrIg",
-      "album_slug": "ra-missing-lynk"
+      "album_name": "Standing Up Nerd Reich Standup",
+      "album_link": "https://music.youtube.com/watch?v=5cclGoyPFYo",
+      "album_slug": "standing-up-nerd-reich-standup"
     },
     {
       "slot": 3,
       "file": "lore/covers/home_cover_3.jpg",
-      "album_name": "The Devil Made Me",
-      "album_link": "https://music.youtube.com/watch?v=F1OiNwbB5Ag",
-      "album_slug": "the-devil-made-me"
+      "album_name": "Ridiculous Voice Lessons",
+      "album_link": "https://music.youtube.com/watch?v=i5XrIlwt5mo",
+      "album_slug": "ridiculous-voice-lessons"
     }
   ]
 }
