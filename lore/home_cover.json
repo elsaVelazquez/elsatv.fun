@@ -1,26 +1,26 @@
 {
-  "picked_at": "2026-12-17T04:10:59Z",
+  "picked_at": "2026-12-17T04:11:30Z",
   "covers": [
     {
       "slot": 1,
       "file": "lore/covers/home_cover_1.jpg",
-      "album_name": "Magnet Tar Pit Traps",
-      "album_link": "https://music.youtube.com/watch?v=-J3sx9C5r9s",
-      "album_slug": "magnet-tar-pit-traps"
+      "album_name": "\u200b30 Degrees 3 Spaces Laticees",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mSF01UaY0k8YpzHduBuVa53ZPwfe4pJ0I",
+      "album_slug": "30-degrees-3-spaces-laticees"
     },
     {
       "slot": 2,
       "file": "lore/covers/home_cover_2.jpg",
-      "album_name": "The Divine Spiral: Hybrid Birth",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lUrrJ-sWIJaKb8aUYiJQJzVs2z9nw3F3A",
-      "album_slug": "the-divine-spiral-hybrid-birth"
+      "album_name": "Hot Neon Teachers Me Teach",
+      "album_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM",
+      "album_slug": "hot-neon-teachers-me-teach"
     },
     {
       "slot": 3,
       "file": "lore/covers/home_cover_3.jpg",
-      "album_name": "Nine Eleven Elve Rings Vortex",
-      "album_link": "https://music.youtube.com/watch?v=Cd5gIYWgvyE",
-      "album_slug": "nine-eleven-elve-rings-vortex"
+      "album_name": "Scalar Spiral: The Book of NaN Sense",
+      "album_link": "https://music.youtube.com/watch?v=bNzoULwaeqE",
+      "album_slug": "scalar-spiral-the-book-of-nan-sense"
     }
   ]
 }
