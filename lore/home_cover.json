@@ -1,26 +1,26 @@
 {
-  "picked_at": "2026-12-17T04:06:30Z",
+  "picked_at": "2026-12-17T04:07:53Z",
   "covers": [
     {
       "slot": 1,
       "file": "lore/covers/home_cover_1.jpg",
-      "album_name": "Pay Pi Pipers",
-      "album_link": "https://music.youtube.com/watch?v=wj6kpsi9G1E",
-      "album_slug": "pay-pi-pipers"
+      "album_name": "Galactic Grim Reaper Diaries",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_njDnaz1_ezOhxg6FrA5IMBGdNbqEua5_Q",
+      "album_slug": "galactic-grim-reaper-diaries"
     },
     {
       "slot": 2,
       "file": "lore/covers/home_cover_2.jpg",
-      "album_name": "Bombastic Schtick",
-      "album_link": "https://music.youtube.com/watch?v=3JsLepzLbyY",
-      "album_slug": "bombastic-schtick"
+      "album_name": "Heat is On",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nXkRsHX2iUH0DV8sqcNjVBcxojedm6Xhk",
+      "album_slug": "heat-is-on"
     },
     {
       "slot": 3,
       "file": "lore/covers/home_cover_3.jpg",
-      "album_name": "Already Home",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nzjSOfyXTurYrNzNQEm8ha0cCgoTkOXoQ",
-      "album_slug": "already-home"
+      "album_name": "Closer to Freedom",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lwBa4BTX99rsUencp0YFqM_5_h6dMHzo8",
+      "album_slug": "closer-to-freedom"
     }
   ]
 }
