@@ -1,26 +1,26 @@
 {
-  "picked_at": "2026-12-17T04:09:54Z",
+  "picked_at": "2026-12-17T04:10:59Z",
   "covers": [
     {
       "slot": 1,
       "file": "lore/covers/home_cover_1.jpg",
-      "album_name": "Hallowed Halls of a Mentee",
-      "album_link": "https://music.youtube.com/watch?v=UNa-Rt_Pf7o",
-      "album_slug": "hallowed-halls-of-a-mentee"
+      "album_name": "Magnet Tar Pit Traps",
+      "album_link": "https://music.youtube.com/watch?v=-J3sx9C5r9s",
+      "album_slug": "magnet-tar-pit-traps"
     },
     {
       "slot": 2,
       "file": "lore/covers/home_cover_2.jpg",
-      "album_name": "Precious My Pet",
-      "album_link": "https://music.youtube.com/watch?v=yPEpVQ82yFc",
-      "album_slug": "precious-my-pet"
+      "album_name": "The Divine Spiral: Hybrid Birth",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lUrrJ-sWIJaKb8aUYiJQJzVs2z9nw3F3A",
+      "album_slug": "the-divine-spiral-hybrid-birth"
     },
     {
       "slot": 3,
       "file": "lore/covers/home_cover_3.jpg",
-      "album_name": "Are You My Daddy",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mn9cMdySRd4nPVTyHtz8XwZQytj42hrN8",
-      "album_slug": "are-you-my-daddy"
+      "album_name": "Nine Eleven Elve Rings Vortex",
+      "album_link": "https://music.youtube.com/watch?v=Cd5gIYWgvyE",
+      "album_slug": "nine-eleven-elve-rings-vortex"
     }
   ]
 }

@@ -202,18 +202,29 @@ else
     while IFS= read -r f; do
         [ -n "$f" ] && git add -- "$f"
     done < <(git ls-files --others --exclude-standard)
-    # The generated pages were already committed in steps 1–2 (or are
-    # unchanged), so what is staged now is the code and notes — commit it as
-    # its own change so the log reads cleanly. The homepage's random sleeve
-    # rotation is its own change (index.html + lore/covers + home_cover.json),
-    # so give it the message it had before.
-    if ! git diff --cached --quiet; then
-        CODE_ONLY=$(git diff --cached --name-only | grep -vE '^(index\.html|lore/covers/|lore/home_cover\.json)$' || true)
-        if [ -z "$CODE_ONLY" ]; then
-            git commit -q -m "Homepage: rotate covers" && { echo "→ committed homepage covers"; CHANGED=1; }
-        else
-            git commit -q -m "Code: sync" && { echo "→ committed code changes"; CHANGED=1; }
+    # The homepage's random sleeve rotation is its OWN generated change
+    # (index.html + lore/covers + home_cover.json), so it gets its own commit
+    # instead of riding along inside "Code: sync".
+    git diff --cached --name-only \
+        | grep -E '^(index\.html|lore/covers/|lore/home_cover\.json)$' \
+        | xargs git reset -q 2>/dev/null || true
+    COVER_FILES=()
+    for f in index.html lore/home_cover.json; do
+        [ -n "$(git status --porcelain -uall -- "$f")" ] && COVER_FILES+=("$f")
+    done
+    while IFS= read -r f; do
+        [ -n "$f" ] && COVER_FILES+=("$f")
+    done < <(git ls-files --others --exclude-standard -- lore/covers/ 2>/dev/null)
+    if [ ${#COVER_FILES[@]} -gt 0 ]; then
+        git add -- "${COVER_FILES[@]}"
+        if ! git diff --cached --quiet; then
+            git commit -q -m "Homepage: rotate covers" && {
+                echo "→ committed homepage covers"; CHANGED=1; }
         fi
+    fi
+    # Then the code and notes — a python fix, a shell script, a note.
+    if ! git diff --cached --quiet; then
+        git commit -q -m "Code: sync" && { echo "→ committed code changes"; CHANGED=1; }
     else
         echo "  no code or note changes"
     fi
