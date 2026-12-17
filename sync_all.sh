@@ -51,7 +51,7 @@ else
 fi
 
 # --------------------------------------------------------------------------- #
-# args
+# args — parsed AFTER the lock re-exec below, so the flags survive it
 # --------------------------------------------------------------------------- #
 DO_POSTS=1
 MUSIC_LOOKUP=0        # 0 = --skip-links (fast, default), 1 = also look up links
@@ -59,21 +59,6 @@ MAX_COST=0.50
 DO_PUSH=1
 DRY_RUN=0
 DO_OPEN=1
-while [ $# -gt 0 ]; do
-    case "$1" in
-        --no-posts) DO_POSTS=0 ;;
-        --music)    MUSIC_LOOKUP=1 ;;
-        --max-cost) MAX_COST="$2"; shift ;;
-        --no-push)  DO_PUSH=0 ;;
-        --dry-run)  DRY_RUN=1 ;;
-        --no-open)  DO_OPEN=0 ;;
-        -h|--help)  sed -n '2,40p' "$0"; exit 0 ;;
-        *) echo "unknown argument: $1 (try --help)" >&2; exit 2 ;;
-    esac
-    shift
-done
-[ "${SKIP_PUSH:-0}" = "1" ] && DO_PUSH=0
-if [ "${NO_OCR:-0}" = "1" ]; then MAX_COST=0; fi
 
 # --------------------------------------------------------------------------- #
 # one run at a time — a second run says so and exits cleanly (not an error)
@@ -92,6 +77,22 @@ os.set_inheritable(lock.fileno(), True)
 os.execv("/bin/bash", ["/bin/bash", sys.argv[1], *sys.argv[2:]])
 ' "$0" "$@"
 fi
+
+while [ $# -gt 0 ]; do
+    case "$1" in
+        --no-posts) DO_POSTS=0 ;;
+        --music)    MUSIC_LOOKUP=1 ;;
+        --max-cost) MAX_COST="$2"; shift ;;
+        --no-push)  DO_PUSH=0 ;;
+        --dry-run)  DRY_RUN=1 ;;
+        --no-open)  DO_OPEN=0 ;;
+        -h|--help)  sed -n '2,40p' "$0"; exit 0 ;;
+        *) echo "unknown argument: $1 (try --help)" >&2; exit 2 ;;
+    esac
+    shift
+done
+[ "${SKIP_PUSH:-0}" = "1" ] && DO_PUSH=0
+if [ "${NO_OCR:-0}" = "1" ]; then MAX_COST=0; fi
 
 echo "===== sync_all started: $(date) ====="
 
