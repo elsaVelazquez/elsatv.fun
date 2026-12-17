@@ -4,7 +4,7 @@
     "date_published": "2026-12-16",
     "date_pattern": "3 · 6 · 0",
     "album_name": "Infinity::origami Sky Tsunami",
-    "youtube_link": "",
+    "youtube_link": "https://music.youtube.com/watch?v=lRGwU-YCkLc",
     "album_link": "",
     "cover_art": "",
     "songs": [
@@ -12,7 +12,7 @@
         "track_number": 1,
         "song_name": "Infinity::origami Sky Tsunami",
         "duration": "14:59",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=lRGwU-YCkLc"
       }
     ]
   },
@@ -94,7 +94,7 @@
         "song_name": "Telsa Seed::super Dewkey",
         "duration": "14:08",
         "youtube_link": "https://music.youtube.com/watch?v=oXRlZZMh-OQ",
-        "ytmusic_video_id": "oXRlZZMh-OQ"
+        "ytmusic_video_id": ""
       }
     ]
   },
