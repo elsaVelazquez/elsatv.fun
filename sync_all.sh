@@ -186,7 +186,9 @@ fi
 # picks up what is left.
 echo "--- 3/4 code and notes ---"
 if [ "$DRY_RUN" = "1" ]; then
-    OTHERS=$(git status --short | grep -vE ' (posts\.html|kissingface\.html|lore/.*|scripts/lore/yt_posts_lore_scripts/.*|scripts/lore/music_lore_scripts/.*)$' || true)
+    # Show all the dirty (non-ignored) files this step would pick up; the pages
+    # themselves commit in steps 1–2, so filter those two lines out.
+    OTHERS=$(git status --short | grep -vE ' (posts\.html|kissingface\.html)$' || true)
     if [ -n "$OTHERS" ]; then
         echo "$OTHERS"
         echo "  (dry run) the lines above would be committed as 'Code: sync'"
