@@ -204,9 +204,16 @@ else
     done < <(git ls-files --others --exclude-standard)
     # The generated pages were already committed in steps 1–2 (or are
     # unchanged), so what is staged now is the code and notes — commit it as
-    # its own change so the log reads cleanly.
+    # its own change so the log reads cleanly. The homepage's random sleeve
+    # rotation is its own change (index.html + lore/covers + home_cover.json),
+    # so give it the message it had before.
     if ! git diff --cached --quiet; then
-        git commit -q -m "Code: sync" && { echo "→ committed code changes"; CHANGED=1; }
+        CODE_ONLY=$(git diff --cached --name-only | grep -vE '^(index\.html|lore/covers/|lore/home_cover\.json)$' || true)
+        if [ -z "$CODE_ONLY" ]; then
+            git commit -q -m "Homepage: rotate covers" && { echo "→ committed homepage covers"; CHANGED=1; }
+        else
+            git commit -q -m "Code: sync" && { echo "→ committed code changes"; CHANGED=1; }
+        fi
     else
         echo "  no code or note changes"
     fi
