@@ -1,5 +1,56 @@
 [
   {
+    "song_name": "Serendipity::city",
+    "date_published": "2026-12-19",
+    "date_pattern": "3 · 9 · 0",
+    "album_name": "Serendipity::city",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Serendipity::city",
+        "duration": "4:07",
+        "youtube_link": ""
+      }
+    ]
+  },
+  {
+    "song_name": "Pet Planet::plan It",
+    "date_published": "2026-12-19",
+    "date_pattern": "3 · 9 · 0",
+    "album_name": "Pet Planet::plan It",
+    "youtube_link": "https://music.youtube.com/watch?v=gK5QBEkp8oQ",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Pet Planet::plan It",
+        "duration": "8:03",
+        "youtube_link": "https://music.youtube.com/watch?v=gK5QBEkp8oQ"
+      }
+    ]
+  },
+  {
+    "song_name": "Pet Planet",
+    "date_published": "2026-12-18",
+    "date_pattern": "3 · 9 · 0",
+    "album_name": "Pet Planet",
+    "youtube_link": "https://music.youtube.com/watch?v=wbLEK9PzzFc",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Pet Planet",
+        "duration": "5:16",
+        "youtube_link": "https://music.youtube.com/watch?v=wbLEK9PzzFc"
+      }
+    ]
+  },
+  {
     "song_name": "Infinity::origami Sky Tsunami",
     "date_published": "2026-12-16",
     "date_pattern": "3 · 6 · 0",
