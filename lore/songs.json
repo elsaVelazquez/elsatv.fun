@@ -1,5 +1,45 @@
 [
   {
+    "song_name": "Hope Rope::bad Dope",
+    "date_published": "2026-12-21",
+    "date_pattern": "3 · 3 · 0",
+    "album_name": "Hope Rope::bad Dope",
+    "youtube_link": "https://music.youtube.com/watch?v=f_9lRPqo8oY",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "End of Hope Rope",
+        "duration": "3:08",
+        "youtube_link": "https://music.youtube.com/watch?v=f_9lRPqo8oY"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Chupacabras::goat Suckers",
+        "duration": "3:54",
+        "youtube_link": "https://music.youtube.com/watch?v=xRqW5yjjuh8"
+      }
+    ]
+  },
+  {
+    "song_name": "Xmas::eve Boulder Beholder",
+    "date_published": "2026-12-21",
+    "date_pattern": "3 · 3 · 0",
+    "album_name": "Xmas::eve Boulder Beholder",
+    "youtube_link": "https://music.youtube.com/watch?v=8cu03ZbPO60",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Xmas::eve Boulder Beholder",
+        "duration": "20:35",
+        "youtube_link": "https://music.youtube.com/watch?v=8cu03ZbPO60"
+      }
+    ]
+  },
+  {
     "song_name": "Serendipity::city",
     "date_published": "2026-12-19",
     "date_pattern": "3 · 9 · 0",
