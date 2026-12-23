@@ -4,27 +4,27 @@
     "date_published": "2026-12-23",
     "date_pattern": "",
     "album_name": "Deliberately Disgusting::trust Thing",
-    "youtube_link": "",
-    "album_link": "",
+    "youtube_link": "https://music.youtube.com/watch?v=0pdiDZ9yb2o",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mcmfZg6HsPLj_8DCtIsibBo7W_wlPBqBk",
     "cover_art": "",
     "songs": [
       {
         "track_number": 1,
         "song_name": "Disgusting::trust Thing",
         "duration": "4:56",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=0pdiDZ9yb2o"
       },
       {
         "track_number": 2,
         "song_name": "Trust::fall",
         "duration": "5:40",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=fMe35ourx5I"
       },
       {
         "track_number": 3,
         "song_name": "Barforama::dogma",
         "duration": "6:38",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=srpBnXWulps"
       }
     ]
   },
@@ -33,21 +33,21 @@
     "date_published": "2026-12-22",
     "date_pattern": "",
     "album_name": "Till Death::do Us Start",
-    "youtube_link": "",
-    "album_link": "",
+    "youtube_link": "https://music.youtube.com/watch?v=EwA_wouqVRY",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lPyV3GX4zoE3DikIUNh03Zvf-l2czuNCE",
     "cover_art": "",
     "songs": [
       {
         "track_number": 1,
         "song_name": "Saw Me::watching Me",
         "duration": "4:41",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=EwA_wouqVRY"
       },
       {
         "track_number": 2,
         "song_name": "She Waved First",
         "duration": "3:56",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=egWj-yfMrfU"
       }
     ]
   },
