@@ -28,7 +28,7 @@
     "date_pattern": "3 · 3 · 0",
     "album_name": "Hope Rope::bad Dope",
     "youtube_link": "https://music.youtube.com/watch?v=f_9lRPqo8oY",
-    "album_link": "",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nUGMEr2P520ZenpQPXgdgdTPqb6kWRT9o",
     "cover_art": "",
     "songs": [
       {
@@ -51,7 +51,7 @@
     "date_pattern": "3 · 3 · 0",
     "album_name": "Xmas::eve Boulder Beholder",
     "youtube_link": "https://music.youtube.com/watch?v=8cu03ZbPO60",
-    "album_link": "",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_khBSQopGg8TZV1GJL-z4U8IQ7WEVrErrk",
     "cover_art": "",
     "songs": [
       {
@@ -85,7 +85,7 @@
     "date_pattern": "3 · 9 · 0",
     "album_name": "Pet Planet::plan It",
     "youtube_link": "https://music.youtube.com/watch?v=gK5QBEkp8oQ",
-    "album_link": "",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mQF5n4U8llAixWDOZzBY7EkjPK7rgfu_k",
     "cover_art": "",
     "songs": [
       {
@@ -102,7 +102,7 @@
     "date_pattern": "3 · 9 · 0",
     "album_name": "Pet Planet",
     "youtube_link": "https://music.youtube.com/watch?v=wbLEK9PzzFc",
-    "album_link": "",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nk4EvMhEp93eZHbarDE6u2YJY9ljXYFIs",
     "cover_art": "",
     "songs": [
       {
@@ -119,7 +119,7 @@
     "date_pattern": "3 · 6 · 0",
     "album_name": "Infinity::origami Sky Tsunami",
     "youtube_link": "https://music.youtube.com/watch?v=lRGwU-YCkLc",
-    "album_link": "",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mbjuUmcqkwiiBbJ4BuEUEHrhHc_yhZr1M",
     "cover_art": "",
     "songs": [
       {
@@ -136,7 +136,7 @@
     "date_pattern": "3 · 6 · 0",
     "album_name": "Avail::post Betrayal",
     "youtube_link": "https://music.youtube.com/watch?v=hC-d-ydsxv0",
-    "album_link": "",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_ko3sRJdUyqeWQXdTelwXUFnHeaqhYwPF0",
     "cover_art": "",
     "songs": [
       {
@@ -171,7 +171,7 @@
     "date_pattern": "3 · 3 · 0",
     "album_name": "Retro Fit::stage",
     "youtube_link": "https://music.youtube.com/watch?v=uyK1LsAY1uY",
-    "album_link": "",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lvsm2p9HX4MTFvsQkvSW948kSiYNbOZdM",
     "cover_art": "",
     "songs": [
       {
@@ -200,7 +200,7 @@
     "date_pattern": "3 · 3 · 0",
     "album_name": "Telsa Seed::super Dewkey",
     "youtube_link": "https://music.youtube.com/watch?v=oXRlZZMh-OQ",
-    "album_link": "",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nBADs_Pyjp6RrdsFtRK_nBvnpjyPpm9C8",
     "cover_art": "",
     "songs": [
       {
@@ -3706,6 +3706,277 @@
         "song_name": "The Closer to Death",
         "duration": "2:35",
         "youtube_link": "https://music.youtube.com/watch?v=KoepAOUIuto"
+      }
+    ]
+  },
+  {
+    "song_name": "Deep Concentration Robot Lullabies",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Deep Concentration Robot Lullabies",
+    "youtube_link": "https://music.youtube.com/watch?v=QoAyxUDOXXM",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lPIKJtDrc2_LvMYLydjuxMaHYa2YDZyY0",
+    "cover_art": "https://yt3.googleusercontent.com/5jkoiCH7bktZqOci7758Kn0Le8zNwatgNp4AODdqmi90E8DieZUI0svMbsvLKdHtFWgj3QKCcSmBn6w3=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Mechanical Lullaby (Removable Parts Version)",
+        "duration": "3:10",
+        "youtube_link": "https://music.youtube.com/watch?v=QoAyxUDOXXM",
+        "ytmusic_video_id": "QoAyxUDOXXM"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Mechanical Lullaby (Already Whole Version)",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=khhLMhP6lxc",
+        "ytmusic_video_id": "khhLMhP6lxc"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Ballad of the Velvet Pup (Puppy Nightmare Version)",
+        "duration": "2:11",
+        "youtube_link": "https://music.youtube.com/watch?v=z89MTD8TVqU",
+        "ytmusic_video_id": "z89MTD8TVqU"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Ballad of the Velvet Pup (Spooky Version)",
+        "duration": "2:11",
+        "youtube_link": "https://music.youtube.com/watch?v=p-KTul4a8cw",
+        "ytmusic_video_id": "p-KTul4a8cw"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Clockwork Lullaby (Baby Emotes Version)",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=__yVB93Z7zk",
+        "ytmusic_video_id": "__yVB93Z7zk"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Clockwork Lullaby (Hum V Version)",
+        "duration": "2:48",
+        "youtube_link": "https://music.youtube.com/watch?v=qywKVhOjFfI",
+        "ytmusic_video_id": "qywKVhOjFfI"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Clockwork Sermon (Strange Voices Version)",
+        "duration": "3:05",
+        "youtube_link": "https://music.youtube.com/watch?v=eJPWPhLGoeQ",
+        "ytmusic_video_id": "eJPWPhLGoeQ"
+      }
+    ]
+  },
+  {
+    "song_name": "Skip To My Looz",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Skip To My Looz",
+    "youtube_link": "https://music.youtube.com/watch?v=E6lVtT59Yos",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_ktCuj9noxtExmLuUUEue732l5uyPenLzI",
+    "cover_art": "https://yt3.googleusercontent.com/KHbMfbyX-_zEzuki1WTlSx4ETPn7XzBbQFIcmeP4boK6m0e7ryPyPGqGiZXnklLlM9FKYyve_bSP_Rw=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Skip To My Looz (Digital Electrica Version)",
+        "duration": "7:38",
+        "youtube_link": "https://music.youtube.com/watch?v=E6lVtT59Yos",
+        "ytmusic_video_id": "E6lVtT59Yos"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Skip To My Looz (Mad Hatters the Experiments Made Me Cry Version)",
+        "duration": "6:56",
+        "youtube_link": "https://music.youtube.com/watch?v=WZPNyIUAYoA",
+        "ytmusic_video_id": "WZPNyIUAYoA"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Skip To My Looz (Ever Darker Version)",
+        "duration": "7:12",
+        "youtube_link": "https://music.youtube.com/watch?v=3JlQqFOoL8c",
+        "ytmusic_video_id": "3JlQqFOoL8c"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Skip To My Looz (Dr Who Version)",
+        "duration": "6:35",
+        "youtube_link": "https://music.youtube.com/watch?v=xw3WR7aK4tM",
+        "ytmusic_video_id": "xw3WR7aK4tM"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Skip To My Looz (Text Junkie Version)",
+        "duration": "6:01",
+        "youtube_link": "https://music.youtube.com/watch?v=w6qXfl7rSCg",
+        "ytmusic_video_id": "w6qXfl7rSCg"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Skip To My Looz (Happy Electronic Version)",
+        "duration": "6:15",
+        "youtube_link": "https://music.youtube.com/watch?v=P_8dVUemMoo",
+        "ytmusic_video_id": "P_8dVUemMoo"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Skip To My Looz (Happy To Bounce Version)",
+        "duration": "6:00",
+        "youtube_link": "https://music.youtube.com/watch?v=gZzeDIpsgxs",
+        "ytmusic_video_id": "gZzeDIpsgxs"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Skip To My Looz (Longing Version)",
+        "duration": "4:04",
+        "youtube_link": "https://music.youtube.com/watch?v=sDtSK7yl5oA",
+        "ytmusic_video_id": "sDtSK7yl5oA"
+      }
+    ]
+  },
+  {
+    "song_name": "Elfalpha 666 Resurrections",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Elfalpha 666 Resurrections",
+    "youtube_link": "https://music.youtube.com/watch?v=Tc9a4Vtknvo",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lCmlXnM_frQEcpBV1kyhU59XpYnPUZD3M",
+    "cover_art": "https://yt3.googleusercontent.com/4UHWHF2tCB5WG5Mp5UGQMNryjlnh1pPLcV2nnHplSyrKL9ND71_O9PVViQrsLZXt23dwN00Qe08jgFA7WQ=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Elfalpha 666 Resurrections",
+        "duration": "9:58",
+        "youtube_link": "https://music.youtube.com/watch?v=Tc9a4Vtknvo",
+        "ytmusic_video_id": "Tc9a4Vtknvo"
+      }
+    ]
+  },
+  {
+    "song_name": "Delete Them",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Delete Them",
+    "youtube_link": "https://music.youtube.com/watch?v=VFqx5XWYFrw",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_n-XzF1eyBSJu_zUO0TPA--Meyu7fUfe3k",
+    "cover_art": "https://yt3.googleusercontent.com/CGZ4j0H8zvSoGJCMbdv9HI5nvkL1xYih-kQq7DVRmgldC9HyIWkGnavqX6oxv2aQVTeMo_Hb6eK3olkbMA=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Delete Them",
+        "duration": "1:58",
+        "youtube_link": "https://music.youtube.com/watch?v=VFqx5XWYFrw",
+        "ytmusic_video_id": "VFqx5XWYFrw"
+      }
+    ]
+  },
+  {
+    "song_name": "Songs from the Walls",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Songs from the Walls",
+    "youtube_link": "https://music.youtube.com/watch?v=Yd2ZIoIKbhs",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_koaMyASmtIZUywsGYQva4974OCdlogUfM",
+    "cover_art": "https://yt3.googleusercontent.com/AgVSgdo_VNXmzu6EhWNCofKjt1XomHF90Vn4GLuopwp01OTkU_ClFTOXeFnxxirwx-j4jC5qs4HQjKGj=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Songs from the Walls",
+        "duration": "1:51",
+        "youtube_link": "https://music.youtube.com/watch?v=Yd2ZIoIKbhs",
+        "ytmusic_video_id": "Yd2ZIoIKbhs"
+      }
+    ]
+  },
+  {
+    "song_name": "Anubis Party Balloon traX (Raw)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Anubis Party Balloon traX (Raw)",
+    "youtube_link": "https://music.youtube.com/watch?v=whV7u3jKjnA",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kHsEH8Kz6j2dm2R32cQIBM_HJJEsnx5wg",
+    "cover_art": "https://yt3.googleusercontent.com/oMPK9_JUnJVzR2t2tb8fu7_KBCMJuv84ItLby8J-7uxKatSUp06dHSNyxIvn8GuwxS_PShNLwSt7MSRHCw=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Anubis Party Balloon traX (Raw)",
+        "duration": "1:07",
+        "youtube_link": "https://music.youtube.com/watch?v=whV7u3jKjnA",
+        "ytmusic_video_id": "whV7u3jKjnA"
+      }
+    ]
+  },
+  {
+    "song_name": "Light Codes Harmonics",
+    "date_published": "2025",
+    "date_pattern": "",
+    "album_name": "Light Codes Harmonics",
+    "youtube_link": "https://music.youtube.com/watch?v=qAqgabmX7VA",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_njzxH9_DbffAiVq36NNbsvF8JfVCNmJ6E",
+    "cover_art": "https://yt3.googleusercontent.com/GSPDqZEDsubWlw0S53Di8tjcdhmS25xPDU9xFaFLnZEuAcmd66rd1M9aiNtkoA8joGS9c_GsnJwx6_tzhw=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Light Codes Harmonics",
+        "duration": "1:34",
+        "youtube_link": "https://music.youtube.com/watch?v=qAqgabmX7VA",
+        "ytmusic_video_id": "qAqgabmX7VA"
+      }
+    ]
+  },
+  {
+    "song_name": "Blue Moon Blur",
+    "date_published": "2023",
+    "date_pattern": "",
+    "album_name": "Blue Moon Blur",
+    "youtube_link": "https://music.youtube.com/watch?v=AXphB9pvpBo",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_naOALwjDmEpGMI2udW8bwm8LzlK9VuN28",
+    "cover_art": "https://yt3.googleusercontent.com/-pSXmLLYo4fwoSGeXeld2jk98X3vlKoOsGsLVwI3sMIbe--VRjbMs_9BGLpZvNgN7hIhBl4bYApT-6hx=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Blue Moon Blur",
+        "duration": "1:10",
+        "youtube_link": "https://music.youtube.com/watch?v=AXphB9pvpBo",
+        "ytmusic_video_id": "AXphB9pvpBo"
+      }
+    ]
+  },
+  {
+    "song_name": "Saturday Knight - DJ's Hex",
+    "date_published": "2011",
+    "date_pattern": "",
+    "album_name": "Saturday Knight - DJ's Hex",
+    "youtube_link": "https://music.youtube.com/watch?v=vaX1Gw0tc7g",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_moeE5aIEE5LRNiugHXHrdidJLNxeQGLO8",
+    "cover_art": "https://yt3.googleusercontent.com/7e5p1hLj8KZ7CYVUyQbJwYs32pt1DO-NUocWfJnJ_c0r0Tw0LOz074-8p_1yi91_WCwGoaws-jxR5UFF=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Saturday Knight - DJ's Hex",
+        "duration": "2:31",
+        "youtube_link": "https://music.youtube.com/watch?v=vaX1Gw0tc7g",
+        "ytmusic_video_id": "vaX1Gw0tc7g"
+      }
+    ]
+  },
+  {
+    "song_name": "Green Halloween (feat. Tessaraia Velazquez)",
+    "date_published": "",
+    "date_pattern": "",
+    "album_name": "Green Halloween (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=4J5L-FUdCMU",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nwdlwv3ITFiKbZ0tjxFKd7rjulgsGbRzE",
+    "cover_art": "https://yt3.googleusercontent.com/_nJ1TekvQwFu7Axu5oNa0sBryGDf6yykhfEKz7rJ_wa6uPkgx9FV2X3L23Fzza8jLGklNaY6ecT1d0s=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Green Halloween (feat. Tessaraia Velazquez)",
+        "duration": "6:27",
+        "youtube_link": "https://music.youtube.com/watch?v=4J5L-FUdCMU",
+        "ytmusic_video_id": "4J5L-FUdCMU"
       }
     ]
   }
