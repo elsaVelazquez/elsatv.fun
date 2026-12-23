@@ -1,5 +1,28 @@
 [
   {
+    "song_name": "Till Death::do Us Start",
+    "date_published": "2026-12-22",
+    "date_pattern": "",
+    "album_name": "Till Death::do Us Start",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Saw Me::watching Me",
+        "duration": "4:41",
+        "youtube_link": ""
+      },
+      {
+        "track_number": 2,
+        "song_name": "She Waved First",
+        "duration": "3:56",
+        "youtube_link": ""
+      }
+    ]
+  },
+  {
     "song_name": "Hope Rope::bad Dope",
     "date_published": "2026-12-21",
     "date_pattern": "3 · 3 · 0",
