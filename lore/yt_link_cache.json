@@ -565,10 +565,9 @@
  },
  "9f8b518d-6146-4e59-9e2a-0a698fffd9f8": {
   "title": "Serendipity::city",
-  "youtube_url": null,
-  "album_link": null,
-  "cover_art": "",
-  "checked_status": "submitted"
+  "youtube_url": "https://music.youtube.com/watch?v=aNPB2AsSFV8",
+  "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_np7hFMIB4Yc7VJ-Ij66feOhhiuipIXsVE",
+  "cover_art": ""
  },
  "b400370a-09c2-4b9f-b439-ae82baf20fbf": {
   "title": "Pet Planet::plan It",
@@ -596,6 +595,13 @@
  },
  "fce3ff70-968c-4330-86eb-44af4edca5d1": {
   "title": "Till Death::do Us Start",
+  "youtube_url": null,
+  "album_link": null,
+  "cover_art": "",
+  "checked_status": "submitted"
+ },
+ "d2ab40cc-de62-41f8-99ff-86ee8da1cc8b": {
+  "title": "Deliberately Disgusting::trust Thing",
   "youtube_url": null,
   "album_link": null,
   "cover_art": "",

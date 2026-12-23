@@ -137,19 +137,42 @@ def get_once_releases():
     }
 
     all_releases = []
+    seen_ids = set()
     offset = 0
     limit = 100
+    # ONCE has been seen to repeat nextOffset, which used to make this loop
+    # forever (same ~100 releases fetched 500+ times). Stop when an offset
+    # repeats or a page brings nothing new.
+    seen_offsets = set()
+    pages = 0
 
     while True:
+        if offset in seen_offsets or pages > 50:
+            print(f"⚠️  ONCE pagination repeated at offset {offset} — stopping",
+                  flush=True)
+            break
+        seen_offsets.add(offset)
+        pages += 1
         try:
             url = f'https://once.app/v1/releases?limit={limit}&offset={offset}'
-            response = requests.get(url, headers=headers)
+            response = requests.get(url, headers=headers, timeout=60)
             response.raise_for_status()
             data = response.json()
 
             if isinstance(data, dict) and 'releases' in data:
-                releases = data['releases']
-                all_releases.extend(releases)
+                releases = data['releases'] or []
+                fresh = 0
+                for r in releases:
+                    rid = (r or {}).get('id')
+                    if rid is not None:
+                        if rid in seen_ids:
+                            continue
+                        seen_ids.add(rid)
+                    all_releases.append(r)
+                    fresh += 1
+                if not fresh and releases:
+                    # a whole page of ids we already have = pagination loop
+                    break
 
                 if 'nextOffset' in data and data['nextOffset'] is not None:
                     offset = data['nextOffset']
@@ -423,6 +446,49 @@ def _album_playlist_for_video(video_id):
     return None
 
 
+# playlist id -> the href to use for it (memoised: one lookup per album per run)
+_FIRST_TRACK_CACHE = {}
+
+
+def _playable_playlist_link(href):
+    """Make a YouTube Music album link open the playlist already PLAYING.
+
+    A bare /playlist?list=OLAK5uy_… page lists the album's tracks but plays
+    nothing until a track is clicked. Opening the same queue through the
+    first track's watch page with &list=<album>&index=1, i.e.
+
+        https://music.youtube.com/watch?v=<first track>&list=<album>&index=1
+
+    starts the album immediately and keeps the whole release queued behind it,
+    which is what clicking "Listen on YouTube Music" is meant to do. The
+    playlist id (and the playlist itself) is the same — only the landing
+    changes. Any link that is not an album playlist, or has no track to start
+    from, is returned unchanged.
+    """
+    m = re.search(r'[?&]list=(OLAK5uy_[A-Za-z0-9_-]+)', href or '')
+    if not m:
+        return href
+    pid = m.group(1)
+    if pid in _FIRST_TRACK_CACHE:
+        return _FIRST_TRACK_CACHE[pid]
+    video = ''
+    try:
+        from ytmusicapi import YTMusic
+        pl = YTMusic().get_playlist(pid, limit=1)
+        tracks = pl.get('tracks') or []
+        video = (tracks[0] or {}).get('videoId') or '' if tracks else ''
+    except Exception as e:
+        print(f"  ⚠️  playlist lookup failed for {pid}: {type(e).__name__}",
+              flush=True)
+    if not video:
+        _FIRST_TRACK_CACHE[pid] = href
+        return href
+    out = (f'https://music.youtube.com/watch?v={video}'
+           f'&list={pid}&index=1')
+    _FIRST_TRACK_CACHE[pid] = out
+    return out
+
+
 def _song_from_search(album_title, song_name, duration=None):
     """Find one song's video id by searching YouTube Music for it.
 
@@ -620,11 +686,19 @@ def yt_link_from_once(release_id, pat, retries=4):
                 return store['urlInStore']
         return None
 
-    for attempt in range(retries):
+    # A release already live on YouTube Music (cached above) never gets here: it
+    # only runs for a release with no link yet, i.e. a "submitted" one, and it
+    # runs on every sync because a submitted release is never cached as final.
+    # So the loop walks the whole catalogue each sync and asks ONCE about each
+    # pending release — that is the [4501/559100] count (release numbers, not
+    # ONCE releases). Two quick retries on a read timeout were just piling more
+    # requests onto ONCE while it was slow to answer; give it one retry, with a
+    # longer timeout, then move on and leave the release for the next sync.
+    for attempt in range(2):
         try:
             response = requests.get(
                 f'https://once.app/v1/releases/{release_id}/status',
-                headers=headers, timeout=30
+                headers=headers, timeout=60
             )
             if response.status_code == 429:
                 wait = 15 * (attempt + 1)
@@ -642,7 +716,7 @@ def yt_link_from_once(release_id, pat, retries=4):
             # under revelator_store_statuses (the raw distributor roll-up).
             detail = requests.get(
                 f'https://once.app/v1/releases/{release_id}',
-                headers=headers, timeout=30
+                headers=headers, timeout=60
             )
             if detail.ok:
                 body = detail.json()
@@ -656,6 +730,10 @@ def yt_link_from_once(release_id, pat, retries=4):
             return None
 
         except Exception as e:
+            if attempt == 1:
+                print(f"  ⚠️  ONCE error ({e}) — leaving this release for the "
+                      "next sync", flush=True)
+                break
             wait = 5 * (attempt + 1)
             print(f"  ⚠️  ONCE error ({e}), retrying in {wait}s...")
             time.sleep(wait)
@@ -1602,6 +1680,8 @@ def create_html(albums, keep_qa=True, page_rows=None):
         to a specific release and have it sit in the top row."""
         return re.sub(r'[^a-z0-9]+', '-', str(value).lower()).strip('-')
 
+    # Note: _playable_playlist_link memoises per playlist id itself, so an
+    # album that shows on several rows costs one lookup per run.
     for i, album in enumerate(albums):
         # The button always opens the RELEASE, never a single track. A hand-typed
         # or QA'd playlist wins; otherwise keep whatever link the card had.
@@ -1631,6 +1711,13 @@ def create_html(albums, keep_qa=True, page_rows=None):
             pid = _album_playlist_for_video(vid or '')
             if pid:
                 href = f'https://music.youtube.com/playlist?list={pid}'
+        # Landing on the PLAYABLE release, not just the list: a bare
+        # /playlist?list=OLAK5uy_… page plays nothing until a track is clicked,
+        # so any album link that does not already open on a track (watch?v=…)
+        # is landed through the playlist's first track, queue intact. Links that
+        # already open a track (watch?v=…&list=OLAK5uy_…) are left as they are.
+        if href and 'list=OLAK5uy_' in href and not re.search(r'[?&]v=', href):
+            href = _playable_playlist_link(href)
 
         # ONCE cover-art URLs are account-private (404 for a browser), so only
         # use a cover we know is publicly loadable. Anything without one gets
@@ -2003,6 +2090,13 @@ def main():
 
     if not releases:
         print("❌ No releases found")
+        return
+    # Sanity guard: the account has ~100 releases. A list far larger than that
+    # means the paginated /releases endpoint looped (offset repeating) and the
+    # page would be built from tens of thousands of duplicate cards.
+    if len(releases) > 2000:
+        print(f"❌ ONCE returned {len(releases)} releases — pagination looped; "
+              "refusing to build the page from that", flush=True)
         return
 
     # Create album data with real YouTube thumbnails
