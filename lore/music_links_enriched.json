@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:10:51.452922+00:00",
+  "generated_at": "2026-12-23T01:36:38.449470+00:00",
   "source_generated_at": "2026-12-13T03:35:13+00:00",
   "album_count": 91,
   "song_count": 422,
@@ -25,8 +25,8 @@
       "date_published": "2026-12-12",
       "date_pattern": "3 · 3 · 0",
       "cover_art": "",
-      "youtube_album_link": null,
-      "youtubemusic_album_link": null,
+      "youtube_album_link": "https://www.youtube.com/playlist?list=OLAK5uy_nBADs_Pyjp6RrdsFtRK_nBvnpjyPpm9C8",
+      "youtubemusic_album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nBADs_Pyjp6RrdsFtRK_nBvnpjyPpm9C8",
       "spotify_album_link": null,
       "apple_album_link": null,
       "songs": [

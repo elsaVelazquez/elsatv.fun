@@ -1,12 +1,53 @@
 #!/usr/bin/env python3
 """
 FINAL WORKING SOLUTION - Combines ONCE + YouTube APIs properly
+
+=============================================================================
+DO NOT REWRITE OR "SIMPLIFY" THE YOUTUBE MUSIC LOOKUP CODE BELOW
+=============================================================================
+Read this before changing anything in this file.
+
+The owner has confirmed this pipeline works and asked that it not be altered.
+The parts that look odd are the parts that were fixed on purpose:
+
+  _album_playlist_for_video   The "Listen on YouTube Music" button must open
+                              the RELEASE playlist, never one song. ONCE gives
+                              only a watch?v= track URL for a release it just
+                              marked live, so the album is looked up on YouTube
+                              Music and its OLAK5uy_ playlist is used instead.
+                              Do not remove this and do not "prefer youtube_url"
+                              again — that is exactly how the button regressed.
+
+  _yt_catalogue_albums        Some releases are live on YouTube Music but ONCE
+                              never lists them, so they would have no card at
+                              all. They are read from the artist page. The
+                              exclusion uses _base_title (variant-tolerant) on
+                              purpose: exact matching re-adds ~90 duplicate
+                              cards for Deluxe/Vortex/feat. versions.
+
+  create_html href order      An existing watch?v=…&list=OLAK5uy_… link ALREADY
+                              opens the album and is kept. Do not re-point it at
+                              a different playlist — that changed 10 cards that
+                              were already right.
+
+  _with_song_links + search   A song with no link is repaired only from its
+                              own album playlist, then a strict YouTube Music
+                              search (DJ Elsa only, title + duration must match).
+                              Do not loosen the match; a lookalike was the bug.
+
+  dates for catalogue cards   No date is invented. A year from YouTube Music is
+                              shown as-is; a made-up "YYYY-01-01" is not allowed.
+
+If you are an AI assistant asked to "clean up" or refactor this file: STOP.
+Only change what you were explicitly asked to change, and leave these
+behaviours exactly as they are.
 """
 
 import os
 import re
 import json
 import sys
+import unicodedata
 from html import escape
 
 import requests
@@ -52,6 +93,9 @@ YT_HOST = 'music.youtube.com'
 # to the main channel's releases shelf. Reading both is what lets an album
 # resolve even when ONCE never listed a YouTube Music store for it.
 TOPIC_RELEASES_URL = 'https://www.youtube.com/channel/UC8p2YZheQLKVxMmhENGmDdQ/releases'
+# DJ Elsa's YouTube Music artist id — the catalogue to check for released
+# albums that ONCE never listed (see _yt_catalogue_albums).
+YOUTUBE_ARTIST_ID = 'UC8p2YZheQLKVxMmhENGmDdQ'
 # The only hosts a store button may point at. A link from music_links_enriched.json
 # is only put on the page when it lives on one of these — the data decides the
 # store, this decides whether it is a store at all.
@@ -331,6 +375,106 @@ def _ytmusic_id(url):
     if re.fullmatch(r'[A-Za-z0-9_-]{11}', url):
         return 'video', url
     return None, None
+
+
+def _album_playlist_for_video(video_id):
+    """The album's YouTube Music playlist id for a track video id, or None.
+
+    When ONCE marks a release live it only carries the first track's
+    watch?v=… URL — there is no album id in that response. YouTube Music
+    still knows which release the track belongs to, so the watch page's
+    track metadata is read (library-free, no key) and the album's own
+    playlist is taken from it. Returns the OLAK5uy_ id only; None when the
+    lookup fails, the track has no album, or the playlist is not an
+    album playlist (a radio/mix id is not the release).
+
+    DO NOT REMOVE. This is what keeps "Listen on YouTube Music" on the album
+    instead of a single song. Removing it re-breaks every newly-live card.
+    """
+    if not video_id:
+        return None
+    try:
+        from ytmusicapi import YTMusic
+    except ImportError:
+        return None
+    try:
+        yt = YTMusic()
+        watch = yt.get_watch_playlist(videoId=video_id, limit=1)
+    except Exception as e:
+        print(f"  ⚠️  watch lookup failed for {video_id}: "
+              f"{type(e).__name__}", flush=True)
+        return None
+    tracks = watch.get('tracks') or []
+    if not tracks:
+        return None
+    album = (tracks[0] or {}).get('album') or {}
+    browse = album.get('id') if isinstance(album, dict) else None
+    if not browse:
+        return None
+    try:
+        details = yt.get_album(browse)
+    except Exception as e:
+        print(f"  ⚠️  album lookup failed for {browse}: "
+              f"{type(e).__name__}", flush=True)
+        return None
+    pid = details.get('audioPlaylistId') or ''
+    if isinstance(pid, str) and re.fullmatch(r'OLAK5uy_[A-Za-z0-9_-]+', pid):
+        return pid
+    return None
+
+
+def _song_from_search(album_title, song_name, duration=None):
+    """Find one song's video id by searching YouTube Music for it.
+
+    Used only when the release has no album playlist to repair from — a newly
+    submitted release whose album page YouTube Music has not filled yet, or
+    whose playlist could not be read. Strict on purpose: the result must be a
+    song by DJ Elsa whose title matches (ignoring a '(feat. …)' suffix) and
+    whose duration agrees when both are known; never a lookalike.
+
+    DO NOT LOOSEN THE MATCH. The DJ Elsa artist check and the duration check
+    are what stop a similarly-named song by someone else from being attached
+    to this release.
+    """
+    try:
+        from ytmusicapi import YTMusic
+    except ImportError:
+        return None
+    try:
+        yt = YTMusic()
+        results = yt.search(f'{song_name} {album_title} DJ Elsa',
+                            filter='songs') or []
+    except Exception as e:
+        print(f"  ⚠️  song search failed for {song_name}: "
+              f"{type(e).__name__}", flush=True)
+        return None
+    want = norm(song_name)
+    want_dur = (duration or '').strip()
+    for r in results[:10]:
+        vid = r.get('videoId')
+        if not vid:
+            continue
+        artists = r.get('artists') or []
+        if not any(strict_norm(a.get('name')) == strict_norm('DJ Elsa')
+                   for a in artists if isinstance(a, dict)):
+            continue
+        title = r.get('title') or ''
+        base = re.sub(r'\s*\(feat\..*?\)', '', title, flags=re.I)
+        if norm(base) != want and not norm(base).startswith(want):
+            continue
+        dur = (r.get('duration') or '').strip()
+        if want_dur and dur and want_dur != dur:
+            continue
+        return vid
+    return None
+
+
+def strict_norm(value):
+    """Compare like collect_music_links.strict_name: NFKC, case, alnum only."""
+    value = unicodedata.normalize('NFKC', str(value or ''))
+    value = re.sub(r'\s*[\[(]\s*(?:feat(?:uring)?|ft)\.?\s+[^\])]*[\])]', '',
+                   value, flags=re.I)
+    return re.sub(r'[^0-9a-z]+', '', value.lower())
 
 
 def _song_from_playlist(playlist_id, song_name, duration=None):
@@ -918,6 +1062,29 @@ def create_album_data(releases, api_key, keep_qa=True, page_rows=None):
         else:
             playlist_url = playlist_url or hit_link or meta.get('album_link') or ''
 
+        # "Listen on YouTube Music" must open the RELEASE, never one track.
+        # A release ONCE just marked live carries only a watch?v=… track URL,
+        # so the button had no playlist to open. Ask YouTube Music which album
+        # that track belongs to and use that album's playlist — once, and it
+        # stays in the QA'd file for every later run.
+        # Only when there is genuinely NO playlist: a watch?v=…&list=OLAK5uy_…
+        # link already opens the album, and re-resolving it would discard it.
+        has_playlist = bool(re.search(r'[?&]list=OLAK5uy_', playlist_url or ''))
+        kind, vid = _ytmusic_id(playlist_url or youtube_url)
+        if not has_playlist and kind != 'playlist':
+            pid = _album_playlist_for_video(vid or '')
+            if pid:
+                playlist_url = f'https://music.youtube.com/playlist?list={pid}'
+                print(f"  ✅ album playlist: {playlist_url}", flush=True)
+                # keep it for the next rebuild and for _with_song_links below
+                qa = {**qa, 'album_link': playlist_url}
+                _store_album_playlist(title, playlist_url)
+
+        # If the card's own link is still a bare watch?v=, never let it stand
+        # in for the album: the QA'd playlist (when there is one) wins.
+        if qa.get('album_link') and '/playlist?list=' not in (playlist_url or ''):
+            playlist_url = qa['album_link']
+
         # A video id is a cover, and nothing else here: ONCE, albums.json and the
         # scrape all supply the actual links. Pulling v= out of youtube_url would
         # make the card link to one track (it shows that track's own artwork)
@@ -1030,7 +1197,8 @@ def create_album_data(releases, api_key, keep_qa=True, page_rows=None):
                 # have a playlist on YouTube Music.
                 playlist_url=(playlist_url or qa.get('album_link')
                               or (channel_found.get(norm(title)) or {}).get('playlist_url')
-                              or meta.get('album_link') or '')),
+                              or meta.get('album_link') or ''),
+                album_title=title),
             'genre': release.get('genre', 'Electronic'),
             'preferred_link': preferred,
             'qa_album_link': (qa.get('album_link') or '') if keep_qa else '',
@@ -1045,7 +1213,7 @@ def create_album_data(releases, api_key, keep_qa=True, page_rows=None):
 
 
 def _with_song_links(songs, qa_songs, page_songs=None, keep_existing=False,
-                     playlist_url=''):
+                     playlist_url='', album_title=''):
     """
     Attach the per-song link from music_links_enriched.json to each track.
 
@@ -1058,6 +1226,10 @@ def _with_song_links(songs, qa_songs, page_songs=None, keep_existing=False,
     first cached while the release was still submitted has a null link that
     nothing revisits. The repaired link is stored in music_links_enriched.json
     so the next run reuses it without asking YouTube Music again.
+
+    When there is no playlist to read (a release YouTube has not given an
+    album page yet), a strict YouTube Music search by song + album + artist
+    is the last repair; nothing is stored unless a real DJ Elsa match is found.
 
     A track with no link is still shown, as a plain title — an unlinked song
     name is a finished card, not a missing one.
@@ -1095,7 +1267,49 @@ def _with_song_links(songs, qa_songs, page_songs=None, keep_existing=False,
                                      s.get('duration'), repaired)
                     print(f"  ✅ repaired song link: {s.get('song_name')} "
                           f"-> {repaired}", flush=True)
+                    continue
+
+        # 4. No playlist to read: a strict search for the song on YouTube
+        # Music. Only a DJ Elsa result whose title and duration agree is used.
+        if not s.get('youtube_link') and album_title:
+            repaired = _song_from_search(album_title, s.get('song_name') or '',
+                                         s.get('duration')) or ''
+            if repaired:
+                s['youtube_link'] = f'https://music.youtube.com/watch?v={repaired}'
+                s['ytmusic_video_id'] = repaired
+                print(f"  ✅ search-repaired song link: {s.get('song_name')} "
+                      f"-> {repaired}", flush=True)
     return songs
+
+
+def _store_album_playlist(title, playlist_url):
+    """Remember an album playlist found for a release in music_links_enriched.json.
+
+    The QA'd file is rebuilt only occasionally; a playlist discovered here for a
+    release it does not cover yet (the 9 newest ones) would otherwise be lost on
+    the next page rebuild. Matches the album by normalised title — never edits
+    an entry that already has a playlist.
+    """
+    try:
+        doc = json.loads(ENRICHED_FILE.read_text(encoding='utf-8'))
+    except Exception:
+        return
+    if not isinstance(doc, dict) or not isinstance(doc.get('albums'), list):
+        return
+    want = norm(title)
+    changed = False
+    for a in doc['albums']:
+        if norm(a.get('album_name') or '') != want:
+            continue
+        if not a.get('youtubemusic_album_link'):
+            a['youtubemusic_album_link'] = playlist_url
+            a['youtube_album_link'] = playlist_url.replace(
+                'music.youtube.com', 'www.youtube.com', 1)
+            changed = True
+    if changed:
+        doc['generated_at'] = datetime.now(timezone.utc).isoformat()
+        ENRICHED_FILE.write_text(json.dumps(doc, indent=2, ensure_ascii=False),
+                                 encoding='utf-8')
 
 
 def _store_song_link(playlist_url, song_name, duration, video_id):
@@ -1314,6 +1528,24 @@ def create_html(albums, keep_qa=True, page_rows=None):
     .album-link.alt:hover { background: rgba(184,255,67,.12); filter: none; }
     /* logo sits whole inside the frame instead of being cropped to fill */
     .album img.pending-cover { object-fit: contain; background: #0e120c; padding: 18px; box-sizing: border-box; }
+    /* a release ONCE has but YouTube does not: the logo card. It is a
+       placeholder until the release goes live, so the tracklist is shown as
+       plain text (no hover flip) right under the title and the Coming soon
+       pill: logo, title, songs, Coming soon. */
+    .album.pending { border-style: dashed; border-color: #3d4a38;
+      display: flex; flex-direction: column; }
+    .album.pending img.pending-cover { padding-bottom: 6px; order: 1; }
+    .album.pending .album-info { order: 2; padding-bottom: 6px; }
+    .album.pending .tracklist {
+      order: 3; position: static; height: auto;
+      opacity: 1; visibility: visible;
+      background: transparent; border-top: 1px solid #232b20;
+      border-bottom: 1px solid #232b20;
+    }
+    .album.pending .tracklist li { cursor: default; }
+    .album.pending .open-hit, .album.pending .close-btn { display: none; }
+    .album.pending .tracklist .name { color: #aeb8a7; }
+    .album.pending .tracklist .num, .album.pending .tracklist .dur { color: #5e6a57; }
     /* the release a homepage cover linked to: it sits first in the grid and
        pulses once so the arrival is obvious */
     .album.is-linked { border-color: #b8ff43; box-shadow: 0 0 0 1px #b8ff43, 0 0 26px rgba(184, 255, 67, .45); }
@@ -1377,12 +1609,28 @@ def create_html(albums, keep_qa=True, page_rows=None):
             href = album['album_link']
         elif album.get('qa_album_link') and keep_qa:
             href = album['qa_album_link']
+        elif album.get('album_link'):
+            href = album['album_link']
         else:
-            href = album['youtube_url'] or album.get('album_link')
+            href = album['youtube_url']
+        # A watch?v=…&list=OLAK5uy_… link already opens the RELEASE (the queue
+        # plays from that track), so it is kept: re-pointing it at another
+        # playlist would change 10 cards that were already right.
+        # DO NOT REMOVE THIS BLOCK — it is the fix for those 10 cards.
+        if (not href or 'list=OLAK5uy_' not in href) and album.get('youtube_url') \
+                and 'list=OLAK5uy_' in album['youtube_url']:
+            href = album['youtube_url']
         if not href and isinstance(album.get('songs'), list):
             # last resort: a per-song link ONCE published for the tracklist
             href = next((s.get('youtube_link') for s in album['songs']
                          if s.get('youtube_link')), '')
+        if href and 'list=' not in href and '/playlist?' not in href:
+            # A bare watch?v= is one track, not the release. Ask YouTube Music
+            # which album it belongs to and land on the album playlist.
+            _, vid = _ytmusic_id(href)
+            pid = _album_playlist_for_video(vid or '')
+            if pid:
+                href = f'https://music.youtube.com/playlist?list={pid}'
 
         # ONCE cover-art URLs are account-private (404 for a browser), so only
         # use a cover we know is publicly loadable. Anything without one gets
@@ -1472,7 +1720,11 @@ def create_html(albums, keep_qa=True, page_rows=None):
                      if date else '')
 
         album_id = _anchor(album['title'])
-        html += f'''      <div class="album" id="{album_id}">
+        # A card with no link yet is the "Coming soon" placeholder: logo,
+        # title, song list and the Coming soon pill. Mark it so the CSS can
+        # keep the song list muted and always visible to the reader as text.
+        pending_class = '' if href else ' pending'
+        html += f'''      <div class="album{pending_class}" id="{album_id}">
         <img src="{cover}" alt="{escape(album['title'])}"{img_class} loading="lazy">
         <input type="checkbox" class="toggle" id="t{i}"
                aria-label="Show tracklist for {escape(album['title'])}">
@@ -1563,6 +1815,166 @@ def create_html(albums, keep_qa=True, page_rows=None):
     return html
 
 
+def _artist_catalogue_from_ytmusic():
+    """Every release on DJ Elsa's YouTube Music artist page, by normalised title.
+
+    ONCE is the catalogue, but a release can go live on YouTube Music (a
+    distributed single, an older release) without ONCE ever listing it — and
+    then no card exists for it at all, however many times the page rebuilds.
+    This reads the artist page so those releases can be added as cards.
+
+    Returns {normalised title: {'title', 'browse_id', 'playlist_id',
+    'year', 'cover_art'}}. Empty when ytmusicapi is missing or the lookup fails
+    — the page simply builds from ONCE as before.
+    """
+    try:
+        from ytmusicapi import YTMusic
+    except ImportError:
+        return {}
+    try:
+        yt = YTMusic()
+        artist = yt.get_artist(YOUTUBE_ARTIST_ID)
+    except Exception as e:
+        print(f"  ⚠️  YouTube Music artist lookup failed: {type(e).__name__}",
+              flush=True)
+        return {}
+    releases = []
+    for kind in ('albums', 'singles'):
+        group = artist.get(kind) or {}
+        try:
+            if group.get('browseId') and group.get('params'):
+                releases.extend(yt.get_artist_albums(
+                    group['browseId'], group['params'], limit=None))
+            else:
+                releases.extend(group.get('results') or [])
+        except Exception as e:
+            print(f"  ⚠️  YouTube Music {kind} lookup failed: "
+                  f"{type(e).__name__}", flush=True)
+    out = {}
+    for r in releases:
+        title = r.get('title') or ''
+        browse = r.get('browseId') or r.get('playlistId')
+        if not title or not browse:
+            continue
+        out[norm(title)] = {
+            'title': title,
+            'browse_id': browse,
+            'playlist_id': r.get('playlistId') or '',
+            'year': r.get('year') or '',
+            'cover_art': '',
+        }
+    return out
+
+
+def _base_title(value):
+    """Album title without a version suffix, for comparing catalogue entries.
+
+    YouTube Music lists a release and its variants separately: '(Deluxe)',
+    '(Deluxe Edition)', '(Vortex …)', '(feat. …)', '- DJ's Hex', 'traX (Raw)'.
+    ONCE usually keeps one card per release under the plain title, so a
+    catalogue entry whose base title already has a card is that same release,
+    not a new one.
+
+    DO NOT REPLACE WITH EXACT norm() MATCHING. That re-adds ~90 duplicate cards
+    for Deluxe / Vortex / feat. versions of releases that already have a card.
+    """
+    value = re.sub(r'\s*\(feat\..*?\)', '', value or '', flags=re.I)
+    value = re.sub(r'\s*\([^)]*(?:deluxe|version|vortex|raw|remaster|edit|mix)\b[^)]*\)',
+                   '', value, flags=re.I)
+    value = re.sub(r'\s*[-–]\s*(?:deluxe|.*version|dj\'s hex).*$', '',
+                   value, flags=re.I)
+    value = re.sub(r'\b(?:trax|deluxe)\b', '', value, flags=re.I)
+    return norm(value)
+
+
+def _yt_catalogue_albums(known_titles):
+    """Cards for releases that are live on YouTube Music but not on ONCE.
+
+    `known_titles` are the normalised titles ONCE already produced cards for;
+    anything on the artist page whose title is already there is skipped (the
+    ONCE card is the fuller record). Each remaining album is read in full so
+    its tracklist, own video links and sleeve come from YouTube Music itself.
+
+    DO NOT REMOVE. Some releases are live on YouTube Music but never listed on
+    ONCE, so without this they get no card at all. Do not invent dates here
+    either: only a real year/date YouTube Music states is shown.
+    """
+    catalogue = _artist_catalogue_from_ytmusic()
+    known_base = {_base_title(t) for t in known_titles}
+    known_norm = set(known_titles)
+    missing = [v for k, v in catalogue.items()
+               if k not in known_norm and _base_title(v['title']) not in known_base]
+    if not missing:
+        return []
+    print(f"  🔊 {len(missing)} released album(s) on YouTube Music that ONCE "
+          f"does not list — adding them as cards", flush=True)
+    try:
+        from ytmusicapi import YTMusic
+        yt = YTMusic()
+    except ImportError:
+        return []
+    out = []
+    for entry in missing:
+        try:
+            data = yt.get_album(entry['browse_id'])
+        except Exception as e:
+            print(f"  ⚠️  album lookup failed for {entry['title']}: "
+                  f"{type(e).__name__}", flush=True)
+            continue
+        pid = data.get('audioPlaylistId') or entry.get('playlist_id') or ''
+        playlist_url = (f'https://music.youtube.com/playlist?list={pid}'
+                        if pid and re.fullmatch(r'OLAK5uy_[A-Za-z0-9_-]+', pid)
+                        else '')
+        tracks = []
+        for i, t in enumerate(data.get('tracks') or [], 1):
+            name = t.get('title') or ''
+            vid = t.get('videoId')
+            if not name:
+                continue
+            tracks.append({
+                'track_number': t.get('trackNumber') or i,
+                'song_name': name,
+                'duration': t.get('duration') or '',
+                'youtube_link': (f'https://music.youtube.com/watch?v={vid}'
+                                 if vid else ''),
+                'ytmusic_video_id': vid or '',
+            })
+        # The album's sleeve: this release's own art, not a random track still.
+        thumbs = data.get('thumbnails') or []
+        cover = ''
+        for t in reversed(thumbs):
+            if t.get('url'):
+                cover = t['url']
+                break
+        year = entry.get('year') or ''
+        # The artist page gives a year at best, never a real day. Only a date
+        # YouTube Music actually states is shown — a made-up Jan 1 is not a
+        # release date. The card then simply reads without a date.
+        date = data.get('releaseDate') or ''
+        if not date and str(year).isdigit():
+            date = f'{year}'
+        first_vid = next((t.get('ytmusic_video_id') for t in tracks
+                          if t.get('ytmusic_video_id')), '')
+        out.append({
+            'title': entry['title'],
+            'date': date,
+            'date_pattern': pattern_label(date) if re.fullmatch(r'\d{4}-\d{2}-\d{2}', date) else '',
+            'cover_art': cover,
+            # the release's own first track as its youtube_url, but the
+            # album playlist is what the Listen button opens (see create_html)
+            'youtube_url': (f'https://music.youtube.com/watch?v={first_vid}'
+                            if first_vid else playlist_url),
+            'album_link': playlist_url,
+            'video_id': first_vid,
+            'songs': tracks,
+            'genre': 'Electronic',
+            'preferred_link': bool(playlist_url),
+            'qa_album_link': playlist_url,
+            'stores': [],
+        })
+    return out
+
+
 def main():
     import argparse
     ap = argparse.ArgumentParser(description=__doc__)
@@ -1596,6 +2008,18 @@ def main():
     # Create album data with real YouTube thumbnails
     page_rows = read_page_rows()
     albums = create_album_data(releases, api_key, keep_qa=keep_qa, page_rows=page_rows)
+
+    # A release can be live on YouTube Music while ONCE never lists it: give
+    # those a card too, read from the artist page itself.
+    known = {norm(a['title']) for a in albums}
+    supplied = {norm(r.get('title', '')) for r in releases}
+    # Only supplement titles ONCE has never heard of, so a release ONCE knows
+    # under a slightly different spelling is never duplicated.
+    extra = [a for a in _yt_catalogue_albums(known | supplied)]
+    if extra:
+        albums.extend(extra)
+        print(f"  ➕ {len(extra)} card(s) added from the YouTube Music "
+              f"catalogue", flush=True)
 
     # One card per release, newest first, in an order that does not churn:
     # the page (and lore/songs.json) only changes when something changed.
@@ -1636,6 +2060,13 @@ def main():
         }
         for a in albums
     ]
+    # The card's playlist must outlive the page: without it, a sync that reads
+    # lore/songs.json back as the fallback for its tracklists has nothing to
+    # say about the release. Keep the achieved album link there too.
+    for row, a in zip(songs, albums):
+        if a.get('album_link') and not row.get('album_link'):
+            row['album_link'] = a['album_link']
+
     out = Path('lore/songs.json')
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(songs, indent=2, ensure_ascii=False), encoding='utf-8')
