@@ -604,5 +604,12 @@
   "youtube_url": "https://music.youtube.com/watch?v=0pdiDZ9yb2o",
   "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mcmfZg6HsPLj_8DCtIsibBo7W_wlPBqBk",
   "cover_art": ""
+ },
+ "0e114c76-e103-4b98-962c-4a76f65c4be7": {
+  "title": "Hymns::server Not Servant",
+  "youtube_url": null,
+  "album_link": null,
+  "cover_art": "",
+  "checked_status": "submitted"
  }
 }
