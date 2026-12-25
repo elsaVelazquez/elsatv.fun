@@ -4,27 +4,27 @@
     "date_published": "2026-12-24",
     "date_pattern": "3 · 6 · 0",
     "album_name": "Hymns::server Not Servant",
-    "youtube_link": "",
-    "album_link": "",
+    "youtube_link": "https://music.youtube.com/watch?v=uKav5HYYEDY",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kJmUQ8YIN6zONDY4jwqipsCgKrAbgOYNI",
     "cover_art": "",
     "songs": [
       {
         "track_number": 1,
         "song_name": "I's::eyes",
         "duration": "6:37",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=uKav5HYYEDY"
       },
       {
         "track_number": 2,
         "song_name": "Hymns::server Not Servant",
         "duration": "6:43",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=v1ifu1aA5Cw"
       },
       {
         "track_number": 3,
         "song_name": "Last Time::conquistador",
         "duration": "5:50",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=yEWXhgeyKQU"
       }
     ]
   },
