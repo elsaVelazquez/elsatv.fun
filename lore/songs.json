@@ -1,5 +1,22 @@
 [
   {
+    "song_name": "Sudo::pseudo-randomness",
+    "date_published": "2026-12-25",
+    "date_pattern": "",
+    "album_name": "Sudo::pseudo-randomness",
+    "youtube_link": "https://music.youtube.com/watch?v=ENhZTxraCVg",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lU9OcHloTmKyCZuR-k3XIRP05DuNWxsCY",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Sudo::pseudo-randomness",
+        "duration": "10:03",
+        "youtube_link": "https://music.youtube.com/watch?v=ENhZTxraCVg"
+      }
+    ]
+  },
+  {
     "song_name": "Hymns::server Not Servant",
     "date_published": "2026-12-24",
     "date_pattern": "3 · 6 · 0",
@@ -3511,59 +3528,6 @@
     ]
   },
   {
-    "song_name": "Heat is On",
-    "date_published": "2026-08-13",
-    "date_pattern": "",
-    "album_name": "Heat is On",
-    "youtube_link": "https://music.youtube.com/watch?v=fe_afqdezaM",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mSV-Rt4cBggabDIrRrZQytSd7h2hh4Hrk",
-    "cover_art": "https://i.ytimg.com/vi/fe_afqdezaM/hqdefault.jpg",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Heat is On",
-        "duration": "9:36",
-        "youtube_link": "https://music.youtube.com/watch?v=fe_afqdezaM"
-      },
-      {
-        "track_number": 2,
-        "song_name": "Dark Forward",
-        "duration": "9:40",
-        "youtube_link": "https://music.youtube.com/watch?v=bUE7_M3BLVE"
-      },
-      {
-        "track_number": 3,
-        "song_name": "Missing Lynk",
-        "duration": "3:04",
-        "youtube_link": "https://music.youtube.com/watch?v=9kG-aIBfesE"
-      },
-      {
-        "track_number": 4,
-        "song_name": "Plasma Disco Balls",
-        "duration": "4:17",
-        "youtube_link": "https://music.youtube.com/watch?v=v9cZZroHdOI"
-      },
-      {
-        "track_number": 5,
-        "song_name": "Sun Collision",
-        "duration": "6:17",
-        "youtube_link": "https://music.youtube.com/watch?v=-NMadVyXGUc"
-      },
-      {
-        "track_number": 6,
-        "song_name": "Wielding Reckoning",
-        "duration": "9:07",
-        "youtube_link": "https://music.youtube.com/watch?v=NW-OOXuDfxQ"
-      },
-      {
-        "track_number": 7,
-        "song_name": "Dracula Waltz",
-        "duration": "3:04",
-        "youtube_link": "https://music.youtube.com/watch?v=QazhfZF9voU"
-      }
-    ]
-  },
-  {
     "song_name": "Elfalpha Treats",
     "date_published": "2026-08-12",
     "date_pattern": "",
@@ -3688,6 +3652,66 @@
         "song_name": "The Closer to Death",
         "duration": "2:35",
         "youtube_link": "https://music.youtube.com/watch?v=KoepAOUIuto"
+      }
+    ]
+  },
+  {
+    "song_name": "Heat is On (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Heat is On (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=fe_afqdezaM",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mSV-Rt4cBggabDIrRrZQytSd7h2hh4Hrk",
+    "cover_art": "https://yt3.googleusercontent.com/xx_H8Jx3t6ZRgUo9m5YdBeDdiT5U-QjTh7sto9nIBfRzMcV8IGBk_UUF7fLBcfqXo1aiEOcWCH2lBCVN=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Heat is On (feat. Tessaraia Velazquez)",
+        "duration": "9:36",
+        "youtube_link": "https://music.youtube.com/watch?v=fe_afqdezaM",
+        "ytmusic_video_id": "fe_afqdezaM"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Dark Forward (feat. Tessaraia Velazquez)",
+        "duration": "9:40",
+        "youtube_link": "https://music.youtube.com/watch?v=bUE7_M3BLVE",
+        "ytmusic_video_id": "bUE7_M3BLVE"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Missing Lynk (feat. Tessaraia Velazquez)",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=9kG-aIBfesE",
+        "ytmusic_video_id": "9kG-aIBfesE"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Plasma Disco Balls (feat. Tessaraia Velazquez)",
+        "duration": "4:17",
+        "youtube_link": "https://music.youtube.com/watch?v=v9cZZroHdOI",
+        "ytmusic_video_id": "v9cZZroHdOI"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Sun Collision (feat. Tessaraia Velazquez)",
+        "duration": "6:17",
+        "youtube_link": "https://music.youtube.com/watch?v=-NMadVyXGUc",
+        "ytmusic_video_id": "-NMadVyXGUc"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Wielding Reckoning (feat. Tessaraia Velazquez)",
+        "duration": "9:07",
+        "youtube_link": "https://music.youtube.com/watch?v=NW-OOXuDfxQ",
+        "ytmusic_video_id": "NW-OOXuDfxQ"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Dracula Waltz (feat. Tessaraia Velazquez)",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=QazhfZF9voU",
+        "ytmusic_video_id": "QazhfZF9voU"
       }
     ]
   },
