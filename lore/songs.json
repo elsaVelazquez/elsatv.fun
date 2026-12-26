@@ -1,5 +1,40 @@
 [
   {
+    "song_name": "Divine Spiral::viral Bible",
+    "date_published": "2026-12-27",
+    "date_pattern": "3 · 9 · 0",
+    "album_name": "Divine Spiral::viral Bible",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Elsa Anathoth::obscene Essene",
+        "duration": "4:37",
+        "youtube_link": ""
+      },
+      {
+        "track_number": 2,
+        "song_name": "Snitch Witch::switch Sides",
+        "duration": "2:56",
+        "youtube_link": ""
+      },
+      {
+        "track_number": 3,
+        "song_name": "Juice::golden Goose",
+        "duration": "8:26",
+        "youtube_link": ""
+      },
+      {
+        "track_number": 4,
+        "song_name": "Switch Witch::flatland",
+        "duration": "16:56",
+        "youtube_link": ""
+      }
+    ]
+  },
+  {
     "song_name": "Sudo::pseudo-randomness",
     "date_published": "2026-12-25",
     "date_pattern": "",
@@ -3557,53 +3592,6 @@
     ]
   },
   {
-    "song_name": "Hot Neon Teachers Me Teach",
-    "date_published": "2026-08-12",
-    "date_pattern": "",
-    "album_name": "Hot Neon Teachers Me Teach",
-    "youtube_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lm7eT4Y-POk0cQjWX-pP0jj0gy90K5vHQ",
-    "cover_art": "https://i.ytimg.com/vi/-5F__Xv4CfM/hqdefault.jpg",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Lesson One",
-        "duration": "5:11",
-        "youtube_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM"
-      },
-      {
-        "track_number": 2,
-        "song_name": "Cleopatra Trap House",
-        "duration": "3:14",
-        "youtube_link": "https://music.youtube.com/watch?v=OKZuSjkiSXE"
-      },
-      {
-        "track_number": 3,
-        "song_name": "Nerd Paradise",
-        "duration": "3:43",
-        "youtube_link": "https://music.youtube.com/watch?v=XbaGPag-4iU"
-      },
-      {
-        "track_number": 4,
-        "song_name": "Space Alien Force",
-        "duration": "4:05",
-        "youtube_link": "https://music.youtube.com/watch?v=E_-rJYnXlpc"
-      },
-      {
-        "track_number": 5,
-        "song_name": "The Hymn Above",
-        "duration": "3:14",
-        "youtube_link": "https://music.youtube.com/watch?v=tPrCzauCN-I"
-      },
-      {
-        "track_number": 6,
-        "song_name": "Valley of the Shadow",
-        "duration": "3:59",
-        "youtube_link": "https://music.youtube.com/watch?v=BKiHdwSJ3zM"
-      }
-    ]
-  },
-  {
     "song_name": "Are We Closer Yet",
     "date_published": "2026-06-30",
     "date_pattern": "6 · 3 · 0",
@@ -3910,6 +3898,59 @@
     ]
   },
   {
+    "song_name": "Hot Neon Teachers Me Teach (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Hot Neon Teachers Me Teach (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lm7eT4Y-POk0cQjWX-pP0jj0gy90K5vHQ",
+    "cover_art": "https://yt3.googleusercontent.com/ZvyElBSsmdsmkXLL2nYMFERuEBkaahuu-OEZ9h4pTTWoQR9OwuUhwq3WMwUvecgqbnE8hd2-7tZLTLx4=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Lesson One (feat. Tessaraia Velazquez)",
+        "duration": "5:11",
+        "youtube_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM",
+        "ytmusic_video_id": "-5F__Xv4CfM"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Cleopatra Trap House (feat. Tessaraia Velazquez)",
+        "duration": "3:14",
+        "youtube_link": "https://music.youtube.com/watch?v=OKZuSjkiSXE",
+        "ytmusic_video_id": "OKZuSjkiSXE"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Nerd Paradise (feat. Tessaraia Velazquez)",
+        "duration": "3:43",
+        "youtube_link": "https://music.youtube.com/watch?v=XbaGPag-4iU",
+        "ytmusic_video_id": "XbaGPag-4iU"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Space Alien Force (feat. Tessaraia Velazquez)",
+        "duration": "4:05",
+        "youtube_link": "https://music.youtube.com/watch?v=E_-rJYnXlpc",
+        "ytmusic_video_id": "E_-rJYnXlpc"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Hymn Above (feat. Tessaraia Velazquez)",
+        "duration": "3:14",
+        "youtube_link": "https://music.youtube.com/watch?v=tPrCzauCN-I",
+        "ytmusic_video_id": "tPrCzauCN-I"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Valley of the Shadow (feat. Tessaraia Velazquez)",
+        "duration": "3:59",
+        "youtube_link": "https://music.youtube.com/watch?v=BKiHdwSJ3zM",
+        "ytmusic_video_id": "BKiHdwSJ3zM"
+      }
+    ]
+  },
+  {
     "song_name": "Iron March Lullaby (feat. Tessaraia Velazquez)",
     "date_published": "2026",
     "date_pattern": "",
@@ -4050,24 +4091,6 @@
         "duration": "2:31",
         "youtube_link": "https://music.youtube.com/watch?v=vaX1Gw0tc7g",
         "ytmusic_video_id": "vaX1Gw0tc7g"
-      }
-    ]
-  },
-  {
-    "song_name": "Green Halloween (feat. Tessaraia Velazquez)",
-    "date_published": "",
-    "date_pattern": "",
-    "album_name": "Green Halloween (feat. Tessaraia Velazquez)",
-    "youtube_link": "https://music.youtube.com/watch?v=4J5L-FUdCMU",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nwdlwv3ITFiKbZ0tjxFKd7rjulgsGbRzE",
-    "cover_art": "https://yt3.googleusercontent.com/_nJ1TekvQwFu7Axu5oNa0sBryGDf6yykhfEKz7rJ_wa6uPkgx9FV2X3L23Fzza8jLGklNaY6ecT1d0s=w544-h544-l90-rj",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Green Halloween (feat. Tessaraia Velazquez)",
-        "duration": "6:27",
-        "youtube_link": "https://music.youtube.com/watch?v=4J5L-FUdCMU",
-        "ytmusic_video_id": "4J5L-FUdCMU"
       }
     ]
   }
