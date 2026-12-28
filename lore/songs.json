@@ -4,33 +4,33 @@
     "date_published": "2026-12-27",
     "date_pattern": "3 · 9 · 0",
     "album_name": "Divine Spiral::viral Bible",
-    "youtube_link": "",
-    "album_link": "",
+    "youtube_link": "https://music.youtube.com/watch?v=kEeTJqKJuqI",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_m0_00BugDOf1qJh_-bCZhXwNdOy9e8K_Y",
     "cover_art": "",
     "songs": [
       {
         "track_number": 1,
         "song_name": "Elsa Anathoth::obscene Essene",
         "duration": "4:37",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=kEeTJqKJuqI"
       },
       {
         "track_number": 2,
         "song_name": "Snitch Witch::switch Sides",
         "duration": "2:56",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=n3TH8dEdqAM"
       },
       {
         "track_number": 3,
         "song_name": "Juice::golden Goose",
         "duration": "8:26",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=3c-OCsD2KQE"
       },
       {
         "track_number": 4,
         "song_name": "Switch Witch::flatland",
         "duration": "16:56",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=BnydKvLBuoY"
       }
     ]
   },
@@ -4091,6 +4091,24 @@
         "duration": "2:31",
         "youtube_link": "https://music.youtube.com/watch?v=vaX1Gw0tc7g",
         "ytmusic_video_id": "vaX1Gw0tc7g"
+      }
+    ]
+  },
+  {
+    "song_name": "Green Halloween (feat. Tessaraia Velazquez)",
+    "date_published": "",
+    "date_pattern": "",
+    "album_name": "Green Halloween (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=4J5L-FUdCMU",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nwdlwv3ITFiKbZ0tjxFKd7rjulgsGbRzE",
+    "cover_art": "https://yt3.googleusercontent.com/_nJ1TekvQwFu7Axu5oNa0sBryGDf6yykhfEKz7rJ_wa6uPkgx9FV2X3L23Fzza8jLGklNaY6ecT1d0s=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Green Halloween (feat. Tessaraia Velazquez)",
+        "duration": "6:27",
+        "youtube_link": "https://music.youtube.com/watch?v=4J5L-FUdCMU",
+        "ytmusic_video_id": "4J5L-FUdCMU"
       }
     ]
   }
