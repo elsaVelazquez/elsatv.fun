@@ -4,21 +4,21 @@
     "date_published": "2026-12-28",
     "date_pattern": "3 · 0 · 0",
     "album_name": "Which Witch::doctor",
-    "youtube_link": "",
-    "album_link": "",
+    "youtube_link": "https://music.youtube.com/watch?v=vYTTBiJ3g-U",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_k2-xXqNMEvKt1QZ3nc4dIbE8igVFqU1Yo",
     "cover_art": "",
     "songs": [
       {
         "track_number": 1,
         "song_name": "Which Witch::doctor",
         "duration": "9:59",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=vYTTBiJ3g-U"
       },
       {
         "track_number": 2,
         "song_name": "Retrospectivity::nativity",
         "duration": "3:18",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=HzrpZ16YezQ"
       }
     ]
   },
