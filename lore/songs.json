@@ -3825,6 +3825,73 @@
     ]
   },
   {
+    "song_name": "Skip To My Looz",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Skip To My Looz",
+    "youtube_link": "https://music.youtube.com/watch?v=E6lVtT59Yos",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_ktCuj9noxtExmLuUUEue732l5uyPenLzI",
+    "cover_art": "https://yt3.googleusercontent.com/KHbMfbyX-_zEzuki1WTlSx4ETPn7XzBbQFIcmeP4boK6m0e7ryPyPGqGiZXnklLlM9FKYyve_bSP_Rw=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Skip To My Looz (Digital Electrica Version)",
+        "duration": "7:38",
+        "youtube_link": "https://music.youtube.com/watch?v=E6lVtT59Yos",
+        "ytmusic_video_id": "E6lVtT59Yos"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Skip To My Looz (Mad Hatters the Experiments Made Me Cry Version)",
+        "duration": "6:56",
+        "youtube_link": "https://music.youtube.com/watch?v=WZPNyIUAYoA",
+        "ytmusic_video_id": "WZPNyIUAYoA"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Skip To My Looz (Ever Darker Version)",
+        "duration": "7:12",
+        "youtube_link": "https://music.youtube.com/watch?v=3JlQqFOoL8c",
+        "ytmusic_video_id": "3JlQqFOoL8c"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Skip To My Looz (Dr Who Version)",
+        "duration": "6:35",
+        "youtube_link": "https://music.youtube.com/watch?v=xw3WR7aK4tM",
+        "ytmusic_video_id": "xw3WR7aK4tM"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Skip To My Looz (Text Junkie Version)",
+        "duration": "6:01",
+        "youtube_link": "https://music.youtube.com/watch?v=w6qXfl7rSCg",
+        "ytmusic_video_id": "w6qXfl7rSCg"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Skip To My Looz (Happy Electronic Version)",
+        "duration": "6:15",
+        "youtube_link": "https://music.youtube.com/watch?v=P_8dVUemMoo",
+        "ytmusic_video_id": "P_8dVUemMoo"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Skip To My Looz (Happy To Bounce Version)",
+        "duration": "6:00",
+        "youtube_link": "https://music.youtube.com/watch?v=gZzeDIpsgxs",
+        "ytmusic_video_id": "gZzeDIpsgxs"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Skip To My Looz (Longing Version)",
+        "duration": "4:04",
+        "youtube_link": "https://music.youtube.com/watch?v=sDtSK7yl5oA",
+        "ytmusic_video_id": "sDtSK7yl5oA"
+      }
+    ]
+  },
+  {
     "song_name": "Hot Neon Teachers Me Teach (feat. Tessaraia Velazquez)",
     "date_published": "2026",
     "date_pattern": "",
