@@ -17,7 +17,7 @@
       {
         "track_number": 2,
         "song_name": "Retrospectivity::nativity",
-        "duration": "",
+        "duration": "3:18",
         "youtube_link": ""
       }
     ]
@@ -3765,66 +3765,6 @@
     ]
   },
   {
-    "song_name": "Deep Concentration Robot Lullabies",
-    "date_published": "2026",
-    "date_pattern": "",
-    "album_name": "Deep Concentration Robot Lullabies",
-    "youtube_link": "https://music.youtube.com/watch?v=QoAyxUDOXXM",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lPIKJtDrc2_LvMYLydjuxMaHYa2YDZyY0",
-    "cover_art": "https://yt3.googleusercontent.com/5jkoiCH7bktZqOci7758Kn0Le8zNwatgNp4AODdqmi90E8DieZUI0svMbsvLKdHtFWgj3QKCcSmBn6w3=w544-h544-l90-rj",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Mechanical Lullaby (Removable Parts Version)",
-        "duration": "3:10",
-        "youtube_link": "https://music.youtube.com/watch?v=QoAyxUDOXXM",
-        "ytmusic_video_id": "QoAyxUDOXXM"
-      },
-      {
-        "track_number": 2,
-        "song_name": "Mechanical Lullaby (Already Whole Version)",
-        "duration": "8:00",
-        "youtube_link": "https://music.youtube.com/watch?v=khhLMhP6lxc",
-        "ytmusic_video_id": "khhLMhP6lxc"
-      },
-      {
-        "track_number": 3,
-        "song_name": "Ballad of the Velvet Pup (Puppy Nightmare Version)",
-        "duration": "2:11",
-        "youtube_link": "https://music.youtube.com/watch?v=z89MTD8TVqU",
-        "ytmusic_video_id": "z89MTD8TVqU"
-      },
-      {
-        "track_number": 4,
-        "song_name": "Ballad of the Velvet Pup (Spooky Version)",
-        "duration": "2:11",
-        "youtube_link": "https://music.youtube.com/watch?v=p-KTul4a8cw",
-        "ytmusic_video_id": "p-KTul4a8cw"
-      },
-      {
-        "track_number": 5,
-        "song_name": "The Clockwork Lullaby (Baby Emotes Version)",
-        "duration": "8:00",
-        "youtube_link": "https://music.youtube.com/watch?v=__yVB93Z7zk",
-        "ytmusic_video_id": "__yVB93Z7zk"
-      },
-      {
-        "track_number": 6,
-        "song_name": "Clockwork Lullaby (Hum V Version)",
-        "duration": "2:48",
-        "youtube_link": "https://music.youtube.com/watch?v=qywKVhOjFfI",
-        "ytmusic_video_id": "qywKVhOjFfI"
-      },
-      {
-        "track_number": 7,
-        "song_name": "The Clockwork Sermon (Strange Voices Version)",
-        "duration": "3:05",
-        "youtube_link": "https://music.youtube.com/watch?v=eJPWPhLGoeQ",
-        "ytmusic_video_id": "eJPWPhLGoeQ"
-      }
-    ]
-  },
-  {
     "song_name": "Skip To My Looz",
     "date_published": "2026",
     "date_pattern": "",
@@ -4045,24 +3985,6 @@
         "duration": "1:51",
         "youtube_link": "https://music.youtube.com/watch?v=Yd2ZIoIKbhs",
         "ytmusic_video_id": "Yd2ZIoIKbhs"
-      }
-    ]
-  },
-  {
-    "song_name": "Anubis Party Balloon traX (Raw)",
-    "date_published": "2026",
-    "date_pattern": "",
-    "album_name": "Anubis Party Balloon traX (Raw)",
-    "youtube_link": "https://music.youtube.com/watch?v=whV7u3jKjnA",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kHsEH8Kz6j2dm2R32cQIBM_HJJEsnx5wg",
-    "cover_art": "https://yt3.googleusercontent.com/oMPK9_JUnJVzR2t2tb8fu7_KBCMJuv84ItLby8J-7uxKatSUp06dHSNyxIvn8GuwxS_PShNLwSt7MSRHCw=w544-h544-l90-rj",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Anubis Party Balloon traX (Raw)",
-        "duration": "1:07",
-        "youtube_link": "https://music.youtube.com/watch?v=whV7u3jKjnA",
-        "ytmusic_video_id": "whV7u3jKjnA"
       }
     ]
   },
