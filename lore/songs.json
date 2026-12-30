@@ -1,5 +1,22 @@
 [
   {
+    "song_name": "What Elsa::elsa",
+    "date_published": "2026-12-29",
+    "date_pattern": "3 · 0 · 0",
+    "album_name": "What Elsa::elsa",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "What Elsa::elsa",
+        "duration": "5:03",
+        "youtube_link": ""
+      }
+    ]
+  },
+  {
     "song_name": "Which Witch::doctor",
     "date_published": "2026-12-28",
     "date_pattern": "3 · 0 · 0",
@@ -3569,23 +3586,6 @@
     ]
   },
   {
-    "song_name": "Sunshine",
-    "date_published": "2026-08-13",
-    "date_pattern": "",
-    "album_name": "Sunshine",
-    "youtube_link": "https://music.youtube.com/watch?v=9KkJMjhEK90",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nQXi_31-ZXvEXPIrH9E9A_NhSlS3DNrro",
-    "cover_art": "https://i.ytimg.com/vi/9KkJMjhEK90/hqdefault.jpg",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Sunshine",
-        "duration": "4:12",
-        "youtube_link": "https://music.youtube.com/watch?v=9KkJMjhEK90"
-      }
-    ]
-  },
-  {
     "song_name": "Are We Closer Yet",
     "date_published": "2026-06-30",
     "date_pattern": "6 · 3 · 0",
@@ -3888,6 +3888,24 @@
         "duration": "4:04",
         "youtube_link": "https://music.youtube.com/watch?v=sDtSK7yl5oA",
         "ytmusic_video_id": "sDtSK7yl5oA"
+      }
+    ]
+  },
+  {
+    "song_name": "Sunshine (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Sunshine (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=9KkJMjhEK90",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nQXi_31-ZXvEXPIrH9E9A_NhSlS3DNrro",
+    "cover_art": "https://yt3.googleusercontent.com/frIAQ--MIeEiMmcv5B7EUCjrexnSCTazHp96XS2to6K4EBj2ACn8Ef6ojTA9jMLSklNNW3_m1e73FQY2Dw=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Sunshine (feat. Tessaraia Velazquez)",
+        "duration": "4:12",
+        "youtube_link": "https://music.youtube.com/watch?v=9KkJMjhEK90",
+        "ytmusic_video_id": "9KkJMjhEK90"
       }
     ]
   },
