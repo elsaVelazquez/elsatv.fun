@@ -1,5 +1,22 @@
 [
   {
+    "song_name": "Bardo::barcode",
+    "date_published": "2026-12-30",
+    "date_pattern": "3 · 3 · 0",
+    "album_name": "Bardo::barcode",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Bardo::barcode",
+        "duration": "3:41",
+        "youtube_link": ""
+      }
+    ]
+  },
+  {
     "song_name": "What Elsa::elsa",
     "date_published": "2026-12-29",
     "date_pattern": "3 · 0 · 0",
@@ -3533,59 +3550,6 @@
     ]
   },
   {
-    "song_name": "Amusing My Muse",
-    "date_published": "2026-08-17",
-    "date_pattern": "",
-    "album_name": "Amusing My Muse",
-    "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nsM2EMYdmHMGcOI2lcFCPff-r_TcjYDIk",
-    "cover_art": "https://i.ytimg.com/vi/yNW9yFlM7oQ/hqdefault.jpg",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Plasma Jelly Donut",
-        "duration": "3:22",
-        "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ"
-      },
-      {
-        "track_number": 2,
-        "song_name": "I Seek Joy",
-        "duration": "3:00",
-        "youtube_link": "https://music.youtube.com/watch?v=MwpiSsLDh9Y"
-      },
-      {
-        "track_number": 3,
-        "song_name": "Demon Seeds Needs",
-        "duration": "3:04",
-        "youtube_link": "https://music.youtube.com/watch?v=Zr937xgCcKw"
-      },
-      {
-        "track_number": 4,
-        "song_name": "Chefs Kiss",
-        "duration": "2:12",
-        "youtube_link": "https://music.youtube.com/watch?v=EDjvFgvxm0U"
-      },
-      {
-        "track_number": 5,
-        "song_name": "Lesson Two",
-        "duration": "3:28",
-        "youtube_link": "https://music.youtube.com/watch?v=HXCi7FkWV0c"
-      },
-      {
-        "track_number": 6,
-        "song_name": "Origin Hymn",
-        "duration": "3:43",
-        "youtube_link": "https://music.youtube.com/watch?v=QL_oBLRbayE"
-      },
-      {
-        "track_number": 7,
-        "song_name": "Digital V",
-        "duration": "5:28",
-        "youtube_link": "https://music.youtube.com/watch?v=Vf4eGyPW2Cs"
-      }
-    ]
-  },
-  {
     "song_name": "Are We Closer Yet",
     "date_published": "2026-06-30",
     "date_pattern": "6 · 3 · 0",
@@ -3634,6 +3598,66 @@
         "song_name": "The Closer to Death",
         "duration": "2:35",
         "youtube_link": "https://music.youtube.com/watch?v=KoepAOUIuto"
+      }
+    ]
+  },
+  {
+    "song_name": "Amusing My Muse (feat. Tessaraia)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Amusing My Muse (feat. Tessaraia)",
+    "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nsM2EMYdmHMGcOI2lcFCPff-r_TcjYDIk",
+    "cover_art": "https://yt3.googleusercontent.com/CAeubf9tdVtT_9PLLgBCT1ytZQFybmRFPNAvZ2MpUJQngMtP0LLDEPEjlIYvWBQtjnua4GDgTnDOoLQ=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Plasma Jelly Donut (feat. Tessaraia)",
+        "duration": "3:22",
+        "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ",
+        "ytmusic_video_id": "yNW9yFlM7oQ"
+      },
+      {
+        "track_number": 2,
+        "song_name": "I Seek Joy (feat. Tessaraia)",
+        "duration": "3:00",
+        "youtube_link": "https://music.youtube.com/watch?v=MwpiSsLDh9Y",
+        "ytmusic_video_id": "MwpiSsLDh9Y"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Demon Seeds Needs (feat. Tessaraia)",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=Zr937xgCcKw",
+        "ytmusic_video_id": "Zr937xgCcKw"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Chefs Kiss (feat. Tessaraia)",
+        "duration": "2:12",
+        "youtube_link": "https://music.youtube.com/watch?v=EDjvFgvxm0U",
+        "ytmusic_video_id": "EDjvFgvxm0U"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Lesson Two (feat. Tessaraia)",
+        "duration": "3:28",
+        "youtube_link": "https://music.youtube.com/watch?v=HXCi7FkWV0c",
+        "ytmusic_video_id": "HXCi7FkWV0c"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Origin Hymn (feat. Tessaraia)",
+        "duration": "3:43",
+        "youtube_link": "https://music.youtube.com/watch?v=QL_oBLRbayE",
+        "ytmusic_video_id": "QL_oBLRbayE"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Digital V (feat. Tessaraia)",
+        "duration": "5:28",
+        "youtube_link": "https://music.youtube.com/watch?v=Vf4eGyPW2Cs",
+        "ytmusic_video_id": "Vf4eGyPW2Cs"
       }
     ]
   },
