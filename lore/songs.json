@@ -4,15 +4,15 @@
     "date_published": "2026-12-29",
     "date_pattern": "3 · 0 · 0",
     "album_name": "What Elsa::elsa",
-    "youtube_link": "",
-    "album_link": "",
+    "youtube_link": "https://music.youtube.com/watch?v=YCDAbdMHaPE",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kV8whrgAU1lqIXytOZtEASDPOFzatuC9E",
     "cover_art": "",
     "songs": [
       {
         "track_number": 1,
         "song_name": "What Elsa::elsa",
         "duration": "5:03",
-        "youtube_link": ""
+        "youtube_link": "https://music.youtube.com/watch?v=YCDAbdMHaPE"
       }
     ]
   },
