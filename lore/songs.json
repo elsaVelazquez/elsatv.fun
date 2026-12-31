@@ -1,5 +1,22 @@
 [
   {
+    "song_name": "Species::awareness",
+    "date_published": "2026-12-31",
+    "date_pattern": "3 · 3 · 0",
+    "album_name": "Species::awareness",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Species::awareness",
+        "duration": "4:25",
+        "youtube_link": ""
+      }
+    ]
+  },
+  {
     "song_name": "Bardo::barcode",
     "date_published": "2026-12-30",
     "date_pattern": "3 · 3 · 0",
@@ -3485,71 +3502,6 @@
     ]
   },
   {
-    "song_name": "Deep Concentration Bag Pipes Pay the Piper",
-    "date_published": "2026-08-17",
-    "date_pattern": "",
-    "album_name": "Deep Concentration Bag Pipes Pay the Piper",
-    "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU&list=OLAK5uy_lJjAuscQtzh_mM0DcdUnjF-EydGBQlDXA",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_n_iI8ErokGsGhu9PR1y49-Uol38lnEfdU",
-    "cover_art": "https://i.ytimg.com/vi/MYznb0ELGwU/hqdefault.jpg",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Kinder Garden C​lean Up",
-        "duration": "2:27",
-        "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU"
-      },
-      {
-        "track_number": 2,
-        "song_name": "Neon Halo",
-        "duration": "2:06",
-        "youtube_link": "https://music.youtube.com/watch?v=sakoyJua_04"
-      },
-      {
-        "track_number": 3,
-        "song_name": "Repulsion Propulsion Engine",
-        "duration": "2:23",
-        "youtube_link": "https://music.youtube.com/watch?v=EKK4fohS2BQ"
-      },
-      {
-        "track_number": 4,
-        "song_name": "Siatan Contagion",
-        "duration": "3:18",
-        "youtube_link": "https://music.youtube.com/watch?v=qBq2Eg2jdks"
-      },
-      {
-        "track_number": 5,
-        "song_name": "Siatan Contagion",
-        "duration": "2:19",
-        "youtube_link": "https://music.youtube.com/watch?v=qBq2Eg2jdks"
-      },
-      {
-        "track_number": 6,
-        "song_name": "The Lab Rat Zoo",
-        "duration": "2:34",
-        "youtube_link": "https://music.youtube.com/watch?v=YrTS5ZuQf8c"
-      },
-      {
-        "track_number": 7,
-        "song_name": "The Lab Rat Zoo",
-        "duration": "2:03",
-        "youtube_link": "https://music.youtube.com/watch?v=YrTS5ZuQf8c"
-      },
-      {
-        "track_number": 8,
-        "song_name": "Threats From Beyond the Veil",
-        "duration": "2:59",
-        "youtube_link": "https://music.youtube.com/watch?v=U7HdtdwL6Vk"
-      },
-      {
-        "track_number": 9,
-        "song_name": "Threats From Beyond the Veil",
-        "duration": "3:00",
-        "youtube_link": "https://music.youtube.com/watch?v=U7HdtdwL6Vk"
-      }
-    ]
-  },
-  {
     "song_name": "Are We Closer Yet",
     "date_published": "2026-06-30",
     "date_pattern": "6 · 3 · 0",
@@ -3598,6 +3550,80 @@
         "song_name": "The Closer to Death",
         "duration": "2:35",
         "youtube_link": "https://music.youtube.com/watch?v=KoepAOUIuto"
+      }
+    ]
+  },
+  {
+    "song_name": "Deep Concentration Bag Pipes Pay the Piper",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Deep Concentration Bag Pipes Pay the Piper",
+    "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_n_iI8ErokGsGhu9PR1y49-Uol38lnEfdU",
+    "cover_art": "https://yt3.googleusercontent.com/JAg0eIhtfJrFK2EAYNINJem5Dgf9Hbin51j3DbYx0ueLw-XwXG_TkMEHnzBK14pZaE_53UXwUahuUMY=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Kinder Garden C​lean Up (Concentration Version)",
+        "duration": "2:27",
+        "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU",
+        "ytmusic_video_id": "MYznb0ELGwU"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Neon Halo (Midnight Misirlou Version)",
+        "duration": "2:06",
+        "youtube_link": "https://music.youtube.com/watch?v=sakoyJua_04",
+        "ytmusic_video_id": "sakoyJua_04"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Repulsion Propulsion Engine (Devil's Waltz Version)",
+        "duration": "2:23",
+        "youtube_link": "https://music.youtube.com/watch?v=EKK4fohS2BQ",
+        "ytmusic_video_id": "EKK4fohS2BQ"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Siatan Contagion (Strikes Twice Version)",
+        "duration": "3:18",
+        "youtube_link": "https://music.youtube.com/watch?v=uFtMe-P19IM",
+        "ytmusic_video_id": "uFtMe-P19IM"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Siatan Contagion (Strike 1 Version)",
+        "duration": "2:19",
+        "youtube_link": "https://music.youtube.com/watch?v=qBq2Eg2jdks",
+        "ytmusic_video_id": "qBq2Eg2jdks"
+      },
+      {
+        "track_number": 6,
+        "song_name": "The Lab Rat Zoo (Flamenco Villain 2 Version)",
+        "duration": "2:34",
+        "youtube_link": "https://music.youtube.com/watch?v=Io8UMKspjJ0",
+        "ytmusic_video_id": "Io8UMKspjJ0"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Lab Rat Zoo (Flamenco Villain Version)",
+        "duration": "2:03",
+        "youtube_link": "https://music.youtube.com/watch?v=YrTS5ZuQf8c",
+        "ytmusic_video_id": "YrTS5ZuQf8c"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Threats From Beyond the Veil (Haunted Lambada 1 Version)",
+        "duration": "2:59",
+        "youtube_link": "https://music.youtube.com/watch?v=a4FeIRotxac",
+        "ytmusic_video_id": "a4FeIRotxac"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Threats From Beyond the Veil (Haunted Lambada 2 Version)",
+        "duration": "3:00",
+        "youtube_link": "https://music.youtube.com/watch?v=U7HdtdwL6Vk",
+        "ytmusic_video_id": "U7HdtdwL6Vk"
       }
     ]
   },
@@ -4001,6 +4027,38 @@
         "duration": "13:17",
         "youtube_link": "https://music.youtube.com/watch?v=R5CLvJxOG98",
         "ytmusic_video_id": "R5CLvJxOG98"
+      }
+    ]
+  },
+  {
+    "song_name": "Elfalpha Treats (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Elfalpha Treats (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=0HhAEIqSZqo",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nZoVFJIkaypBXFvmZVm2SyZgRmxFBIqqc",
+    "cover_art": "https://yt3.googleusercontent.com/C3vLyi-uwb8OpqLVJAHQoShinD7nJwz22FfujwRT3w1fH3c2f-MRF9O9XeW_Z3_JB2wuBNseW54-_AyX=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Sky Candy (feat. Tessaraia Velazquez)",
+        "duration": "3:22",
+        "youtube_link": "https://music.youtube.com/watch?v=0HhAEIqSZqo",
+        "ytmusic_video_id": "0HhAEIqSZqo"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Puppy Loving Alphas (feat. Tessaraia Velazquez)",
+        "duration": "3:57",
+        "youtube_link": "https://music.youtube.com/watch?v=esYQnHY6Zq4",
+        "ytmusic_video_id": "esYQnHY6Zq4"
+      },
+      {
+        "track_number": 3,
+        "song_name": "My Leash (feat. Tessaraia Velazquez)",
+        "duration": "2:20",
+        "youtube_link": "https://music.youtube.com/watch?v=LLKNnYmlWsM",
+        "ytmusic_video_id": "LLKNnYmlWsM"
       }
     ]
   },
