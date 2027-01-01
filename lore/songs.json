@@ -1,5 +1,39 @@
 [
   {
+    "song_name": "Species::awareness",
+    "date_published": "2026-12-31",
+    "date_pattern": "3 · 3 · 0",
+    "album_name": "Species::awareness",
+    "youtube_link": "https://music.youtube.com/watch?v=1eT1NP84_4Q",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lsmpR3MxYtmPdp8NNcsUNa_sM_32tF8xE",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Species::awareness",
+        "duration": "4:25",
+        "youtube_link": "https://music.youtube.com/watch?v=1eT1NP84_4Q"
+      }
+    ]
+  },
+  {
+    "song_name": "Bardo::barcode",
+    "date_published": "2026-12-30",
+    "date_pattern": "3 · 3 · 0",
+    "album_name": "Bardo::barcode",
+    "youtube_link": "https://music.youtube.com/watch?v=1GAKpFVCweU",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_ntfouhvDwdQ03p_zCpUbAunhVdxq-fOyo",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Bardo::barcode",
+        "duration": "3:41",
+        "youtube_link": "https://music.youtube.com/watch?v=1GAKpFVCweU"
+      }
+    ]
+  },
+  {
     "song_name": "What Elsa::elsa",
     "date_published": "2026-12-29",
     "date_pattern": "3 · 0 · 0",
@@ -3468,124 +3502,6 @@
     ]
   },
   {
-    "song_name": "Deep Concentration Bag Pipes Pay the Piper",
-    "date_published": "2026-08-17",
-    "date_pattern": "",
-    "album_name": "Deep Concentration Bag Pipes Pay the Piper",
-    "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU&list=OLAK5uy_lJjAuscQtzh_mM0DcdUnjF-EydGBQlDXA",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_n_iI8ErokGsGhu9PR1y49-Uol38lnEfdU",
-    "cover_art": "https://i.ytimg.com/vi/MYznb0ELGwU/hqdefault.jpg",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Kinder Garden C​lean Up",
-        "duration": "2:27",
-        "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU"
-      },
-      {
-        "track_number": 2,
-        "song_name": "Neon Halo",
-        "duration": "2:06",
-        "youtube_link": "https://music.youtube.com/watch?v=sakoyJua_04"
-      },
-      {
-        "track_number": 3,
-        "song_name": "Repulsion Propulsion Engine",
-        "duration": "2:23",
-        "youtube_link": "https://music.youtube.com/watch?v=EKK4fohS2BQ"
-      },
-      {
-        "track_number": 4,
-        "song_name": "Siatan Contagion",
-        "duration": "3:18",
-        "youtube_link": "https://music.youtube.com/watch?v=qBq2Eg2jdks"
-      },
-      {
-        "track_number": 5,
-        "song_name": "Siatan Contagion",
-        "duration": "2:19",
-        "youtube_link": "https://music.youtube.com/watch?v=qBq2Eg2jdks"
-      },
-      {
-        "track_number": 6,
-        "song_name": "The Lab Rat Zoo",
-        "duration": "2:34",
-        "youtube_link": "https://music.youtube.com/watch?v=YrTS5ZuQf8c"
-      },
-      {
-        "track_number": 7,
-        "song_name": "The Lab Rat Zoo",
-        "duration": "2:03",
-        "youtube_link": "https://music.youtube.com/watch?v=YrTS5ZuQf8c"
-      },
-      {
-        "track_number": 8,
-        "song_name": "Threats From Beyond the Veil",
-        "duration": "2:59",
-        "youtube_link": "https://music.youtube.com/watch?v=U7HdtdwL6Vk"
-      },
-      {
-        "track_number": 9,
-        "song_name": "Threats From Beyond the Veil",
-        "duration": "3:00",
-        "youtube_link": "https://music.youtube.com/watch?v=U7HdtdwL6Vk"
-      }
-    ]
-  },
-  {
-    "song_name": "Amusing My Muse",
-    "date_published": "2026-08-17",
-    "date_pattern": "",
-    "album_name": "Amusing My Muse",
-    "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nsM2EMYdmHMGcOI2lcFCPff-r_TcjYDIk",
-    "cover_art": "https://i.ytimg.com/vi/yNW9yFlM7oQ/hqdefault.jpg",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Plasma Jelly Donut",
-        "duration": "3:22",
-        "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ"
-      },
-      {
-        "track_number": 2,
-        "song_name": "I Seek Joy",
-        "duration": "3:00",
-        "youtube_link": "https://music.youtube.com/watch?v=MwpiSsLDh9Y"
-      },
-      {
-        "track_number": 3,
-        "song_name": "Demon Seeds Needs",
-        "duration": "3:04",
-        "youtube_link": "https://music.youtube.com/watch?v=Zr937xgCcKw"
-      },
-      {
-        "track_number": 4,
-        "song_name": "Chefs Kiss",
-        "duration": "2:12",
-        "youtube_link": "https://music.youtube.com/watch?v=EDjvFgvxm0U"
-      },
-      {
-        "track_number": 5,
-        "song_name": "Lesson Two",
-        "duration": "3:28",
-        "youtube_link": "https://music.youtube.com/watch?v=HXCi7FkWV0c"
-      },
-      {
-        "track_number": 6,
-        "song_name": "Origin Hymn",
-        "duration": "3:43",
-        "youtube_link": "https://music.youtube.com/watch?v=QL_oBLRbayE"
-      },
-      {
-        "track_number": 7,
-        "song_name": "Digital V",
-        "duration": "5:28",
-        "youtube_link": "https://music.youtube.com/watch?v=Vf4eGyPW2Cs"
-      }
-    ]
-  },
-  {
     "song_name": "Are We Closer Yet",
     "date_published": "2026-06-30",
     "date_pattern": "6 · 3 · 0",
@@ -3634,6 +3550,641 @@
         "song_name": "The Closer to Death",
         "duration": "2:35",
         "youtube_link": "https://music.youtube.com/watch?v=KoepAOUIuto"
+      }
+    ]
+  },
+  {
+    "song_name": "Deep Concentration Bag Pipes Pay the Piper",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Deep Concentration Bag Pipes Pay the Piper",
+    "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_n_iI8ErokGsGhu9PR1y49-Uol38lnEfdU",
+    "cover_art": "https://yt3.googleusercontent.com/JAg0eIhtfJrFK2EAYNINJem5Dgf9Hbin51j3DbYx0ueLw-XwXG_TkMEHnzBK14pZaE_53UXwUahuUMY=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Kinder Garden C​lean Up (Concentration Version)",
+        "duration": "2:27",
+        "youtube_link": "https://music.youtube.com/watch?v=MYznb0ELGwU",
+        "ytmusic_video_id": "MYznb0ELGwU"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Neon Halo (Midnight Misirlou Version)",
+        "duration": "2:06",
+        "youtube_link": "https://music.youtube.com/watch?v=sakoyJua_04",
+        "ytmusic_video_id": "sakoyJua_04"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Repulsion Propulsion Engine (Devil's Waltz Version)",
+        "duration": "2:23",
+        "youtube_link": "https://music.youtube.com/watch?v=EKK4fohS2BQ",
+        "ytmusic_video_id": "EKK4fohS2BQ"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Siatan Contagion (Strikes Twice Version)",
+        "duration": "3:18",
+        "youtube_link": "https://music.youtube.com/watch?v=uFtMe-P19IM",
+        "ytmusic_video_id": "uFtMe-P19IM"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Siatan Contagion (Strike 1 Version)",
+        "duration": "2:19",
+        "youtube_link": "https://music.youtube.com/watch?v=qBq2Eg2jdks",
+        "ytmusic_video_id": "qBq2Eg2jdks"
+      },
+      {
+        "track_number": 6,
+        "song_name": "The Lab Rat Zoo (Flamenco Villain 2 Version)",
+        "duration": "2:34",
+        "youtube_link": "https://music.youtube.com/watch?v=Io8UMKspjJ0",
+        "ytmusic_video_id": "Io8UMKspjJ0"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Lab Rat Zoo (Flamenco Villain Version)",
+        "duration": "2:03",
+        "youtube_link": "https://music.youtube.com/watch?v=YrTS5ZuQf8c",
+        "ytmusic_video_id": "YrTS5ZuQf8c"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Threats From Beyond the Veil (Haunted Lambada 1 Version)",
+        "duration": "2:59",
+        "youtube_link": "https://music.youtube.com/watch?v=a4FeIRotxac",
+        "ytmusic_video_id": "a4FeIRotxac"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Threats From Beyond the Veil (Haunted Lambada 2 Version)",
+        "duration": "3:00",
+        "youtube_link": "https://music.youtube.com/watch?v=U7HdtdwL6Vk",
+        "ytmusic_video_id": "U7HdtdwL6Vk"
+      }
+    ]
+  },
+  {
+    "song_name": "Amusing My Muse (feat. Tessaraia)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Amusing My Muse (feat. Tessaraia)",
+    "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nsM2EMYdmHMGcOI2lcFCPff-r_TcjYDIk",
+    "cover_art": "https://yt3.googleusercontent.com/CAeubf9tdVtT_9PLLgBCT1ytZQFybmRFPNAvZ2MpUJQngMtP0LLDEPEjlIYvWBQtjnua4GDgTnDOoLQ=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Plasma Jelly Donut (feat. Tessaraia)",
+        "duration": "3:22",
+        "youtube_link": "https://music.youtube.com/watch?v=yNW9yFlM7oQ",
+        "ytmusic_video_id": "yNW9yFlM7oQ"
+      },
+      {
+        "track_number": 2,
+        "song_name": "I Seek Joy (feat. Tessaraia)",
+        "duration": "3:00",
+        "youtube_link": "https://music.youtube.com/watch?v=MwpiSsLDh9Y",
+        "ytmusic_video_id": "MwpiSsLDh9Y"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Demon Seeds Needs (feat. Tessaraia)",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=Zr937xgCcKw",
+        "ytmusic_video_id": "Zr937xgCcKw"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Chefs Kiss (feat. Tessaraia)",
+        "duration": "2:12",
+        "youtube_link": "https://music.youtube.com/watch?v=EDjvFgvxm0U",
+        "ytmusic_video_id": "EDjvFgvxm0U"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Lesson Two (feat. Tessaraia)",
+        "duration": "3:28",
+        "youtube_link": "https://music.youtube.com/watch?v=HXCi7FkWV0c",
+        "ytmusic_video_id": "HXCi7FkWV0c"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Origin Hymn (feat. Tessaraia)",
+        "duration": "3:43",
+        "youtube_link": "https://music.youtube.com/watch?v=QL_oBLRbayE",
+        "ytmusic_video_id": "QL_oBLRbayE"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Digital V (feat. Tessaraia)",
+        "duration": "5:28",
+        "youtube_link": "https://music.youtube.com/watch?v=Vf4eGyPW2Cs",
+        "ytmusic_video_id": "Vf4eGyPW2Cs"
+      }
+    ]
+  },
+  {
+    "song_name": "Heat is On (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Heat is On (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=fe_afqdezaM",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mSV-Rt4cBggabDIrRrZQytSd7h2hh4Hrk",
+    "cover_art": "https://yt3.googleusercontent.com/xx_H8Jx3t6ZRgUo9m5YdBeDdiT5U-QjTh7sto9nIBfRzMcV8IGBk_UUF7fLBcfqXo1aiEOcWCH2lBCVN=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Heat is On (feat. Tessaraia Velazquez)",
+        "duration": "9:36",
+        "youtube_link": "https://music.youtube.com/watch?v=fe_afqdezaM",
+        "ytmusic_video_id": "fe_afqdezaM"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Dark Forward (feat. Tessaraia Velazquez)",
+        "duration": "9:40",
+        "youtube_link": "https://music.youtube.com/watch?v=bUE7_M3BLVE",
+        "ytmusic_video_id": "bUE7_M3BLVE"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Missing Lynk (feat. Tessaraia Velazquez)",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=9kG-aIBfesE",
+        "ytmusic_video_id": "9kG-aIBfesE"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Plasma Disco Balls (feat. Tessaraia Velazquez)",
+        "duration": "4:17",
+        "youtube_link": "https://music.youtube.com/watch?v=v9cZZroHdOI",
+        "ytmusic_video_id": "v9cZZroHdOI"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Sun Collision (feat. Tessaraia Velazquez)",
+        "duration": "6:17",
+        "youtube_link": "https://music.youtube.com/watch?v=-NMadVyXGUc",
+        "ytmusic_video_id": "-NMadVyXGUc"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Wielding Reckoning (feat. Tessaraia Velazquez)",
+        "duration": "9:07",
+        "youtube_link": "https://music.youtube.com/watch?v=NW-OOXuDfxQ",
+        "ytmusic_video_id": "NW-OOXuDfxQ"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Dracula Waltz (feat. Tessaraia Velazquez)",
+        "duration": "3:04",
+        "youtube_link": "https://music.youtube.com/watch?v=QazhfZF9voU",
+        "ytmusic_video_id": "QazhfZF9voU"
+      }
+    ]
+  },
+  {
+    "song_name": "T Lang Lizard (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "T Lang Lizard (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=40WyfivwpKI",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mcmsNbA1uc0D4CxpLNe27GqCcCuBj9eP4",
+    "cover_art": "https://yt3.googleusercontent.com/kmXXxC2K27-w6gD_gSFxohwjY4Fu8hgcwZ_yDpiVoh9_B-BgC_wI1h0-ih-hC1Hnt7XELKJBjqpMKQWb=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Dear Dead Aliens (feat. Tessaraia Velazquez)",
+        "duration": "2:38",
+        "youtube_link": "https://music.youtube.com/watch?v=40WyfivwpKI",
+        "ytmusic_video_id": "40WyfivwpKI"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Hazard Duty Pay (feat. Tessaraia Velazquez)",
+        "duration": "4:30",
+        "youtube_link": "https://music.youtube.com/watch?v=ZH8O_5DbIdA",
+        "ytmusic_video_id": "ZH8O_5DbIdA"
+      },
+      {
+        "track_number": 3,
+        "song_name": "My In Q Telly (feat. Tessaraia Velazquez)",
+        "duration": "3:02",
+        "youtube_link": "https://music.youtube.com/watch?v=fHozUpqPZMQ",
+        "ytmusic_video_id": "fHozUpqPZMQ"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Override the Moon Boy Version (Remix) (feat. Tessaraia Velazquez)",
+        "duration": "2:33",
+        "youtube_link": "https://music.youtube.com/watch?v=vE39SbWxQ7g",
+        "ytmusic_video_id": "vE39SbWxQ7g"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Overriding the Moon (Remix) (feat. Tessaraia Velazquez)",
+        "duration": "2:23",
+        "youtube_link": "https://music.youtube.com/watch?v=qo3rphiVV5c",
+        "ytmusic_video_id": "qo3rphiVV5c"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Tessaraia (feat. Tessaraia Velazquez)",
+        "duration": "5:04",
+        "youtube_link": "https://music.youtube.com/watch?v=i0H6hcAMYcs",
+        "ytmusic_video_id": "i0H6hcAMYcs"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Most High (Remix) (feat. Tessaraia Velazquez)",
+        "duration": "11:52",
+        "youtube_link": "https://music.youtube.com/watch?v=e0qDfQzLmo4",
+        "ytmusic_video_id": "e0qDfQzLmo4"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Most Highest (Remix) (feat. Tessaraia Velazquez)",
+        "duration": "7:32",
+        "youtube_link": "https://music.youtube.com/watch?v=os2HJFyQNKk",
+        "ytmusic_video_id": "os2HJFyQNKk"
+      }
+    ]
+  },
+  {
+    "song_name": "Deep Concentration Robot Lullabies",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Deep Concentration Robot Lullabies",
+    "youtube_link": "https://music.youtube.com/watch?v=QoAyxUDOXXM",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lPIKJtDrc2_LvMYLydjuxMaHYa2YDZyY0",
+    "cover_art": "https://yt3.googleusercontent.com/5jkoiCH7bktZqOci7758Kn0Le8zNwatgNp4AODdqmi90E8DieZUI0svMbsvLKdHtFWgj3QKCcSmBn6w3=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Mechanical Lullaby (Removable Parts Version)",
+        "duration": "3:10",
+        "youtube_link": "https://music.youtube.com/watch?v=QoAyxUDOXXM",
+        "ytmusic_video_id": "QoAyxUDOXXM"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Mechanical Lullaby (Already Whole Version)",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=khhLMhP6lxc",
+        "ytmusic_video_id": "khhLMhP6lxc"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Ballad of the Velvet Pup (Puppy Nightmare Version)",
+        "duration": "2:11",
+        "youtube_link": "https://music.youtube.com/watch?v=z89MTD8TVqU",
+        "ytmusic_video_id": "z89MTD8TVqU"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Ballad of the Velvet Pup (Spooky Version)",
+        "duration": "2:11",
+        "youtube_link": "https://music.youtube.com/watch?v=p-KTul4a8cw",
+        "ytmusic_video_id": "p-KTul4a8cw"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Clockwork Lullaby (Baby Emotes Version)",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=__yVB93Z7zk",
+        "ytmusic_video_id": "__yVB93Z7zk"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Clockwork Lullaby (Hum V Version)",
+        "duration": "2:48",
+        "youtube_link": "https://music.youtube.com/watch?v=qywKVhOjFfI",
+        "ytmusic_video_id": "qywKVhOjFfI"
+      },
+      {
+        "track_number": 7,
+        "song_name": "The Clockwork Sermon (Strange Voices Version)",
+        "duration": "3:05",
+        "youtube_link": "https://music.youtube.com/watch?v=eJPWPhLGoeQ",
+        "ytmusic_video_id": "eJPWPhLGoeQ"
+      }
+    ]
+  },
+  {
+    "song_name": "Skip To My Looz",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Skip To My Looz",
+    "youtube_link": "https://music.youtube.com/watch?v=E6lVtT59Yos",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_ktCuj9noxtExmLuUUEue732l5uyPenLzI",
+    "cover_art": "https://yt3.googleusercontent.com/KHbMfbyX-_zEzuki1WTlSx4ETPn7XzBbQFIcmeP4boK6m0e7ryPyPGqGiZXnklLlM9FKYyve_bSP_Rw=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Skip To My Looz (Digital Electrica Version)",
+        "duration": "7:38",
+        "youtube_link": "https://music.youtube.com/watch?v=E6lVtT59Yos",
+        "ytmusic_video_id": "E6lVtT59Yos"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Skip To My Looz (Mad Hatters the Experiments Made Me Cry Version)",
+        "duration": "6:56",
+        "youtube_link": "https://music.youtube.com/watch?v=WZPNyIUAYoA",
+        "ytmusic_video_id": "WZPNyIUAYoA"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Skip To My Looz (Ever Darker Version)",
+        "duration": "7:12",
+        "youtube_link": "https://music.youtube.com/watch?v=3JlQqFOoL8c",
+        "ytmusic_video_id": "3JlQqFOoL8c"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Skip To My Looz (Dr Who Version)",
+        "duration": "6:35",
+        "youtube_link": "https://music.youtube.com/watch?v=xw3WR7aK4tM",
+        "ytmusic_video_id": "xw3WR7aK4tM"
+      },
+      {
+        "track_number": 5,
+        "song_name": "Skip To My Looz (Text Junkie Version)",
+        "duration": "6:01",
+        "youtube_link": "https://music.youtube.com/watch?v=w6qXfl7rSCg",
+        "ytmusic_video_id": "w6qXfl7rSCg"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Skip To My Looz (Happy Electronic Version)",
+        "duration": "6:15",
+        "youtube_link": "https://music.youtube.com/watch?v=P_8dVUemMoo",
+        "ytmusic_video_id": "P_8dVUemMoo"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Skip To My Looz (Happy To Bounce Version)",
+        "duration": "6:00",
+        "youtube_link": "https://music.youtube.com/watch?v=gZzeDIpsgxs",
+        "ytmusic_video_id": "gZzeDIpsgxs"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Skip To My Looz (Longing Version)",
+        "duration": "4:04",
+        "youtube_link": "https://music.youtube.com/watch?v=sDtSK7yl5oA",
+        "ytmusic_video_id": "sDtSK7yl5oA"
+      }
+    ]
+  },
+  {
+    "song_name": "Sunshine (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Sunshine (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=9KkJMjhEK90",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nQXi_31-ZXvEXPIrH9E9A_NhSlS3DNrro",
+    "cover_art": "https://yt3.googleusercontent.com/frIAQ--MIeEiMmcv5B7EUCjrexnSCTazHp96XS2to6K4EBj2ACn8Ef6ojTA9jMLSklNNW3_m1e73FQY2Dw=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Sunshine (feat. Tessaraia Velazquez)",
+        "duration": "4:12",
+        "youtube_link": "https://music.youtube.com/watch?v=9KkJMjhEK90",
+        "ytmusic_video_id": "9KkJMjhEK90"
+      }
+    ]
+  },
+  {
+    "song_name": "Hot Neon Teachers Me Teach (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Hot Neon Teachers Me Teach (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lm7eT4Y-POk0cQjWX-pP0jj0gy90K5vHQ",
+    "cover_art": "https://yt3.googleusercontent.com/ZvyElBSsmdsmkXLL2nYMFERuEBkaahuu-OEZ9h4pTTWoQR9OwuUhwq3WMwUvecgqbnE8hd2-7tZLTLx4=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Lesson One (feat. Tessaraia Velazquez)",
+        "duration": "5:11",
+        "youtube_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM",
+        "ytmusic_video_id": "-5F__Xv4CfM"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Cleopatra Trap House (feat. Tessaraia Velazquez)",
+        "duration": "3:14",
+        "youtube_link": "https://music.youtube.com/watch?v=OKZuSjkiSXE",
+        "ytmusic_video_id": "OKZuSjkiSXE"
+      },
+      {
+        "track_number": 3,
+        "song_name": "Nerd Paradise (feat. Tessaraia Velazquez)",
+        "duration": "3:43",
+        "youtube_link": "https://music.youtube.com/watch?v=XbaGPag-4iU",
+        "ytmusic_video_id": "XbaGPag-4iU"
+      },
+      {
+        "track_number": 4,
+        "song_name": "Space Alien Force (feat. Tessaraia Velazquez)",
+        "duration": "4:05",
+        "youtube_link": "https://music.youtube.com/watch?v=E_-rJYnXlpc",
+        "ytmusic_video_id": "E_-rJYnXlpc"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Hymn Above (feat. Tessaraia Velazquez)",
+        "duration": "3:14",
+        "youtube_link": "https://music.youtube.com/watch?v=tPrCzauCN-I",
+        "ytmusic_video_id": "tPrCzauCN-I"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Valley of the Shadow (feat. Tessaraia Velazquez)",
+        "duration": "3:59",
+        "youtube_link": "https://music.youtube.com/watch?v=BKiHdwSJ3zM",
+        "ytmusic_video_id": "BKiHdwSJ3zM"
+      }
+    ]
+  },
+  {
+    "song_name": "Iron March Lullaby (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Iron March Lullaby (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=R5CLvJxOG98",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lJPZnoyH29zQvc6MbaEzPsuptEweD10WE",
+    "cover_art": "https://yt3.googleusercontent.com/wgyicCk-U6ZcalIfePJBF-wqfsCnqPfYYXiP7cYcNNxGWHpEKDLmZFpEZzIeZQPvYii1QreOQ5HHyKx0=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Iron March Lullaby (feat. Tessaraia Velazquez)",
+        "duration": "13:17",
+        "youtube_link": "https://music.youtube.com/watch?v=R5CLvJxOG98",
+        "ytmusic_video_id": "R5CLvJxOG98"
+      }
+    ]
+  },
+  {
+    "song_name": "Elfalpha Treats (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Elfalpha Treats (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=0HhAEIqSZqo",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nZoVFJIkaypBXFvmZVm2SyZgRmxFBIqqc",
+    "cover_art": "https://yt3.googleusercontent.com/C3vLyi-uwb8OpqLVJAHQoShinD7nJwz22FfujwRT3w1fH3c2f-MRF9O9XeW_Z3_JB2wuBNseW54-_AyX=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Sky Candy (feat. Tessaraia Velazquez)",
+        "duration": "3:22",
+        "youtube_link": "https://music.youtube.com/watch?v=0HhAEIqSZqo",
+        "ytmusic_video_id": "0HhAEIqSZqo"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Puppy Loving Alphas (feat. Tessaraia Velazquez)",
+        "duration": "3:57",
+        "youtube_link": "https://music.youtube.com/watch?v=esYQnHY6Zq4",
+        "ytmusic_video_id": "esYQnHY6Zq4"
+      },
+      {
+        "track_number": 3,
+        "song_name": "My Leash (feat. Tessaraia Velazquez)",
+        "duration": "2:20",
+        "youtube_link": "https://music.youtube.com/watch?v=LLKNnYmlWsM",
+        "ytmusic_video_id": "LLKNnYmlWsM"
+      }
+    ]
+  },
+  {
+    "song_name": "Elfalpha 666 Resurrections",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Elfalpha 666 Resurrections",
+    "youtube_link": "https://music.youtube.com/watch?v=Tc9a4Vtknvo",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lCmlXnM_frQEcpBV1kyhU59XpYnPUZD3M",
+    "cover_art": "https://yt3.googleusercontent.com/4UHWHF2tCB5WG5Mp5UGQMNryjlnh1pPLcV2nnHplSyrKL9ND71_O9PVViQrsLZXt23dwN00Qe08jgFA7WQ=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Elfalpha 666 Resurrections",
+        "duration": "9:58",
+        "youtube_link": "https://music.youtube.com/watch?v=Tc9a4Vtknvo",
+        "ytmusic_video_id": "Tc9a4Vtknvo"
+      }
+    ]
+  },
+  {
+    "song_name": "Delete Them",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Delete Them",
+    "youtube_link": "https://music.youtube.com/watch?v=VFqx5XWYFrw",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_n-XzF1eyBSJu_zUO0TPA--Meyu7fUfe3k",
+    "cover_art": "https://yt3.googleusercontent.com/CGZ4j0H8zvSoGJCMbdv9HI5nvkL1xYih-kQq7DVRmgldC9HyIWkGnavqX6oxv2aQVTeMo_Hb6eK3olkbMA=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Delete Them",
+        "duration": "1:58",
+        "youtube_link": "https://music.youtube.com/watch?v=VFqx5XWYFrw",
+        "ytmusic_video_id": "VFqx5XWYFrw"
+      }
+    ]
+  },
+  {
+    "song_name": "Songs from the Walls",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Songs from the Walls",
+    "youtube_link": "https://music.youtube.com/watch?v=Yd2ZIoIKbhs",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_koaMyASmtIZUywsGYQva4974OCdlogUfM",
+    "cover_art": "https://yt3.googleusercontent.com/AgVSgdo_VNXmzu6EhWNCofKjt1XomHF90Vn4GLuopwp01OTkU_ClFTOXeFnxxirwx-j4jC5qs4HQjKGj=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Songs from the Walls",
+        "duration": "1:51",
+        "youtube_link": "https://music.youtube.com/watch?v=Yd2ZIoIKbhs",
+        "ytmusic_video_id": "Yd2ZIoIKbhs"
+      }
+    ]
+  },
+  {
+    "song_name": "Anubis Party Balloon traX (Raw)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "Anubis Party Balloon traX (Raw)",
+    "youtube_link": "https://music.youtube.com/watch?v=whV7u3jKjnA",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_kHsEH8Kz6j2dm2R32cQIBM_HJJEsnx5wg",
+    "cover_art": "https://yt3.googleusercontent.com/oMPK9_JUnJVzR2t2tb8fu7_KBCMJuv84ItLby8J-7uxKatSUp06dHSNyxIvn8GuwxS_PShNLwSt7MSRHCw=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Anubis Party Balloon traX (Raw)",
+        "duration": "1:07",
+        "youtube_link": "https://music.youtube.com/watch?v=whV7u3jKjnA",
+        "ytmusic_video_id": "whV7u3jKjnA"
+      }
+    ]
+  },
+  {
+    "song_name": "Light Codes Harmonics",
+    "date_published": "2025",
+    "date_pattern": "",
+    "album_name": "Light Codes Harmonics",
+    "youtube_link": "https://music.youtube.com/watch?v=qAqgabmX7VA",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_njzxH9_DbffAiVq36NNbsvF8JfVCNmJ6E",
+    "cover_art": "https://yt3.googleusercontent.com/GSPDqZEDsubWlw0S53Di8tjcdhmS25xPDU9xFaFLnZEuAcmd66rd1M9aiNtkoA8joGS9c_GsnJwx6_tzhw=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Light Codes Harmonics",
+        "duration": "1:34",
+        "youtube_link": "https://music.youtube.com/watch?v=qAqgabmX7VA",
+        "ytmusic_video_id": "qAqgabmX7VA"
+      }
+    ]
+  },
+  {
+    "song_name": "Blue Moon Blur",
+    "date_published": "2023",
+    "date_pattern": "",
+    "album_name": "Blue Moon Blur",
+    "youtube_link": "https://music.youtube.com/watch?v=AXphB9pvpBo",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_naOALwjDmEpGMI2udW8bwm8LzlK9VuN28",
+    "cover_art": "https://yt3.googleusercontent.com/-pSXmLLYo4fwoSGeXeld2jk98X3vlKoOsGsLVwI3sMIbe--VRjbMs_9BGLpZvNgN7hIhBl4bYApT-6hx=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Blue Moon Blur",
+        "duration": "1:10",
+        "youtube_link": "https://music.youtube.com/watch?v=AXphB9pvpBo",
+        "ytmusic_video_id": "AXphB9pvpBo"
+      }
+    ]
+  },
+  {
+    "song_name": "Saturday Knight - DJ's Hex",
+    "date_published": "2011",
+    "date_pattern": "",
+    "album_name": "Saturday Knight - DJ's Hex",
+    "youtube_link": "https://music.youtube.com/watch?v=vaX1Gw0tc7g",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_moeE5aIEE5LRNiugHXHrdidJLNxeQGLO8",
+    "cover_art": "https://yt3.googleusercontent.com/7e5p1hLj8KZ7CYVUyQbJwYs32pt1DO-NUocWfJnJ_c0r0Tw0LOz074-8p_1yi91_WCwGoaws-jxR5UFF=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Saturday Knight - DJ's Hex",
+        "duration": "2:31",
+        "youtube_link": "https://music.youtube.com/watch?v=vaX1Gw0tc7g",
+        "ytmusic_video_id": "vaX1Gw0tc7g"
       }
     ]
   }
