@@ -646,5 +646,12 @@
   "youtube_url": "https://music.youtube.com/watch?v=1GAKpFVCweU",
   "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_ntfouhvDwdQ03p_zCpUbAunhVdxq-fOyo",
   "cover_art": ""
+ },
+ "ce791c5a-d50b-4e28-a4e9-c11983b650cb": {
+  "title": "Inspirate::pirate",
+  "youtube_url": null,
+  "album_link": null,
+  "cover_art": "",
+  "checked_status": "submitted"
  }
 }

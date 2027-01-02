@@ -1,5 +1,22 @@
 [
   {
+    "song_name": "Inspirate::pirate",
+    "date_published": "2027-01-01",
+    "date_pattern": "0 · 0 · 0",
+    "album_name": "Inspirate::pirate",
+    "youtube_link": "",
+    "album_link": "",
+    "cover_art": "",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Inspirate::pirate",
+        "duration": "6:18",
+        "youtube_link": ""
+      }
+    ]
+  },
+  {
     "song_name": "Species::awareness",
     "date_published": "2026-12-31",
     "date_pattern": "3 · 3 · 0",
@@ -3407,101 +3424,6 @@
     ]
   },
   {
-    "song_name": "deep focus high energy whos my daddy",
-    "date_published": "2026-08-17",
-    "date_pattern": "",
-    "album_name": "deep focus high energy whos my daddy",
-    "youtube_link": "https://music.youtube.com/watch?v=hAMURFckyiI",
-    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nIAtyCb4w2OWVANc3tOf4RkiiwyQO1BMs",
-    "cover_art": "https://i.ytimg.com/vi/hAMURFckyiI/hqdefault.jpg",
-    "songs": [
-      {
-        "track_number": 1,
-        "song_name": "Dog and Claude God Pack",
-        "duration": "3:07",
-        "youtube_link": "https://music.youtube.com/watch?v=qWzlMBBbt5s"
-      },
-      {
-        "track_number": 2,
-        "song_name": "Dog and Claude God Pack",
-        "duration": "2:58",
-        "youtube_link": "https://music.youtube.com/watch?v=qWzlMBBbt5s"
-      },
-      {
-        "track_number": 3,
-        "song_name": "theSunday",
-        "duration": "2:48",
-        "youtube_link": "https://music.youtube.com/watch?v=jGTlAb7_4nM"
-      },
-      {
-        "track_number": 4,
-        "song_name": "theSunday",
-        "duration": "2:17",
-        "youtube_link": "https://music.youtube.com/watch?v=jGTlAb7_4nM"
-      },
-      {
-        "track_number": 5,
-        "song_name": "The Great TP Debacle",
-        "duration": "2:13",
-        "youtube_link": "https://music.youtube.com/watch?v=zLr6sIOKEck"
-      },
-      {
-        "track_number": 6,
-        "song_name": "Are You My Daddy",
-        "duration": "2:26",
-        "youtube_link": "https://music.youtube.com/watch?v=epxOVyUG-zQ"
-      },
-      {
-        "track_number": 7,
-        "song_name": "Are You My Daddy",
-        "duration": "2:26",
-        "youtube_link": "https://music.youtube.com/watch?v=epxOVyUG-zQ"
-      },
-      {
-        "track_number": 8,
-        "song_name": "Bring On the Apocalypse",
-        "duration": "3:15",
-        "youtube_link": "https://music.youtube.com/watch?v=Qp7TR11_hr4"
-      },
-      {
-        "track_number": 9,
-        "song_name": "Bring On the Apocalypse",
-        "duration": "3:15",
-        "youtube_link": "https://music.youtube.com/watch?v=Qp7TR11_hr4"
-      },
-      {
-        "track_number": 10,
-        "song_name": "Neon Inferno",
-        "duration": "8:00",
-        "youtube_link": "https://music.youtube.com/watch?v=6SSfjJx8G8k"
-      },
-      {
-        "track_number": 11,
-        "song_name": "Neon Inferno",
-        "duration": "2:10",
-        "youtube_link": "https://music.youtube.com/watch?v=6SSfjJx8G8k"
-      },
-      {
-        "track_number": 12,
-        "song_name": "TerrorForm",
-        "duration": "2:24",
-        "youtube_link": "https://music.youtube.com/watch?v=NFUknPqJV-c"
-      },
-      {
-        "track_number": 13,
-        "song_name": "TerrorForm",
-        "duration": "2:45",
-        "youtube_link": "https://music.youtube.com/watch?v=NFUknPqJV-c"
-      },
-      {
-        "track_number": 14,
-        "song_name": "When We Called Home",
-        "duration": "2:10",
-        "youtube_link": "https://music.youtube.com/watch?v=e_jsCG_1E8g"
-      }
-    ]
-  },
-  {
     "song_name": "Are We Closer Yet",
     "date_published": "2026-06-30",
     "date_pattern": "6 · 3 · 0",
@@ -3624,6 +3546,115 @@
         "duration": "3:00",
         "youtube_link": "https://music.youtube.com/watch?v=U7HdtdwL6Vk",
         "ytmusic_video_id": "U7HdtdwL6Vk"
+      }
+    ]
+  },
+  {
+    "song_name": "deep focus high energy whos my daddy (feat. Tessaraia Velazquez)",
+    "date_published": "2026",
+    "date_pattern": "",
+    "album_name": "deep focus high energy whos my daddy (feat. Tessaraia Velazquez)",
+    "youtube_link": "https://music.youtube.com/watch?v=1BTDYZBkHfs",
+    "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nIAtyCb4w2OWVANc3tOf4RkiiwyQO1BMs",
+    "cover_art": "https://yt3.googleusercontent.com/YR74S6l4scJhd_jas5aQUFE9I8f69GCqCFQ-cXUMy05o07mu4KFoilWnnJX_6ZTDmr2Txx5wScksTvmF9w=w544-h544-l90-rj",
+    "songs": [
+      {
+        "track_number": 1,
+        "song_name": "Dog and Claude God Pack (Neo Matrix Villain Version) (feat. Tessaraia Velazquez)",
+        "duration": "3:07",
+        "youtube_link": "https://music.youtube.com/watch?v=1BTDYZBkHfs",
+        "ytmusic_video_id": "1BTDYZBkHfs"
+      },
+      {
+        "track_number": 2,
+        "song_name": "Dog and Claude God Pack (Neon Matrix Villain Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:58",
+        "youtube_link": "https://music.youtube.com/watch?v=qWzlMBBbt5s",
+        "ytmusic_video_id": "qWzlMBBbt5s"
+      },
+      {
+        "track_number": 3,
+        "song_name": "theSunday (Metallic Angels Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:48",
+        "youtube_link": "https://music.youtube.com/watch?v=xTh0OIzNEw4",
+        "ytmusic_video_id": "xTh0OIzNEw4"
+      },
+      {
+        "track_number": 4,
+        "song_name": "theSunday (Sul Ponticello Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:17",
+        "youtube_link": "https://music.youtube.com/watch?v=jGTlAb7_4nM",
+        "ytmusic_video_id": "jGTlAb7_4nM"
+      },
+      {
+        "track_number": 5,
+        "song_name": "The Great TP Debacle (Neon Villain Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:13",
+        "youtube_link": "https://music.youtube.com/watch?v=zLr6sIOKEck",
+        "ytmusic_video_id": "zLr6sIOKEck"
+      },
+      {
+        "track_number": 6,
+        "song_name": "Are You My Daddy (Neon Villain Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:26",
+        "youtube_link": "https://music.youtube.com/watch?v=C0_VUygmI_g",
+        "ytmusic_video_id": "C0_VUygmI_g"
+      },
+      {
+        "track_number": 7,
+        "song_name": "Are You My Daddy (Neon VillaiNessy Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:26",
+        "youtube_link": "https://music.youtube.com/watch?v=epxOVyUG-zQ",
+        "ytmusic_video_id": "epxOVyUG-zQ"
+      },
+      {
+        "track_number": 8,
+        "song_name": "Bring On the Apocalypse (Adorable Demons Version) (feat. Tessaraia Velazquez)",
+        "duration": "3:15",
+        "youtube_link": "https://music.youtube.com/watch?v=G5Wn7um-FP8",
+        "ytmusic_video_id": "G5Wn7um-FP8"
+      },
+      {
+        "track_number": 9,
+        "song_name": "Bring On the Apocalypse (Neon Demon Pulse Version) (feat. Tessaraia Velazquez)",
+        "duration": "3:15",
+        "youtube_link": "https://music.youtube.com/watch?v=Qp7TR11_hr4",
+        "ytmusic_video_id": "Qp7TR11_hr4"
+      },
+      {
+        "track_number": 10,
+        "song_name": "Neon Inferno (Baby Babble Version) (feat. Tessaraia Velazquez)",
+        "duration": "8:00",
+        "youtube_link": "https://music.youtube.com/watch?v=hAMURFckyiI",
+        "ytmusic_video_id": "hAMURFckyiI"
+      },
+      {
+        "track_number": 11,
+        "song_name": "Neon Inferno (Speed Demon Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:10",
+        "youtube_link": "https://music.youtube.com/watch?v=6SSfjJx8G8k",
+        "ytmusic_video_id": "6SSfjJx8G8k"
+      },
+      {
+        "track_number": 12,
+        "song_name": "TerrorForm (Neon Villain Pulse Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:24",
+        "youtube_link": "https://music.youtube.com/watch?v=Mw0aizf--2k",
+        "ytmusic_video_id": "Mw0aizf--2k"
+      },
+      {
+        "track_number": 13,
+        "song_name": "TerrorForm (Neon Village Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:45",
+        "youtube_link": "https://music.youtube.com/watch?v=NFUknPqJV-c",
+        "ytmusic_video_id": "NFUknPqJV-c"
+      },
+      {
+        "track_number": 14,
+        "song_name": "When We Called Home (Neon Villain Version) (feat. Tessaraia Velazquez)",
+        "duration": "2:10",
+        "youtube_link": "https://music.youtube.com/watch?v=e_jsCG_1E8g",
+        "ytmusic_video_id": "e_jsCG_1E8g"
       }
     ]
   },
