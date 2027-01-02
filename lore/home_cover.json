@@ -1,26 +1,26 @@
 {
-  "picked_at": "2027-01-02T03:51:21Z",
+  "picked_at": "2027-01-02T04:07:06Z",
   "covers": [
     {
       "slot": 1,
       "file": "lore/covers/home_cover_1.jpg",
-      "album_name": "Iron March Lullaby",
-      "album_link": "https://music.youtube.com/watch?v=R5CLvJxOG98",
-      "album_slug": "iron-march-lullaby"
+      "album_name": "Ghosts\u2019 Drive: Solid State",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_lFWpROEApJfP3MdRgO0agdnh27cMnrOtU",
+      "album_slug": "ghosts-drive-solid-state"
     },
     {
       "slot": 2,
       "file": "lore/covers/home_cover_2.jpg",
-      "album_name": "Spelled Out Alphabet Soup",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nKcq4DLCFRc-JD2mZgGzSYyLbOK5n-t1Q",
-      "album_slug": "spelled-out-alphabet-soup"
+      "album_name": "I Make Me Thoth Vortex Eight Four One",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mfEZ4lWwspBBrs_pyM6SMglKY6yDg9jWA",
+      "album_slug": "i-make-me-thoth-vortex-eight-four-one"
     },
     {
       "slot": 3,
       "file": "lore/covers/home_cover_3.jpg",
-      "album_name": "Daemon Robot Lullabies",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mU5GVhBbbFGHVvIvDqlS-KezlbGZBANYM",
-      "album_slug": "daemon-robot-lullabies"
+      "album_name": "Matrix Engines Ignitions Go",
+      "album_link": "https://music.youtube.com/watch?v=Nikinhn5ABw",
+      "album_slug": "matrix-engines-ignitions-go"
     }
   ]
 }
