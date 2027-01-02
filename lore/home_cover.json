@@ -1,26 +1,26 @@
 {
-  "picked_at": "2026-12-17T04:11:30Z",
+  "picked_at": "2027-01-02T03:51:21Z",
   "covers": [
     {
       "slot": 1,
       "file": "lore/covers/home_cover_1.jpg",
-      "album_name": "\u200b30 Degrees 3 Spaces Laticees",
-      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mSF01UaY0k8YpzHduBuVa53ZPwfe4pJ0I",
-      "album_slug": "30-degrees-3-spaces-laticees"
+      "album_name": "Iron March Lullaby",
+      "album_link": "https://music.youtube.com/watch?v=R5CLvJxOG98",
+      "album_slug": "iron-march-lullaby"
     },
     {
       "slot": 2,
       "file": "lore/covers/home_cover_2.jpg",
-      "album_name": "Hot Neon Teachers Me Teach",
-      "album_link": "https://music.youtube.com/watch?v=-5F__Xv4CfM",
-      "album_slug": "hot-neon-teachers-me-teach"
+      "album_name": "Spelled Out Alphabet Soup",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_nKcq4DLCFRc-JD2mZgGzSYyLbOK5n-t1Q",
+      "album_slug": "spelled-out-alphabet-soup"
     },
     {
       "slot": 3,
       "file": "lore/covers/home_cover_3.jpg",
-      "album_name": "Scalar Spiral: The Book of NaN Sense",
-      "album_link": "https://music.youtube.com/watch?v=bNzoULwaeqE",
-      "album_slug": "scalar-spiral-the-book-of-nan-sense"
+      "album_name": "Daemon Robot Lullabies",
+      "album_link": "https://music.youtube.com/playlist?list=OLAK5uy_mU5GVhBbbFGHVvIvDqlS-KezlbGZBANYM",
+      "album_slug": "daemon-robot-lullabies"
     }
   ]
 }

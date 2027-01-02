@@ -319,3 +319,24 @@ git commit -m "Update music page"
 git push origin main
 open "https://elsatv.fun/kissingface.html"
 ```
+
+use these instructions for https://elsatv.fun/posts.html
+
+```sh
+venv/bin/python scripts/lore/yt_posts_lore_scripts/sync_posts.py
+git add posts.html
+git commit -m "Posts: sync"
+git push origin main
+open "https://elsatv.fun/posts.html"
+```
+
+That one command fetches only what is new: new post ids, new images, new dates and
+comments only. It runs the image passes (`stamp_images.py`, `web_images.py`) and
+the OCR (`ocr_images.py`, `ocr_multi.py`, `ocr_llm_openai.py`) **only on images
+that have no reading yet** — the vision queue is just the images with no usable
+reading from anywhere, so a run with nothing new reads nothing and costs nothing.
+The vision pass stops at `--max-cost` for the whole run (default $0.50, newest
+posts first); add `--max-cost 0` to skip OCR and just rebuild the page.
+`--dry-run` says what it would do and writes nothing. Then rebuilds `days.json`
+and `posts.html`. Only `posts.html` is committed — everything else it writes
+lives in `lore/YTelsaTVposts/`, which is gitignored on purpose.

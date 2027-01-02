@@ -99,22 +99,30 @@ fi
 
 echo "--- Syncing Music ---"
 
+# --skip-links: rebuild the page from the stored data, no network lookups.
+# This is the documented daily routine (Instructions.md) and the fast path.
 if venv/bin/python \
-    scripts/lore/music_lore_scripts/sync_music.py; then
+    scripts/lore/music_lore_scripts/sync_music.py --skip-links; then
 
     # Stage every file the music page is built from. The per-song links live in
     # albums.json and music_links_enriched.json: left unstaged, the next run
     # starts without them and has to look everything up again.
-    git add -- \
-        kissingface.html \
-        lore/songs.json \
-        lore/albums.json \
-        lore/music_links_enriched.json \
-        lore/yt_link_cache.json \
-        lore/releases_cache.json \
-        lore/release_dates.json \
-        lore/tracks_cache.json \
+    # NOTE: `git add -- <missing path>` fails the whole add (nothing staged),
+    # so every path here must exist or be guarded.
+    MUSIC_FILES=(
+        kissingface.html
+        lore/songs.json
+        lore/albums.json
+        lore/music_links_enriched.json
+        lore/yt_link_cache.json
+        lore/releases_cache.json
+        lore/release_dates.json
+        lore/tracks_cache.json
         lore/release_cache.json
+    )
+    for f in "${MUSIC_FILES[@]}"; do
+        [ -e "$f" ] && git add -- "$f"
+    done
 
     if ! git diff --cached --quiet; then
         # Only a regeneration timestamp changed? Then nothing real did — the
@@ -139,8 +147,21 @@ fi
 
 echo "Pushing both pipelines..."
 
-if ! git push origin main; then
-    echo "WARNING: Push failed."
+# Three tries with a little backoff: GitHub occasionally resets a connection,
+# and under cron the keychain can be slow to answer. Same pattern as
+# sync_all.sh / elsatv-posts-sync.sh.
+PUSHED=0
+for attempt in 1 2 3; do
+    if git push origin main; then
+        PUSHED=1
+        break
+    fi
+    echo "WARNING: push attempt $attempt failed"
+    sleep $((attempt * 10))
+done
+
+if [ "$PUSHED" != "1" ]; then
+    echo "WARNING: Push failed 3 times."
     echo "Changes remain committed locally."
     echo "No force-push attempted."
     exit 1
